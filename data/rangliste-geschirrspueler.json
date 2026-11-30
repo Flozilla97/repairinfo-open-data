@@ -3,15 +3,15 @@
  "licenseUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence",
  "publisher": "MMR Labs GmbH",
  "source": "data.gouv.fr",
- "updated": "2026-11-16",
+ "updated": "2026-11-30",
  "note": "Extract of the French repairability index (indice de réparabilité). National French score, not an EU repairability score.",
  "sourceUrl": "https://www.data.gouv.fr/datasets/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-reparabilite",
  "title": "Dishwashers ranked by the French repairability index",
- "datasetDate": "2026-11-16",
+ "datasetDate": "2026-11-30",
  "sourceDataset": "https://www.data.gouv.fr/datasets/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-reparabilite",
  "scale": "0 to 10 (indice de réparabilité, Code de l'environnement, Art. L. 541-9-2)",
  "method": "Sorted by the score as published by the company that placed the model on the French market. No own rating. Ranks are consecutive (1, 2, 3); with equal scores, the longer spare parts supply (upper bound of years) comes first, then the name. One row per model (entries with the same model name or the same barcode merged, newest entry kept).",
- "models": 580,
+ "models": 586,
  "highestScore": 9.9,
  "averageScore": 9.04,
  "criteriaOrder": [
@@ -23,10 +23,10 @@
  ],
  "criteriaScale": "0 to 20 points each; score = sum / 10 (Code de l'environnement)",
  "averageCriteria": {
-  "documentation": 15.59,
+  "documentation": 15.62,
   "disassembly": 18.95,
   "sparePartsAvailability": 19.64,
-  "sparePartsPrice": 18.22,
+  "sparePartsPrice": 18.23,
   "productSpecific": 18.02
  },
  "rows": [
@@ -476,6 +476,94 @@
   },
   {
    "rank": 16,
+   "model": "32002769 - XF 6A0M2SBX",
+   "placedOnMarketBy": "HAIER FRANCE",
+   "score": 9.5,
+   "calculated": "2026-09-10",
+   "spareParts": {
+    "yearsFrom": ">14",
+    "yearsTo": ">14"
+   },
+   "criteria": [
+    18.5,
+    19.7,
+    19.6,
+    20,
+    17.5
+   ],
+   "gtins": [
+    "08059019132051"
+   ],
+   "image": null
+  },
+  {
+   "rank": 17,
+   "model": "32002772 - XF 5A38M1PSX",
+   "placedOnMarketBy": "HAIER FRANCE",
+   "score": 9.5,
+   "calculated": "2026-09-10",
+   "spareParts": {
+    "yearsFrom": ">14",
+    "yearsTo": ">14"
+   },
+   "criteria": [
+    18.5,
+    19.7,
+    19.6,
+    20,
+    17.5
+   ],
+   "gtins": [
+    "08059019132136"
+   ],
+   "image": null
+  },
+  {
+   "rank": 18,
+   "model": "32901996 - XI 5A38M2PSB",
+   "placedOnMarketBy": "HAIER FRANCE",
+   "score": 9.5,
+   "calculated": "2026-09-10",
+   "spareParts": {
+    "yearsFrom": ">14",
+    "yearsTo": ">14"
+   },
+   "criteria": [
+    18.5,
+    19.7,
+    19.6,
+    20,
+    17.5
+   ],
+   "gtins": [
+    "08059019132020"
+   ],
+   "image": null
+  },
+  {
+   "rank": 19,
+   "model": "32901998 - XS 6A0M2SBB",
+   "placedOnMarketBy": "HAIER FRANCE",
+   "score": 9.5,
+   "calculated": "2026-09-10",
+   "spareParts": {
+    "yearsFrom": ">14",
+    "yearsTo": ">14"
+   },
+   "criteria": [
+    18.5,
+    19.7,
+    19.6,
+    20,
+    17.5
+   ],
+   "gtins": [
+    "08059019132068"
+   ],
+   "image": null
+  },
+  {
+   "rank": 20,
    "model": "12852170 - G5811 SCi F ED230 1.9 Active Plus CS",
    "salesName": "Miele G 5811 SCi Active Plus",
    "salesNameSource": "https://www.miele.fr/product/12852170/lave-vaisselle-integre-g-5811-sci-active-plus-inox-cleansteel-inox-antitrace",
@@ -509,7 +597,7 @@
    "deviceSlug": "miele-g-5811-sci-active-plus"
   },
   {
-   "rank": 17,
+   "rank": 21,
    "model": "12852310 - G7040 SCi F ED230 1.9 CLST AutoDos",
    "salesName": "Miele G 7040 SCi AutoDos",
    "salesNameSource": "https://www.miele.fr/product/12852310/lave-vaisselle-integre-g-7040-sci-autodos-inox-cleansteel-inox-antitrace",
@@ -543,7 +631,7 @@
    "deviceSlug": "miele-g-7040-sci-autodos"
   },
   {
-   "rank": 18,
+   "rank": 22,
    "model": "12852330 - G7080 SCVi F ED230 1.9 AutoDos",
    "salesName": "Miele G 7080 SCVi AutoDos",
    "salesNameSource": "https://www.miele.fr/product/12852330/lave-vaisselle-totalement-integrable-g-7080-scvi-autodos-acier-inoxydable",
@@ -577,7 +665,7 @@
    "deviceSlug": "miele-g-7080-scvi-autodos"
   },
   {
-   "rank": 19,
+   "rank": 23,
    "model": "12852340 - G7085 SCVi XXL F ED230 1.9 AutoDos",
    "salesName": "Miele G 7085 SCVi XXL AutoDos",
    "salesNameSource": "https://www.miele.fr/product/12852340/lave-vaisselle-totalement-integrable-xxl-g-7085-scvi-xxl-autodos-acier-inoxydable",
@@ -611,7 +699,7 @@
    "deviceSlug": "miele-g-7085-scvi-xxl-autodos"
   },
   {
-   "rank": 20,
+   "rank": 24,
    "model": "12852350 - G7090 SCVi F ED230 1.9 AutoDos FF",
    "salesName": "Miele G 7090 SCVi AutoDos FF",
    "salesNameSource": "https://www.miele.fr/product/12852350/lave-vaisselle-totalement-integrable-g-7090-scvi-autodos-ff-acier-inoxydable",
@@ -645,7 +733,7 @@
    "deviceSlug": "miele-g-7090-scvi-autodos-ff"
   },
   {
-   "rank": 21,
+   "rank": 25,
    "model": "7622997377 - BDFN26446G",
    "placedOnMarketBy": "BEKO",
    "brandName": "Beko",
@@ -668,7 +756,7 @@
    "image": null
   },
   {
-   "rank": 22,
+   "rank": 26,
    "model": "7640497377 - BDFN26560GP",
    "placedOnMarketBy": "BEKO",
    "brandName": "Beko",
@@ -691,7 +779,7 @@
    "image": null
   },
   {
-   "rank": 23,
+   "rank": 27,
    "model": "7642393977 - BDFN26550XP",
    "placedOnMarketBy": "BEKO",
    "brandName": "Beko",
@@ -714,7 +802,7 @@
    "image": null
   },
   {
-   "rank": 24,
+   "rank": 28,
    "model": "7680203935 - BDFS26041XQ",
    "placedOnMarketBy": "BEKO",
    "brandName": "Beko",
@@ -743,7 +831,7 @@
    "image": null
   },
   {
-   "rank": 25,
+   "rank": 29,
    "model": "BDFN15440S_7614597377",
    "placedOnMarketBy": "BEKO",
    "brandName": "Beko",
@@ -766,7 +854,7 @@
    "image": null
   },
   {
-   "rank": 26,
+   "rank": 30,
    "model": "BDFN26443G_7608297377",
    "placedOnMarketBy": "BEKO",
    "brandName": "Beko",
@@ -789,7 +877,7 @@
    "image": null
   },
   {
-   "rank": 27,
+   "rank": 31,
    "model": "BDFN26451G_7614497377",
    "placedOnMarketBy": "BEKO",
    "brandName": "Beko",
@@ -812,7 +900,7 @@
    "image": null
   },
   {
-   "rank": 28,
+   "rank": 32,
    "model": "SBV4EB806E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SBV4EB806E",
@@ -846,7 +934,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 29,
+   "rank": 33,
    "model": "SBV4HBX13E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SBV4HBX13E/66",
@@ -880,7 +968,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 30,
+   "rank": 34,
    "model": "SBV4HCX07E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SBV4HCX07E",
@@ -914,7 +1002,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 31,
+   "rank": 35,
    "model": "SMI4ECS29E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SMI4ECS29E/01",
@@ -940,7 +1028,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 32,
+   "rank": 36,
    "model": "SMI4ECS35E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMI4ECS35E",
@@ -974,7 +1062,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 33,
+   "rank": 37,
    "model": "SMI4HBS12E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMI4HBS12E",
@@ -1008,7 +1096,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 34,
+   "rank": 38,
    "model": "SMI4HBS23E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SMI4HBS23E/01",
@@ -1034,7 +1122,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 35,
+   "rank": 39,
    "model": "SMI4HCB07E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMI4HCB07E",
@@ -1068,7 +1156,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 36,
+   "rank": 40,
    "model": "SMI4HCB19E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMI4HCB19E",
@@ -1102,7 +1190,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 37,
+   "rank": 41,
    "model": "SMI4HCS07E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMI4HCS07E",
@@ -1136,7 +1224,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 38,
+   "rank": 42,
    "model": "SMI4HCS19F",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SMI4HCS19F/48",
@@ -1162,7 +1250,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 39,
+   "rank": 43,
    "model": "SMU4ECS28E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMU4ECS28E",
@@ -1196,7 +1284,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 40,
+   "rank": 44,
    "model": "SMV4EB806E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV4EB806E",
@@ -1230,7 +1318,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 41,
+   "rank": 45,
    "model": "SMV4EBX33E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV4EBX33E",
@@ -1264,7 +1352,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 42,
+   "rank": 46,
    "model": "SMV4ECX07E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV4ECX07E",
@@ -1290,7 +1378,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 43,
+   "rank": 47,
    "model": "SMV4ECX35E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SMV4ECX35E/66",
@@ -1324,7 +1412,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 44,
+   "rank": 48,
    "model": "SMV4EUX09F",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV4EUX09F",
@@ -1358,7 +1446,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 45,
+   "rank": 49,
    "model": "SMV4EVX02F",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SMV4EVX02F/01",
@@ -1384,7 +1472,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 46,
+   "rank": 50,
    "model": "SMV4EVX36F",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV4EVX36F",
@@ -1418,7 +1506,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 47,
+   "rank": 51,
    "model": "SMV4HBX13E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV4HBX13E",
@@ -1452,7 +1540,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 48,
+   "rank": 52,
    "model": "SMV4HCX07E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV4HCX07E",
@@ -1486,7 +1574,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 49,
+   "rank": 53,
    "model": "SMV4HVX01E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SMV4HVX01E/01",
@@ -1520,7 +1608,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 50,
+   "rank": 54,
    "model": "SBD6ECX12E",
    "salesName": "Bosch Série 6",
    "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SBD6ECX12E/01",
@@ -1554,7 +1642,7 @@
    "deviceSlug": "bosch-serie-6"
   },
   {
-   "rank": 51,
+   "rank": 55,
    "model": "SBV6EB801E",
    "salesName": "Bosch Série 6",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SBV6EB801E",
@@ -1580,7 +1668,7 @@
    "deviceSlug": "bosch-serie-6"
   },
   {
-   "rank": 52,
+   "rank": 56,
    "model": "SBV6ECX00F",
    "salesName": "Bosch Série 6",
    "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SBV6ECX00F/45",
@@ -1606,7 +1694,7 @@
    "deviceSlug": "bosch-serie-6"
   },
   {
-   "rank": 53,
+   "rank": 57,
    "model": "SMD6ECX12E",
    "salesName": "Bosch Série 6",
    "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SMD6ECX12E/45",
@@ -1640,7 +1728,7 @@
    "deviceSlug": "bosch-serie-6"
   },
   {
-   "rank": 54,
+   "rank": 58,
    "model": "SMV6EB801E",
    "salesName": "Bosch Série 6",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV6EB801E",
@@ -1666,7 +1754,7 @@
    "deviceSlug": "bosch-serie-6"
   },
   {
-   "rank": 55,
+   "rank": 59,
    "model": "SMV6ECX00F",
    "salesName": "Bosch Série 6",
    "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SMV6ECX00F/45",
@@ -1692,7 +1780,7 @@
    "deviceSlug": "bosch-serie-6"
   },
   {
-   "rank": 56,
+   "rank": 60,
    "model": "SMV6ECX93E",
    "salesName": "Bosch Série 6",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV6ECX93E",
@@ -1726,7 +1814,7 @@
    "deviceSlug": "bosch-serie-6"
   },
   {
-   "rank": 57,
+   "rank": 61,
    "model": "DF210100",
    "salesName": "Gaggenau Série 200",
    "salesNameSource": "https://www.gaggenau.com/fr/liste-des-produits/DF210100",
@@ -1759,7 +1847,7 @@
    }
   },
   {
-   "rank": 58,
+   "rank": 62,
    "model": "H3FTD861W_869993359080",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -1790,7 +1878,7 @@
    }
   },
   {
-   "rank": 59,
+   "rank": 63,
    "model": "H4ITP41W_869993356460",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -1821,7 +1909,7 @@
    }
   },
   {
-   "rank": 60,
+   "rank": 64,
    "model": "HA2ITC14B1N60W_869993319230",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -1852,7 +1940,7 @@
    }
   },
   {
-   "rank": 61,
+   "rank": 65,
    "model": "HA3FA14B3N6SB_869993361950",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -1883,7 +1971,7 @@
    }
   },
   {
-   "rank": 62,
+   "rank": 66,
    "model": "HA3FA14B3N6W_869993361960",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -1914,7 +2002,7 @@
    }
   },
   {
-   "rank": 63,
+   "rank": 67,
    "model": "HA3ITA14B1N6W_869993317350",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -1945,7 +2033,7 @@
    }
   },
   {
-   "rank": 64,
+   "rank": 68,
    "model": "HA3PTA14B1N6X_869993359130",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -1976,7 +2064,7 @@
    }
   },
   {
-   "rank": 65,
+   "rank": 69,
    "model": "IN2ITC14B1N6S_869993315590",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -2007,7 +2095,7 @@
    }
   },
   {
-   "rank": 66,
+   "rank": 70,
    "model": "IN4FB14B1N6W_869993359140",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -2038,7 +2126,7 @@
    }
   },
   {
-   "rank": 67,
+   "rank": 71,
    "model": "12852160 - G5811 SCi F BW230 1.9 Active Plus",
    "salesName": "Miele G 5811 SCi Active Plus",
    "salesNameSource": "https://www.miele.fr/product/12852160/lave-vaisselle-integre-g-5811-sci-active-plus-blanc-brillant",
@@ -2072,7 +2160,7 @@
    "deviceSlug": "miele-g-5811-sci-active-plus"
   },
   {
-   "rank": 68,
+   "rank": 72,
    "model": "12852200 - G5812 SCi F OS230 1.9 Active Plus",
    "salesName": "Miele G 5812 SCi Active Plus",
    "salesNameSource": "https://www.miele.fr/product/12852200/lave-vaisselle-integre-g-5812-sci-active-plus-noir-obsidien",
@@ -2098,7 +2186,7 @@
    "deviceSlug": "miele-g-5812-sci-active-plus"
   },
   {
-   "rank": 69,
+   "rank": 73,
    "model": "12852220 - G5851 SCVi F ED230 1.9 Active Plus",
    "salesName": "Miele G 5851 SCVi Active Plus",
    "salesNameSource": "https://www.miele.fr/product/12852220/lave-vaisselle-totalement-integrable-g-5851-scvi-active-plus-acier-inoxydable",
@@ -2132,7 +2220,7 @@
    "deviceSlug": "miele-g-5851-scvi-active-plus"
   },
   {
-   "rank": 70,
+   "rank": 74,
    "model": "12852250 - G5856 SCVi XXL F ED230 1.9 Active Plus",
    "salesName": "Miele G 5856 SCVi XXL Active Plus",
    "salesNameSource": "https://www.miele.fr/product/12852250/lave-vaisselle-totalement-integrable-xxl-g-5856-scvi-xxl-active-plus-acier-inoxydable",
@@ -2166,7 +2254,7 @@
    "deviceSlug": "miele-g-5856-scvi-xxl-active-plus"
   },
   {
-   "rank": 71,
+   "rank": 75,
    "model": "12852260 - G5863 SCVi F ED230 1.9 EXCELLENCE",
    "salesName": "Miele G 5863 SCVi Active Plus E",
    "salesNameSource": "https://www.miele.fr/product/12852260/lave-vaisselle-totalement-integrable-g-5863-scvi-active-plus-e-acier-inoxydable",
@@ -2192,7 +2280,7 @@
    "deviceSlug": "miele-g-5863-scvi-active-plus-e"
   },
   {
-   "rank": 72,
+   "rank": 76,
    "model": "12852270 - G5868 SCVi XXL F ED230 1.9 EXCELLENCE",
    "salesName": "Miele G 5868 SCVi XXL Active Plus E",
    "salesNameSource": "https://www.miele.fr/product/12852270/lave-vaisselle-totalement-integrable-xxl-g-5868-scvi-xxl-active-plus-e-acier-inoxydable",
@@ -2218,7 +2306,7 @@
    "deviceSlug": "miele-g-5868-scvi-xxl-active-plus-e"
   },
   {
-   "rank": 73,
+   "rank": 77,
    "model": "12852300 - G7040 SC F ED230 1.9 CLST Front AutoDos",
    "salesName": "Miele G 7040 SC Front AutoDos",
    "salesNameSource": "https://www.miele.fr/product/12852300/lave-vaisselle-posable-g-7040-sc-front-autodos-facade-cleansteel-inox-antitrace",
@@ -2252,7 +2340,7 @@
    "deviceSlug": "miele-g-7040-sc-front-autodos"
   },
   {
-   "rank": 74,
+   "rank": 78,
    "model": "S155ECX06E",
    "salesName": "Neff N 50",
    "salesNameSource": "https://www.neff-home.com/fr/supportdetail/product/S155ECX06E/01",
@@ -2275,18 +2363,10 @@
     "04242004278528"
    ],
    "image": null,
-   "eck": {
-    "m": 14,
-    "db": 40,
-    "b": 60,
-    "nr": "1606922",
-    "k": 75,
-    "w": 9
-   },
    "deviceSlug": "neff-n-50"
   },
   {
-   "rank": 75,
+   "rank": 79,
    "model": "S255ECX06E",
    "salesName": "Neff N 50",
    "salesNameSource": "https://www.neff-home.com/fr/supportdetail/product/S255ECX06E/01",
@@ -2312,7 +2392,7 @@
    "deviceSlug": "neff-n-50"
   },
   {
-   "rank": 76,
+   "rank": 80,
    "model": "S255ECX15E",
    "salesName": "Neff N 50",
    "salesNameSource": "https://www.neff-home.com/fr/liste-des-produits/S255ECX15E",
@@ -2346,7 +2426,7 @@
    "deviceSlug": "neff-n-50"
   },
   {
-   "rank": 77,
+   "rank": 81,
    "model": "SN43HI01MS",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN43HI01MS",
@@ -2380,7 +2460,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 78,
+   "rank": 82,
    "model": "SN63EX01CF",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN63EX01CF/48",
@@ -2406,7 +2486,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 79,
+   "rank": 83,
    "model": "SN63EX02CF",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN63EX02CF/48",
@@ -2440,7 +2520,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 80,
+   "rank": 84,
    "model": "SN63EX04ME",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN63EX04ME",
@@ -2474,7 +2554,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 81,
+   "rank": 85,
    "model": "SN63EX05ME",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN63EX05ME",
@@ -2508,7 +2588,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 82,
+   "rank": 86,
    "model": "SN63EX06VF",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN63EX06VF/01",
@@ -2534,7 +2614,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 83,
+   "rank": 87,
    "model": "SN63EX27VF",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN63EX27VF",
@@ -2568,7 +2648,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 84,
+   "rank": 88,
    "model": "SN63H800MF",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN63H800MF/39",
@@ -2594,7 +2674,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 85,
+   "rank": 89,
    "model": "SN63HX16CE",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN63HX16CE",
@@ -2628,7 +2708,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 86,
+   "rank": 90,
    "model": "SR53HS52MF",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SR53HS52MF",
@@ -2654,7 +2734,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 87,
+   "rank": 91,
    "model": "SX63EX01CF",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SX63EX01CF/48",
@@ -2680,7 +2760,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 88,
+   "rank": 92,
    "model": "SX63H802CF",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SX63H802CF",
@@ -2706,7 +2786,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 89,
+   "rank": 93,
    "model": "SX63H803CE",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SX63H803CE/01",
@@ -2740,7 +2820,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 90,
+   "rank": 94,
    "model": "SX63HX10VF",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SX63HX10VF",
@@ -2766,7 +2846,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 91,
+   "rank": 95,
    "model": "SX63HX16CE",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SX63HX16CE",
@@ -2800,7 +2880,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 92,
+   "rank": 96,
    "model": "SN15EC06CS",
    "salesName": "Siemens iQ500",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN15EC06CS",
@@ -2834,7 +2914,7 @@
    "deviceSlug": "siemens-iq500"
   },
   {
-   "rank": 93,
+   "rank": 97,
    "model": "SN15ES06CS",
    "salesName": "Siemens iQ500",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN15ES06CS/60",
@@ -2868,7 +2948,7 @@
    "deviceSlug": "siemens-iq500"
   },
   {
-   "rank": 94,
+   "rank": 98,
    "model": "SN15EW06CS",
    "salesName": "Siemens iQ500",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN15EW06CS",
@@ -2902,7 +2982,7 @@
    "deviceSlug": "siemens-iq500"
   },
   {
-   "rank": 95,
+   "rank": 99,
    "model": "SN55ES11CE",
    "salesName": "Siemens iQ500",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN55ES11CE/01",
@@ -2928,7 +3008,7 @@
    "deviceSlug": "siemens-iq500"
   },
   {
-   "rank": 96,
+   "rank": 100,
    "model": "SN55ES12CE",
    "salesName": "Siemens iQ500",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN55ES12CE",
@@ -2962,7 +3042,7 @@
    "deviceSlug": "siemens-iq500"
   },
   {
-   "rank": 97,
+   "rank": 101,
    "model": "SN65EX08CE",
    "salesName": "Siemens iQ500",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN65EX08CE/01",
@@ -2996,7 +3076,7 @@
    "deviceSlug": "siemens-iq500"
   },
   {
-   "rank": 98,
+   "rank": 102,
    "model": "SN65EX23CE",
    "salesName": "Siemens iQ500",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN65EX23CE",
@@ -3030,7 +3110,7 @@
    "deviceSlug": "siemens-iq500"
   },
   {
-   "rank": 99,
+   "rank": 103,
    "model": "W0ITP33LS_869993349890",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3061,7 +3141,7 @@
    }
   },
   {
-   "rank": 100,
+   "rank": 104,
    "model": "W0ITP43LW_869993349930",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3092,7 +3172,7 @@
    }
   },
   {
-   "rank": 101,
+   "rank": 105,
    "model": "W0ITP44LWS_869993356480",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3123,7 +3203,7 @@
    }
   },
   {
-   "rank": 102,
+   "rank": 106,
    "model": "W0ITP51W_869993317190",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3154,7 +3234,7 @@
    }
   },
   {
-   "rank": 103,
+   "rank": 107,
    "model": "W0ITP61LSW_869993317420",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3185,7 +3265,7 @@
    }
   },
   {
-   "rank": 104,
+   "rank": 108,
    "model": "W3ITP34S_869993315640",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3216,7 +3296,7 @@
    }
   },
   {
-   "rank": 105,
+   "rank": 109,
    "model": "W3ITP51SW_869993317010",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3247,7 +3327,7 @@
    }
   },
   {
-   "rank": 106,
+   "rank": 110,
    "model": "W4ITP44LW_869993349920",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3278,7 +3358,7 @@
    }
   },
   {
-   "rank": 107,
+   "rank": 111,
    "model": "WH2FFA14B3N6W_869993370420",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3298,10 +3378,18 @@
    "gtins": [
     "08690842932489"
    ],
-   "image": null
+   "image": null,
+   "eck": {
+    "m": 14,
+    "db": 43,
+    "b": 60,
+    "nr": "2753289",
+    "k": 54,
+    "w": 8.9
+   }
   },
   {
-   "rank": 108,
+   "rank": 112,
    "model": "WH2FFB14B4N6W_869993370400",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3321,10 +3409,18 @@
    "gtins": [
     "08690842932458"
    ],
-   "image": null
+   "image": null,
+   "eck": {
+    "m": 14,
+    "db": 44,
+    "b": 60,
+    "nr": "2753269",
+    "k": 64,
+    "w": 8.9
+   }
   },
   {
-   "rank": 109,
+   "rank": 113,
    "model": "WH2ITD14B4N6L_869993356490",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3355,7 +3451,7 @@
    }
   },
   {
-   "rank": 110,
+   "rank": 114,
    "model": "WH3FA14B1N6WW_869993368030",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3378,7 +3474,7 @@
    "image": null
   },
   {
-   "rank": 111,
+   "rank": 115,
    "model": "WH3FB14B1N6WW_869993364050",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3409,7 +3505,7 @@
    }
   },
   {
-   "rank": 112,
+   "rank": 116,
    "model": "WH3FB14B1N6X_869993364010",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3440,7 +3536,7 @@
    }
   },
   {
-   "rank": 113,
+   "rank": 117,
    "model": "WH3ITC14B4N6LW_869993319090",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3471,7 +3567,7 @@
    }
   },
   {
-   "rank": 114,
+   "rank": 118,
    "model": "WH4FFA14B3N6X_869993370410",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3491,10 +3587,18 @@
    "gtins": [
     "08690842932472"
    ],
-   "image": null
+   "image": null,
+   "eck": {
+    "m": 14,
+    "db": 43,
+    "b": 60,
+    "nr": "2753290",
+    "k": 54,
+    "w": 9.5
+   }
   },
   {
-   "rank": 115,
+   "rank": 119,
    "model": "WH4FFB14B4NW_869993370390",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3525,7 +3629,7 @@
    }
   },
   {
-   "rank": 116,
+   "rank": 120,
    "model": "WH4ITD14B4N6_869993316690",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3556,7 +3660,7 @@
    }
   },
   {
-   "rank": 117,
+   "rank": 121,
    "model": "WH6FTA14B1N6WX_869993359150",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3587,7 +3691,7 @@
    }
   },
   {
-   "rank": 118,
+   "rank": 122,
    "model": "WH6IATP61W_869993317480",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3618,7 +3722,7 @@
    }
   },
   {
-   "rank": 119,
+   "rank": 123,
    "model": "WH6IB16AM6T0_869991697740",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3649,7 +3753,7 @@
    }
   },
   {
-   "rank": 120,
+   "rank": 124,
    "model": "WH6IC16B4M6T0_869991697810",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3680,7 +3784,7 @@
    }
   },
   {
-   "rank": 121,
+   "rank": 125,
    "model": "WH6ITA14B1N6LW_869993317400",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3711,7 +3815,7 @@
    }
   },
   {
-   "rank": 122,
+   "rank": 126,
    "model": "WH6ITB14B1N6SW_869993317330",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3742,7 +3846,7 @@
    }
   },
   {
-   "rank": 123,
+   "rank": 127,
    "model": "WH6ITC14B3N6L_869993356500",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3773,7 +3877,7 @@
    }
   },
   {
-   "rank": 124,
+   "rank": 128,
    "model": "WH6ITC14B4N6LWS_869993349900",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3804,7 +3908,7 @@
    }
   },
   {
-   "rank": 125,
+   "rank": 129,
    "model": "WH7IA15AM3TUS0_869991697650",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3835,7 +3939,7 @@
    }
   },
   {
-   "rank": 126,
+   "rank": 130,
    "model": "WH7IA15AM6L0_869991697820",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3866,7 +3970,7 @@
    }
   },
   {
-   "rank": 127,
+   "rank": 131,
    "model": "WH8IA15AM6LSC0_869991697660",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3897,7 +4001,7 @@
    }
   },
   {
-   "rank": 128,
+   "rank": 132,
    "model": "WH8IB15AM6THC0_869991697680",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3928,7 +4032,7 @@
    }
   },
   {
-   "rank": 129,
+   "rank": 133,
    "model": "WH8IB15AM6TS0_869991697670",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -3959,7 +4063,7 @@
    }
   },
   {
-   "rank": 130,
+   "rank": 134,
    "model": "WH7IA115B2M3TUS0_869991699060",
    "salesName": "Whirlpool MaxiSpace",
    "salesNameSource": "https://www.whirlpool.fr/whirlpool-lavevaisselle-encastrable-maxispace-wh7ia115b2m3tus0-869991699060/p",
@@ -3992,7 +4096,7 @@
    "deviceSlug": "whirlpool-maxispace"
   },
   {
-   "rank": 131,
+   "rank": 135,
    "model": "WH8IA15AM3TU0_869991697590",
    "salesName": "Whirlpool MaxiSpace",
    "salesNameSource": "https://www.whirlpool.fr/whirlpool-lavevaisselle-encastrable-maxispace-wh8ia15am3tu0-869991697590/p",
@@ -4025,7 +4129,7 @@
    "deviceSlug": "whirlpool-maxispace"
   },
   {
-   "rank": 132,
+   "rank": 136,
    "model": "12428140 G 7130 SCi AutoDos bw",
    "placedOnMarketBy": "Miele & Cie. KG",
    "brandName": "Miele",
@@ -4048,7 +4152,7 @@
    "image": null
   },
   {
-   "rank": 133,
+   "rank": 137,
    "model": "12428150 G 7130 Sci AutoDos cs",
    "placedOnMarketBy": "Miele & Cie. KG",
    "brandName": "Miele",
@@ -4071,7 +4175,7 @@
    "image": null
   },
   {
-   "rank": 134,
+   "rank": 138,
    "model": "12428160 G 7180 SCVi AutoDos ed",
    "placedOnMarketBy": "Miele & Cie. KG",
    "brandName": "Miele",
@@ -4094,7 +4198,7 @@
    "image": null
   },
   {
-   "rank": 135,
+   "rank": 139,
    "model": "12428170 G 7185 SCVi XXL AutoDos ed",
    "placedOnMarketBy": "Miele & Cie. KG",
    "brandName": "Miele",
@@ -4117,7 +4221,7 @@
    "image": null
   },
   {
-   "rank": 136,
+   "rank": 140,
    "model": "12428180 G 7190 SCVi AutoDos FF ed",
    "placedOnMarketBy": "Miele & Cie. KG",
    "brandName": "Miele",
@@ -4140,7 +4244,7 @@
    "image": null
   },
   {
-   "rank": 137,
+   "rank": 141,
    "model": "12428190 G 7195 SCVi XXL AutoDos FF ed",
    "placedOnMarketBy": "Miele & Cie. KG",
    "brandName": "Miele",
@@ -4163,7 +4267,7 @@
    "image": null
   },
   {
-   "rank": 138,
+   "rank": 142,
    "model": "12428330 G 7265 SCVi XXL ed",
    "placedOnMarketBy": "Miele & Cie. KG",
    "brandName": "Miele",
@@ -4186,7 +4290,7 @@
    "image": null
   },
   {
-   "rank": 139,
+   "rank": 143,
    "model": "12470040 G 7191 SCVi AD 125 Edition ed",
    "placedOnMarketBy": "Miele & Cie. KG",
    "brandName": "Miele",
@@ -4209,7 +4313,7 @@
    "image": null
   },
   {
-   "rank": 140,
+   "rank": 144,
    "model": "12470050 G 7197 SCVi XXL AD 125 Edition ed",
    "placedOnMarketBy": "Miele & Cie. KG",
    "brandName": "Miele",
@@ -4232,7 +4336,7 @@
    "image": null
   },
   {
-   "rank": 141,
+   "rank": 145,
    "model": "12470070 G 7771 SCVi AD 125 Gala Ed. os",
    "placedOnMarketBy": "Miele & Cie. KG",
    "brandName": "Miele",
@@ -4255,7 +4359,7 @@
    "image": null
   },
   {
-   "rank": 142,
+   "rank": 146,
    "model": "12470080 G 7777 SCVi XXL AD 125 Gala Ed os",
    "placedOnMarketBy": "Miele & Cie. KG",
    "brandName": "Miele",
@@ -4278,7 +4382,7 @@
    "image": null
   },
   {
-   "rank": 143,
+   "rank": 147,
    "model": "12470110 G 7793 SCVi AD 125 Gala Ed. os",
    "placedOnMarketBy": "Miele & Cie. KG",
    "brandName": "Miele",
@@ -4301,7 +4405,7 @@
    "image": null
   },
   {
-   "rank": 144,
+   "rank": 148,
    "model": "12470140 G 7797 SCVi XXL AD 125 Gala Ed os",
    "placedOnMarketBy": "Miele & Cie. KG",
    "brandName": "Miele",
@@ -4324,7 +4428,7 @@
    "image": null
   },
   {
-   "rank": 145,
+   "rank": 149,
    "model": "32002562 - XF 6A0M4PDA",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 9.3,
@@ -4346,7 +4450,7 @@
    "image": null
   },
   {
-   "rank": 146,
+   "rank": 150,
    "model": "32002707 - XF 4A4M4BX",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 9.3,
@@ -4368,7 +4472,7 @@
    "image": null
   },
   {
-   "rank": 147,
+   "rank": 151,
    "model": "32901699 - RS 5C4L0PA-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 9.3,
@@ -4390,7 +4494,7 @@
    "image": null
   },
   {
-   "rank": 148,
+   "rank": 152,
    "model": "32901700 - RI 5E4L0PA-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 9.3,
@@ -4412,7 +4516,7 @@
    "image": null
   },
   {
-   "rank": 149,
+   "rank": 153,
    "model": "32901923 - XS 4A4M4BB",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 9.3,
@@ -4434,7 +4538,7 @@
    "image": null
   },
   {
-   "rank": 150,
+   "rank": 154,
    "model": "32901972 - XS 34C4S1SS",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 9.3,
@@ -4456,7 +4560,7 @@
    "image": null
   },
   {
-   "rank": 151,
+   "rank": 155,
    "model": "BB3325LX",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -4479,7 +4583,7 @@
    "image": null
   },
   {
-   "rank": 152,
+   "rank": 156,
    "model": "BB3424LB",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -4502,7 +4606,7 @@
    "image": null
   },
   {
-   "rank": 153,
+   "rank": 157,
    "model": "BB3424LW",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -4525,7 +4629,7 @@
    "image": null
   },
   {
-   "rank": 154,
+   "rank": 158,
    "model": "BDF424VDX",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -4548,7 +4652,7 @@
    "image": null
   },
   {
-   "rank": 155,
+   "rank": 159,
    "model": "BDF3024DB",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -4571,7 +4675,7 @@
    "image": null
   },
   {
-   "rank": 156,
+   "rank": 160,
    "model": "BDF3024DW",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -4594,7 +4698,7 @@
    "image": null
   },
   {
-   "rank": 157,
+   "rank": 161,
    "model": "BDF3024DX",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -4617,7 +4721,7 @@
    "image": null
   },
   {
-   "rank": 158,
+   "rank": 162,
    "model": "BDJ44SLS",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -4640,7 +4744,7 @@
    "image": null
   },
   {
-   "rank": 159,
+   "rank": 163,
    "model": "BDJ3424DB",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -4663,7 +4767,7 @@
    "image": null
   },
   {
-   "rank": 160,
+   "rank": 164,
    "model": "BDJ3424VB",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -4686,7 +4790,7 @@
    "image": null
   },
   {
-   "rank": 161,
+   "rank": 165,
    "model": "BF3424CW",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -4709,7 +4813,7 @@
    "image": null
   },
   {
-   "rank": 162,
+   "rank": 166,
    "model": "BF15424BX",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -4732,7 +4836,7 @@
    "image": null
   },
   {
-   "rank": 163,
+   "rank": 167,
    "model": "BKDD435J2",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -4755,7 +4859,7 @@
    "image": null
   },
   {
-   "rank": 164,
+   "rank": 168,
    "model": "BKDD3435J",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -4778,7 +4882,7 @@
    "image": null
   },
   {
-   "rank": 165,
+   "rank": 169,
    "model": "BKDI137DS",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -4801,7 +4905,7 @@
    "image": null
   },
   {
-   "rank": 166,
+   "rank": 170,
    "model": "BKDI144LB",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -4824,7 +4928,7 @@
    "image": null
   },
   {
-   "rank": 167,
+   "rank": 171,
    "model": "SBV4EBX33E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SBV4EBX33E/01",
@@ -4858,7 +4962,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 168,
+   "rank": 172,
    "model": "SBV4HVX14E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SBV4HVX14E",
@@ -4892,7 +4996,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 169,
+   "rank": 173,
    "model": "SMS4ELI06F",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMS4ELI06F",
@@ -4926,7 +5030,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 170,
+   "rank": 174,
    "model": "SMS4EMI06E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMS4EMI06E",
@@ -4960,7 +5064,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 171,
+   "rank": 175,
    "model": "SPS4EMI17E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SPS4EMI17E",
@@ -4994,7 +5098,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 172,
+   "rank": 176,
    "model": "SPV4EMX10F",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SPV4EMX10F",
@@ -5028,7 +5132,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 173,
+   "rank": 177,
    "model": "SPV4EMX11E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SPV4EMX11E",
@@ -5062,7 +5166,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 174,
+   "rank": 178,
    "model": "SPV4EMX17E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SPV4EMX17E",
@@ -5096,7 +5200,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 175,
+   "rank": 179,
    "model": "SPV4EMX24F",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SPV4EMX24F/38",
@@ -5122,7 +5226,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 176,
+   "rank": 180,
    "model": "SBD6ECX21E",
    "salesName": "Bosch Série 6",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SBD6ECX21E",
@@ -5156,7 +5260,7 @@
    "deviceSlug": "bosch-serie-6"
   },
   {
-   "rank": 177,
+   "rank": 181,
    "model": "SMD6ECX21E",
    "salesName": "Bosch Série 6",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMD6ECX21E",
@@ -5190,7 +5294,7 @@
    "deviceSlug": "bosch-serie-6"
   },
   {
-   "rank": 178,
+   "rank": 182,
    "model": "SMS6ECC12E",
    "salesName": "Bosch Série 6",
    "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SMS6ECC12E/01",
@@ -5224,7 +5328,7 @@
    "deviceSlug": "bosch-serie-6"
   },
   {
-   "rank": 179,
+   "rank": 183,
    "model": "SMS6ECW04E",
    "salesName": "Bosch Série 6",
    "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SMS6ECW04E/38",
@@ -5258,7 +5362,7 @@
    "deviceSlug": "bosch-serie-6"
   },
   {
-   "rank": 180,
+   "rank": 184,
    "model": "SMS6ECW05E",
    "salesName": "Bosch Série 6",
    "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SMS6ECW05E/38",
@@ -5284,7 +5388,7 @@
    "deviceSlug": "bosch-serie-6"
   },
   {
-   "rank": 181,
+   "rank": 185,
    "model": "SMV6ECX22E",
    "salesName": "Bosch Série 6",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV6ECX22E",
@@ -5318,7 +5422,7 @@
    "deviceSlug": "bosch-serie-6"
   },
   {
-   "rank": 182,
+   "rank": 186,
    "model": "32002669 - CF 6B4F0W",
    "salesName": "Candy Rapidò",
    "salesNameSource": "https://www.candy-home.com/fr_FR/lave-vaisselle/32002669/cf-6b4f0w/",
@@ -5343,7 +5447,7 @@
    "image": null
   },
   {
-   "rank": 183,
+   "rank": 187,
    "model": "32901692 - CS 4C4L0W",
    "salesName": "Candy Rapidò",
    "salesNameSource": "https://www.candy-home.com/fr_FR/lave-vaisselle/32901692/cs-4c4l0w/",
@@ -5368,7 +5472,7 @@
    "image": null
   },
   {
-   "rank": 184,
+   "rank": 188,
    "model": "DBJ422DQX",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -5391,7 +5495,7 @@
    "image": null
   },
   {
-   "rank": 185,
+   "rank": 189,
    "model": "DBJ434DQA",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -5414,7 +5518,7 @@
    "image": null
   },
   {
-   "rank": 186,
+   "rank": 190,
    "model": "DCJ422QSX",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -5437,7 +5541,7 @@
    "image": null
   },
   {
-   "rank": 187,
+   "rank": 191,
    "model": "DCJ424DQX",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -5460,7 +5564,7 @@
    "image": null
   },
   {
-   "rank": 188,
+   "rank": 192,
    "model": "DCJ434DB",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -5483,7 +5587,7 @@
    "image": null
   },
   {
-   "rank": 189,
+   "rank": 193,
    "model": "DCJ532DQX",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -5506,7 +5610,7 @@
    "image": null
   },
   {
-   "rank": 190,
+   "rank": 194,
    "model": "DCJ534DQX",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -5529,7 +5633,7 @@
    "image": null
   },
   {
-   "rank": 191,
+   "rank": 195,
    "model": "DFP3127DS",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -5552,7 +5656,7 @@
    "image": null
   },
   {
-   "rank": 192,
+   "rank": 196,
    "model": "DFP3127DW",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -5575,7 +5679,7 @@
    "image": null
   },
   {
-   "rank": 193,
+   "rank": 197,
    "model": "DKLV4432J",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -5598,7 +5702,7 @@
    "image": null
   },
   {
-   "rank": 194,
+   "rank": 198,
    "model": "DSE3424LW",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -5621,7 +5725,7 @@
    "image": null
   },
   {
-   "rank": 195,
+   "rank": 199,
    "model": "DSF33526X",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -5644,7 +5748,7 @@
    "image": null
   },
   {
-   "rank": 196,
+   "rank": 200,
    "model": "DSF34524W",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -5667,7 +5771,7 @@
    "image": null
   },
   {
-   "rank": 197,
+   "rank": 201,
    "model": "DSF34524X",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -5690,7 +5794,7 @@
    "image": null
   },
   {
-   "rank": 198,
+   "rank": 202,
    "model": "DV301044J",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -5713,7 +5817,7 @@
    "image": null
   },
   {
-   "rank": 199,
+   "rank": 203,
    "model": "DWF147DS",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -5736,7 +5840,7 @@
    "image": null
   },
   {
-   "rank": 200,
+   "rank": 204,
    "model": "DWF3128DS",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -5759,7 +5863,7 @@
    "image": null
   },
   {
-   "rank": 201,
+   "rank": 205,
    "model": "DWF3137DS",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -5782,7 +5886,7 @@
    "image": null
   },
   {
-   "rank": 202,
+   "rank": 206,
    "model": "DWF3137DW",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -5805,7 +5909,7 @@
    "image": null
   },
   {
-   "rank": 203,
+   "rank": 207,
    "model": "DWJ3137DS",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -5828,7 +5932,7 @@
    "image": null
   },
   {
-   "rank": 204,
+   "rank": 208,
    "model": "H4ITP53W_869993353330",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -5859,7 +5963,7 @@
    }
   },
   {
-   "rank": 205,
+   "rank": 209,
    "model": "HA3ITB14B3N6W_869993353270",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -5890,7 +5994,7 @@
    }
   },
   {
-   "rank": 206,
+   "rank": 210,
    "model": "32002427 - XF 6B2M3PW",
    "salesName": "Haier I-Pro Shine Series 5",
    "salesNameSource": "https://www.haier-europe.com/fr_FR/lave-vaisselle/32002427/xf-6b2m3pw/",
@@ -5912,18 +6016,10 @@
    "gtins": [
     "08059019063157"
    ],
-   "eck": {
-    "m": 16,
-    "db": 42,
-    "b": 60,
-    "nr": "1640968",
-    "k": 66,
-    "w": 9.5
-   },
    "deviceSlug": "haier-i-pro-shine-series-5"
   },
   {
-   "rank": 207,
+   "rank": 211,
    "model": "32002477 - XF 6B2M3PX",
    "salesName": "Haier I-Pro Shine Series 5",
    "salesNameSource": "https://www.haier-europe.com/fr_FR/lave-vaisselle/32002477/xf-6b2m3px/",
@@ -5945,18 +6041,10 @@
    "gtins": [
     "08059019070162"
    ],
-   "eck": {
-    "m": 16,
-    "db": 42,
-    "b": 60,
-    "nr": "1640974",
-    "k": 66,
-    "w": 9.5
-   },
    "deviceSlug": "haier-i-pro-shine-series-5"
   },
   {
-   "rank": 208,
+   "rank": 212,
    "model": "32002564 - XF 6B0M3PDA",
    "salesName": "Haier I-Pro Shine Series 5",
    "salesNameSource": "https://www.haier-europe.com/es_ES/products/32002564-xf-6b0m3pda",
@@ -5978,18 +6066,10 @@
    "gtins": [
     "08059019078823"
    ],
-   "eck": {
-    "m": 16,
-    "db": 40,
-    "b": 60,
-    "nr": "1748935",
-    "k": 66,
-    "w": 9.5
-   },
    "deviceSlug": "haier-i-pro-shine-series-5"
   },
   {
-   "rank": 209,
+   "rank": 213,
    "model": "32002625 - XF 6B2M3PX1",
    "salesName": "Haier I-Pro Shine Series 5",
    "salesNameSource": "https://www.haier-europe.com/fr_FR/lave-vaisselle/32002625/xf-6b2m3px1/",
@@ -6011,18 +6091,10 @@
    "gtins": [
     "08059019092164"
    ],
-   "eck": {
-    "m": 16,
-    "db": 42,
-    "b": 60,
-    "nr": "1864742",
-    "k": 66,
-    "w": 9.5
-   },
    "deviceSlug": "haier-i-pro-shine-series-5"
   },
   {
-   "rank": 210,
+   "rank": 214,
    "model": "32901672 - XS 6A0M4PDB",
    "salesName": "Haier I-Pro Shine Series 6",
    "salesNameSource": "https://www.haier-europe.com/fr_FR/lave-vaisselle/32901672/xs-6a0m4pdb/",
@@ -6044,18 +6116,10 @@
    "gtins": [
     "08059019063171"
    ],
-   "eck": {
-    "m": 16,
-    "db": 40,
-    "b": 60,
-    "nr": "1860798",
-    "k": 55,
-    "w": 9.5
-   },
    "deviceSlug": "haier-i-pro-shine-series-6"
   },
   {
-   "rank": 211,
+   "rank": 215,
    "model": "32901748 - XS 4A4M4PB",
    "salesName": "Haier I-Pro Shine Series 6",
    "salesNameSource": "https://www.haier-europe.com/fr_FR/lave-vaisselle/32901748/xs-4a4m4pb/",
@@ -6077,18 +6141,10 @@
    "gtins": [
     "08059019078991"
    ],
-   "eck": {
-    "m": 14,
-    "db": 44,
-    "b": 60,
-    "nr": "1640971",
-    "k": 54,
-    "w": 9.5
-   },
    "deviceSlug": "haier-i-pro-shine-series-6"
   },
   {
-   "rank": 212,
+   "rank": 216,
    "model": "32901971 - XS 36A0M4SS",
    "salesName": "Haier I-Pro Shine Series 6",
    "salesNameSource": "https://www.haier-europe.com/fr_FR/lave-vaisselle/32901971/xs-36a0m4ss/",
@@ -6110,18 +6166,10 @@
    "gtins": [
     "08059019124063"
    ],
-   "eck": {
-    "m": 16,
-    "db": 40,
-    "b": 60,
-    "nr": "2651916",
-    "k": 55,
-    "w": 9.5
-   },
    "deviceSlug": "haier-i-pro-shine-series-6"
   },
   {
-   "rank": 213,
+   "rank": 217,
    "model": "32002428 - XF 6A0M4PDX",
    "salesName": "Haier I-Pro Shine Series 7",
    "salesNameSource": "https://www.haier-europe.com/fr_FR/lave-vaisselle/32002428/xf-6a0m4pdx/",
@@ -6143,18 +6191,10 @@
    "gtins": [
     "08059019063164"
    ],
-   "eck": {
-    "m": 16,
-    "db": 40,
-    "b": 60,
-    "nr": "1860753",
-    "k": 55,
-    "w": 9.5
-   },
    "deviceSlug": "haier-i-pro-shine-series-7"
   },
   {
-   "rank": 214,
+   "rank": 218,
    "model": "32002595 - XF 4A4M4PX",
    "salesName": "Haier I-Pro Shine Series 7",
    "salesNameSource": "https://www.haier-europe.com/fr_FR/lave-vaisselle/32002595/xf-4a4m4px/",
@@ -6176,18 +6216,10 @@
    "gtins": [
     "08059019082073"
    ],
-   "eck": {
-    "m": 14,
-    "db": 44,
-    "b": 60,
-    "nr": "1748923",
-    "k": 54,
-    "w": 9.5
-   },
    "deviceSlug": "haier-i-pro-shine-series-7"
   },
   {
-   "rank": 215,
+   "rank": 219,
    "model": "32002598 - XF 4A4M4PA",
    "salesName": "Haier I-Pro Shine Series 7",
    "salesNameSource": "https://www.haier-europe.com/fr_FR/lave-vaisselle/32002598/xf-4a4m4pa/",
@@ -6209,18 +6241,10 @@
    "gtins": [
     "08059019082202"
    ],
-   "eck": {
-    "m": 14,
-    "db": 44,
-    "b": 60,
-    "nr": "1640973",
-    "k": 54,
-    "w": 9.5
-   },
    "deviceSlug": "haier-i-pro-shine-series-7"
   },
   {
-   "rank": 216,
+   "rank": 220,
    "model": "32002600 - XF 4A4M4PW",
    "salesName": "Haier I-Pro Shine Series 7",
    "salesNameSource": "https://www.haier-europe.com/fr_FR/lave-vaisselle/32002600/xf-4a4m4pw/",
@@ -6242,18 +6266,10 @@
    "gtins": [
     "08059019082226"
    ],
-   "eck": {
-    "m": 14,
-    "db": 44,
-    "b": 60,
-    "nr": "1641006",
-    "k": 54,
-    "w": 9.5
-   },
    "deviceSlug": "haier-i-pro-shine-series-7"
   },
   {
-   "rank": 217,
+   "rank": 221,
    "model": "32002646 - XF 4A4M4PB",
    "salesName": "Haier I-Pro Shine Series 7",
    "salesNameSource": "https://www.haier-europe.com/fr_FR/lave-vaisselle/32002646/xf-4a4m4pb/",
@@ -6275,18 +6291,10 @@
    "gtins": [
     "08059019093208"
    ],
-   "eck": {
-    "m": 14,
-    "db": 44,
-    "b": 60,
-    "nr": "2008604",
-    "k": 54,
-    "w": 9.5
-   },
    "deviceSlug": "haier-i-pro-shine-series-7"
   },
   {
-   "rank": 218,
+   "rank": 222,
    "model": "KDLV434SJ",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -6309,7 +6317,7 @@
    "image": null
   },
   {
-   "rank": 219,
+   "rank": 223,
    "model": "LVC147W",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -6332,7 +6340,7 @@
    "image": null
   },
   {
-   "rank": 220,
+   "rank": 224,
    "model": "LVC328S",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -6355,7 +6363,7 @@
    "image": null
   },
   {
-   "rank": 221,
+   "rank": 225,
    "model": "LVC328W",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -6378,7 +6386,7 @@
    "image": null
   },
   {
-   "rank": 222,
+   "rank": 226,
    "model": "LVC337B",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -6401,7 +6409,7 @@
    "image": null
   },
   {
-   "rank": 223,
+   "rank": 227,
    "model": "LVC337S",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -6424,7 +6432,7 @@
    "image": null
   },
   {
-   "rank": 224,
+   "rank": 228,
    "model": "LVC337W",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -6447,7 +6455,7 @@
    "image": null
   },
   {
-   "rank": 225,
+   "rank": 229,
    "model": "LVE334J",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -6470,7 +6478,7 @@
    "image": null
   },
   {
-   "rank": 226,
+   "rank": 230,
    "model": "12852280 - G7040 SC F BW230 1.9 AutoDos",
    "salesName": "Miele G 7040 SC AutoDos",
    "salesNameSource": "https://www.miele.fr/product/12852280/lave-vaisselle-posable-g-7040-sc-autodos-blanc-brillant",
@@ -6504,7 +6512,7 @@
    "deviceSlug": "miele-g-7040-sc-autodos"
   },
   {
-   "rank": 227,
+   "rank": 231,
    "model": "12852320 - G7042 SC F BW230 1.9 AutoDos",
    "salesName": "Miele G 7042 SC AutoDos",
    "salesNameSource": "https://www.miele.fr/product/12852320/lave-vaisselle-posable-g-7042-sc-autodos-blanc-brillant",
@@ -6538,7 +6546,7 @@
    "deviceSlug": "miele-g-7042-sc-autodos"
   },
   {
-   "rank": 228,
+   "rank": 232,
    "model": "12428210 G 7210 SC Front cs",
    "salesName": "Miele G 7210 SC Front",
    "salesNameSource": "https://www.miele.fr/product/12428210/lave-vaisselle-posable-g-7210-sc-front-facade-cleansteel-inox-antitrace",
@@ -6564,7 +6572,7 @@
    "deviceSlug": "miele-g-7210-sc-front"
   },
   {
-   "rank": 229,
+   "rank": 233,
    "model": "12428300 G 7210 SCi os",
    "salesName": "Miele G 7210 SCi",
    "salesNameSource": "https://www.miele.fr/product/12428300/lave-vaisselle-integre-g-7210-sci-noir-obsidien",
@@ -6590,7 +6598,7 @@
    "deviceSlug": "miele-g-7210-sci"
   },
   {
-   "rank": 230,
+   "rank": 234,
    "model": "12428310 G 7210 SCi cs",
    "salesName": "Miele G 7210 SCi",
    "salesNameSource": "https://www.miele.fr/product/12428310/lave-vaisselle-integre-g-7210-sci-inox-cleansteel-inox-antitrace",
@@ -6616,7 +6624,7 @@
    "deviceSlug": "miele-g-7210-sci"
   },
   {
-   "rank": 231,
+   "rank": 235,
    "model": "12428320 G 7260 SCVi ed",
    "salesName": "Miele G 7260 SCVi",
    "salesNameSource": "https://www.miele.fr/product/12428320/lave-vaisselle-totalement-integrable-g-7260-scvi-acier-inoxydable",
@@ -6642,7 +6650,7 @@
    "deviceSlug": "miele-g-7260-scvi"
   },
   {
-   "rank": 232,
+   "rank": 236,
    "model": "12428340 G 7293 SCVi Excellence ed",
    "salesName": "Miele G 7293 SCVi Excellence",
    "salesNameSource": "https://www.miele.fr/product/12428340/lave-vaisselle-totalement-integrable-g-7293-scvi-excellence-acier-inoxydable",
@@ -6668,7 +6676,7 @@
    "deviceSlug": "miele-g-7293-scvi-excellence"
   },
   {
-   "rank": 233,
+   "rank": 237,
    "model": "12428350 G 7298 SCVi XXL Excellence ed",
    "salesName": "Miele G 7298 SCVi XXL Excellence",
    "salesNameSource": "https://www.miele.fr/product/12428350/lave-vaisselle-totalement-integrable-xxl-g-7298-scvi-xxl-excellence-acier-inoxydable",
@@ -6694,7 +6702,7 @@
    "deviceSlug": "miele-g-7298-scvi-xxl-excellence"
   },
   {
-   "rank": 234,
+   "rank": 238,
    "model": "12428360 G 7600 SC AutoDos bw",
    "salesName": "Miele G 7600 SC AutoDos",
    "salesNameSource": "https://www.miele.fr/product/12428360/lave-vaisselle-posable-g-7600-sc-autodos-blanc-brillant",
@@ -6720,7 +6728,7 @@
    "deviceSlug": "miele-g-7600-sc-autodos"
   },
   {
-   "rank": 235,
+   "rank": 239,
    "model": "12428380 G 7600 SCi AutoDos cs",
    "salesName": "Miele G 7600 SCi AutoDos",
    "salesNameSource": "https://www.miele.fr/product/12428380/lave-vaisselle-integre-g-7600-sci-autodos-inox-cleansteel-inox-antitrace",
@@ -6746,7 +6754,7 @@
    "deviceSlug": "miele-g-7600-sci-autodos"
   },
   {
-   "rank": 236,
+   "rank": 240,
    "model": "12428370 G 7600 SCU AutoDos cs",
    "salesName": "Miele G 7600 SCU AutoDos",
    "salesNameSource": "https://www.miele.fr/product/12428370/lave-vaisselle-encastrable-g-7600-scu-autodos-inox-cleansteel-inox-antitrace",
@@ -6772,7 +6780,7 @@
    "deviceSlug": "miele-g-7600-scu-autodos"
   },
   {
-   "rank": 237,
+   "rank": 241,
    "model": "12428390 G 7623 SC AutoDos Excell bw",
    "salesName": "Miele G 7623 SC AutoDos Excellence",
    "salesNameSource": "https://www.miele.fr/product/12428390/lave-vaisselle-posable-g-7623-sc-autodos-excellence-blanc-brillant",
@@ -6798,7 +6806,7 @@
    "deviceSlug": "miele-g-7623-sc-autodos-excellence"
   },
   {
-   "rank": 238,
+   "rank": 242,
    "model": "12428400 G 7623 SC AutoDos Excell cs",
    "salesName": "Miele G 7623 SC AutoDos Excellence",
    "salesNameSource": "https://www.miele.fr/product/12428400/lave-vaisselle-posable-g-7623-sc-autodos-excellence-inox-cleansteel-inox-antitrace",
@@ -6824,7 +6832,7 @@
    "deviceSlug": "miele-g-7623-sc-autodos-excellence"
   },
   {
-   "rank": 239,
+   "rank": 243,
    "model": "12428410 G 7650 SCVi AutoDos os",
    "salesName": "Miele G 7650 SCVi AutoDos",
    "salesNameSource": "https://www.miele.fr/product/12428410/lave-vaisselle-totalement-integrable-g-7650-scvi-autodos-noir-obsidien",
@@ -6850,7 +6858,7 @@
    "deviceSlug": "miele-g-7650-scvi-autodos"
   },
   {
-   "rank": 240,
+   "rank": 244,
    "model": "12428420 G 7655 SCVi XXL AutoDos os",
    "salesName": "Miele G 7655 SCVi XXL AutoDos",
    "salesNameSource": "https://www.miele.fr/product/12428420/lave-vaisselle-totalement-integrable-xxl-g-7655-scvi-xxl-autodos-noir-obsidien",
@@ -6876,7 +6884,7 @@
    "deviceSlug": "miele-g-7655-scvi-xxl-autodos"
   },
   {
-   "rank": 241,
+   "rank": 245,
    "model": "12428430 G 7673 SCVi AutoDos Excell os",
    "salesName": "Miele G 7673 SCVi AutoDos Excellence",
    "salesNameSource": "https://www.miele.fr/product/12428430/lave-vaisselle-totalement-integrable-g-7673-scvi-autodos-excellence-noir-obsidien",
@@ -6902,7 +6910,7 @@
    "deviceSlug": "miele-g-7673-scvi-autodos-excellence"
   },
   {
-   "rank": 242,
+   "rank": 246,
    "model": "12428440 G 7678 SCVi XXL AutoDos Excell os",
    "salesName": "Miele G 7678 SCVi XXL AutoDos Excellence",
    "salesNameSource": "https://www.miele.fr/product/12428440/lave-vaisselle-totalement-integrable-xxl-g-7678-scvi-xxl-autodos-excellence-noir-obsidien",
@@ -6928,7 +6936,7 @@
    "deviceSlug": "miele-g-7678-scvi-xxl-autodos-excellence"
   },
   {
-   "rank": 243,
+   "rank": 247,
    "model": "12428450 G 7760 SCVi AutoDos os",
    "salesName": "Miele G 7760 SCVi AutoDos",
    "salesNameSource": "https://www.miele.fr/product/12428450/lave-vaisselle-totalement-integrable-g-7760-scvi-autodos-noir-obsidien",
@@ -6954,7 +6962,7 @@
    "deviceSlug": "miele-g-7760-scvi-autodos"
   },
   {
-   "rank": 244,
+   "rank": 248,
    "model": "12428470 G 7765 SCVi XXL AutoDos os",
    "salesName": "Miele G 7765 SCVi XXL AutoDos",
    "salesNameSource": "https://www.miele.fr/product/12428470/lave-vaisselle-totalement-integrable-xxl-g-7765-scvi-xxl-autodos-noir-obsidien",
@@ -6980,7 +6988,7 @@
    "deviceSlug": "miele-g-7765-scvi-xxl-autodos"
   },
   {
-   "rank": 245,
+   "rank": 249,
    "model": "12428480 G 7785 SCVi XXL AutoDos FF os",
    "salesName": "Miele G 7785 SCVi XXL AutoDos FF",
    "salesNameSource": "https://www.miele.fr/product/12428480/lave-vaisselle-totalement-integrable-xxl-g-7785-scvi-xxl-autodos-ff-noir-obsidien",
@@ -7006,7 +7014,7 @@
    "deviceSlug": "miele-g-7785-scvi-xxl-autodos-ff"
   },
   {
-   "rank": 246,
+   "rank": 250,
    "model": "12428500 G 7790 SCVi AutoDos K2O os",
    "salesName": "Miele G 7790 SCVi AutoDos K2O",
    "salesNameSource": "https://www.miele.fr/product/12428500/lave-vaisselle-totalement-integrable-g-7790-scvi-autodos-k2o-noir-obsidien",
@@ -7032,7 +7040,7 @@
    "deviceSlug": "miele-g-7790-scvi-autodos-k2o"
   },
   {
-   "rank": 247,
+   "rank": 251,
    "model": "12428510 G 7795 SCVi XXL AutoDos K2O os",
    "salesName": "Miele G 7795 SCVi XXL AutoDos K2O",
    "salesNameSource": "https://www.miele.fr/product/12428510/lave-vaisselle-totalement-integrable-xxl-g-7795-scvi-xxl-autodos-k2o-noir-obsidien",
@@ -7058,7 +7066,7 @@
    "deviceSlug": "miele-g-7795-scvi-xxl-autodos-k2o"
   },
   {
-   "rank": 248,
+   "rank": 252,
    "model": "12428530 G 7930 SCi AutoDos os",
    "salesName": "Miele G 7930 SCi AutoDos",
    "salesNameSource": "https://www.miele.fr/product/12428530/lave-vaisselle-integre-g-7930-sci-autodos-noir-obsidien",
@@ -7084,7 +7092,7 @@
    "deviceSlug": "miele-g-7930-sci-autodos"
   },
   {
-   "rank": 249,
+   "rank": 253,
    "model": "12428540 G 7980 SCVi AutoDos K2O os/cs",
    "salesName": "Miele G 7980 SCVi AutoDos K2O",
    "salesNameSource": "https://www.miele.fr/product/12428540/lave-vaisselle-totalement-integrable-g-7980-scvi-autodos-k2o-cleansteel-noir-obsidien",
@@ -7110,7 +7118,7 @@
    "deviceSlug": "miele-g-7980-scvi-autodos-k2o"
   },
   {
-   "rank": 250,
+   "rank": 254,
    "model": "12428560 G 7985 SCVi XXL AutoDos K2O os/cs",
    "salesName": "Miele G 7985 SCVi XXL AutoDos K2O",
    "salesNameSource": "https://www.miele.fr/product/12428560/lave-vaisselle-totalement-integrable-xxl-g-7985-scvi-xxl-autodos-k2o-cleansteel-noir-obsidien",
@@ -7136,7 +7144,7 @@
    "deviceSlug": "miele-g-7985-scvi-xxl-autodos-k2o"
   },
   {
-   "rank": 251,
+   "rank": 255,
    "model": "SCJ432QSB",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -7159,7 +7167,7 @@
    "image": null
   },
   {
-   "rank": 252,
+   "rank": 256,
    "model": "SN23EC03ME",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN23EC03ME",
@@ -7193,7 +7201,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 253,
+   "rank": 257,
    "model": "SN23EC05ME",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN23EC05ME",
@@ -7227,7 +7235,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 254,
+   "rank": 258,
    "model": "SN23EC22AE",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN23EC22AE",
@@ -7261,7 +7269,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 255,
+   "rank": 259,
    "model": "SN23EI00ME",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN23EI00ME/01",
@@ -7287,7 +7295,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 256,
+   "rank": 260,
    "model": "SN23EI03KE",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN23EI03KE",
@@ -7321,7 +7329,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 257,
+   "rank": 261,
    "model": "SN23EI03ME",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN23EI03ME",
@@ -7355,7 +7363,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 258,
+   "rank": 262,
    "model": "SN23EI03MF",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN23EI03MF/39",
@@ -7381,7 +7389,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 259,
+   "rank": 263,
    "model": "SN23EW03KE",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN23EW03KE",
@@ -7415,7 +7423,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 260,
+   "rank": 264,
    "model": "SN23EW03ME",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN23EW03ME",
@@ -7449,7 +7457,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 261,
+   "rank": 265,
    "model": "SN23HI02KE",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN23HI02KE",
@@ -7483,7 +7491,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 262,
+   "rank": 266,
    "model": "SN23HW02KE",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN23HW02KE",
@@ -7517,7 +7525,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 263,
+   "rank": 267,
    "model": "SN23HW02ME",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN23HW02ME",
@@ -7551,7 +7559,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 264,
+   "rank": 268,
    "model": "SN53ES25CE",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN53ES25CE",
@@ -7585,7 +7593,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 265,
+   "rank": 269,
    "model": "SN63E800ME",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN63E800ME",
@@ -7619,7 +7627,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 266,
+   "rank": 270,
    "model": "SN63EX06VE",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN63EX06VE/01",
@@ -7653,7 +7661,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 267,
+   "rank": 271,
    "model": "SN63H801ME",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN63H801ME/40",
@@ -7687,7 +7695,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 268,
+   "rank": 272,
    "model": "SR63EX24MF",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SR63EX24MF",
@@ -7713,7 +7721,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 269,
+   "rank": 273,
    "model": "SR63EX25ME",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SR63EX25ME",
@@ -7747,7 +7755,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 270,
+   "rank": 274,
    "model": "SN25EI09CE",
    "salesName": "Siemens iQ500",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN25EI09CE/38",
@@ -7773,7 +7781,7 @@
    "deviceSlug": "siemens-iq500"
   },
   {
-   "rank": 271,
+   "rank": 275,
    "model": "SN25EW09CE",
    "salesName": "Siemens iQ500",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN25EW09CE",
@@ -7799,7 +7807,7 @@
    "deviceSlug": "siemens-iq500"
   },
   {
-   "rank": 272,
+   "rank": 276,
    "model": "SN25EW11CE",
    "salesName": "Siemens iQ500",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN25EW11CE/01",
@@ -7825,7 +7833,7 @@
    "deviceSlug": "siemens-iq500"
   },
   {
-   "rank": 273,
+   "rank": 277,
    "model": "SN25EW13CE",
    "salesName": "Siemens iQ500",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN25EW13CE",
@@ -7859,7 +7867,7 @@
    "deviceSlug": "siemens-iq500"
   },
   {
-   "rank": 274,
+   "rank": 278,
    "model": "SR65EX09ME",
    "salesName": "Siemens iQ500",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SR65EX09ME",
@@ -7893,7 +7901,7 @@
    "deviceSlug": "siemens-iq500"
   },
   {
-   "rank": 275,
+   "rank": 279,
    "model": "VFP337ES",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -7916,7 +7924,7 @@
    "image": null
   },
   {
-   "rank": 276,
+   "rank": 280,
    "model": "VFP337EW",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -7939,7 +7947,7 @@
    "image": null
   },
   {
-   "rank": 277,
+   "rank": 281,
    "model": "VH3772J",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -7962,7 +7970,7 @@
    "image": null
   },
   {
-   "rank": 278,
+   "rank": 282,
    "model": "W8F HS61X_859991730890",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -7985,7 +7993,7 @@
    "image": null
   },
   {
-   "rank": 279,
+   "rank": 283,
    "model": "WH2FTD14C6N6X_869993362090",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -8016,7 +8024,7 @@
    }
   },
   {
-   "rank": 280,
+   "rank": 284,
    "model": "WH6ITC14B4N6LW_869993319030",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -8047,7 +8055,69 @@
    }
   },
   {
-   "rank": 281,
+   "rank": 285,
+   "model": "WH7IA15AM6T0_869993357040",
+   "placedOnMarketBy": "WHIRLPOOL",
+   "brandName": "Whirlpool",
+   "score": 9.3,
+   "calculated": "2026-04-07",
+   "spareParts": {
+    "yearsFrom": ">14",
+    "yearsTo": ">14"
+   },
+   "criteria": [
+    18.5,
+    18,
+    18.3,
+    20,
+    18.3
+   ],
+   "gtins": [
+    "08690842902017"
+   ],
+   "image": null,
+   "eck": {
+    "m": 15,
+    "db": 38,
+    "b": 60,
+    "nr": "2622251",
+    "k": 55,
+    "w": 9.9
+   }
+  },
+  {
+   "rank": 286,
+   "model": "WH8IA15AM6TS0_869993363960",
+   "placedOnMarketBy": "WHIRLPOOL",
+   "brandName": "Whirlpool",
+   "score": 9.3,
+   "calculated": "2026-06-15",
+   "spareParts": {
+    "yearsFrom": ">14",
+    "yearsTo": ">14"
+   },
+   "criteria": [
+    17.7,
+    18,
+    18.3,
+    20,
+    19.2
+   ],
+   "gtins": [
+    "08690842918896"
+   ],
+   "image": null,
+   "eck": {
+    "m": 15,
+    "db": 38,
+    "b": 60,
+    "nr": "2683552",
+    "k": 55,
+    "w": 9.9
+   }
+  },
+  {
+   "rank": 287,
    "model": "W8F HS61BS_859991730900",
    "salesName": "Whirlpool MaxiSpace",
    "salesNameSource": "https://www.whirlpool.fr/whirlpool-lavevaisselle-pose-libre-60-cm-maxispace-w8fhs61bs-859991730900/p",
@@ -8072,7 +8142,7 @@
    "deviceSlug": "whirlpool-maxispace"
   },
   {
-   "rank": 282,
+   "rank": 288,
    "model": "Bob lave-vaisselle",
    "placedOnMarketBy": "Daan Technologies",
    "score": 9.3,
@@ -8094,7 +8164,7 @@
    "image": null
   },
   {
-   "rank": 283,
+   "rank": 289,
    "model": "12852060 - G5612 SC F ED230 1.9 CS Front Active",
    "placedOnMarketBy": "Miele & Cie. KG",
    "brandName": "Miele",
@@ -8117,7 +8187,7 @@
    "image": null
   },
   {
-   "rank": 284,
+   "rank": 290,
    "model": "SBH4HB808E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SBH4HB808E",
@@ -8151,7 +8221,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 285,
+   "rank": 291,
    "model": "SBV4EU800E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SBV4EU800E",
@@ -8185,7 +8255,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 286,
+   "rank": 292,
    "model": "SBV4HU801E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SBV4HU801E/48",
@@ -8219,7 +8289,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 287,
+   "rank": 293,
    "model": "SMH4HB808E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMH4HB808E",
@@ -8253,7 +8323,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 288,
+   "rank": 294,
    "model": "SMS4EBW33E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMS4EBW33E",
@@ -8287,7 +8357,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 289,
+   "rank": 295,
    "model": "SMS4ECI26E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMS4ECI26E",
@@ -8321,7 +8391,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 290,
+   "rank": 296,
    "model": "SMS4ELW21E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMS4ELW21E",
@@ -8355,7 +8425,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 291,
+   "rank": 297,
    "model": "SMS4EMW06E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMS4EMW06E",
@@ -8389,7 +8459,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 292,
+   "rank": 298,
    "model": "SMV4HLX11E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV4HLX11E",
@@ -8423,7 +8493,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 293,
+   "rank": 299,
    "model": "SMV4HMX08E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV4HMX08E",
@@ -8457,7 +8527,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 294,
+   "rank": 300,
    "model": "SMV4HVX14E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV4HVX14E",
@@ -8491,7 +8561,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 295,
+   "rank": 301,
    "model": "SPI4HMS13E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SPI4HMS13E",
@@ -8525,7 +8595,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 296,
+   "rank": 302,
    "model": "SPS4EMI11E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SPS4EMI11E",
@@ -8559,7 +8629,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 297,
+   "rank": 303,
    "model": "SPS4EMW17E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SPS4EMW17E",
@@ -8593,7 +8663,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 298,
+   "rank": 304,
    "model": "SBV6ZB805E",
    "salesName": "Bosch Série 6",
    "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SBV6ZB805E/01",
@@ -8627,7 +8697,7 @@
    "deviceSlug": "bosch-serie-6"
   },
   {
-   "rank": 299,
+   "rank": 305,
    "model": "SBV6ZCX10E",
    "salesName": "Bosch Série 6",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SBV6ZCX10E",
@@ -8661,7 +8731,7 @@
    "deviceSlug": "bosch-serie-6"
   },
   {
-   "rank": 300,
+   "rank": 306,
    "model": "SMH6ECX12E",
    "salesName": "Bosch Série 6",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMH6ECX12E",
@@ -8695,7 +8765,7 @@
    "deviceSlug": "bosch-serie-6"
   },
   {
-   "rank": 301,
+   "rank": 307,
    "model": "SMH6ECX21E",
    "salesName": "Bosch Série 6",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMH6ECX21E",
@@ -8729,7 +8799,7 @@
    "deviceSlug": "bosch-serie-6"
   },
   {
-   "rank": 302,
+   "rank": 308,
    "model": "SMI6ZCS10E",
    "salesName": "Bosch Série 6",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMI6ZCS10E",
@@ -8763,7 +8833,7 @@
    "deviceSlug": "bosch-serie-6"
   },
   {
-   "rank": 303,
+   "rank": 309,
    "model": "SMV6ECX23E",
    "salesName": "Bosch Série 6",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV6ECX23E",
@@ -8797,7 +8867,7 @@
    "deviceSlug": "bosch-serie-6"
   },
   {
-   "rank": 304,
+   "rank": 310,
    "model": "SMV6ZB805E",
    "salesName": "Bosch Série 6",
    "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SMV6ZB805E/01",
@@ -8831,7 +8901,7 @@
    "deviceSlug": "bosch-serie-6"
   },
   {
-   "rank": 305,
+   "rank": 311,
    "model": "SMV6ZBX26E",
    "salesName": "Bosch Série 6",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV6ZBX26E",
@@ -8865,7 +8935,7 @@
    "deviceSlug": "bosch-serie-6"
   },
   {
-   "rank": 306,
+   "rank": 312,
    "model": "SMV6ZCX03E",
    "salesName": "Bosch Série 6",
    "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SMV6ZCX03E/22",
@@ -8899,7 +8969,7 @@
    "deviceSlug": "bosch-serie-6"
   },
   {
-   "rank": 307,
+   "rank": 313,
    "model": "SMV6ZCX10E",
    "salesName": "Bosch Série 6",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV6ZCX10E",
@@ -8933,7 +9003,7 @@
    "deviceSlug": "bosch-serie-6"
   },
   {
-   "rank": 308,
+   "rank": 314,
    "model": "SMV8YCX02E",
    "salesName": "Bosch Série 8",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV8YCX02E",
@@ -8964,10 +9034,11 @@
     "k": 54,
     "w": 9.5
    },
-   "deviceSlug": "bosch-serie-8"
+   "deviceSlug": "bosch-serie-8",
+   "oD": 1
   },
   {
-   "rank": 309,
+   "rank": 315,
    "model": "DCJ632DQX-02",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -8990,7 +9061,7 @@
    "image": null
   },
   {
-   "rank": 310,
+   "rank": 316,
    "model": "12852040 - G5611 SCi F ED230 1.9 CLST Active",
    "salesName": "Miele G 5611 SCi Active",
    "salesNameSource": "https://www.miele.fr/product/12852040/lave-vaisselle-integre-g-5611-sci-active-inox-cleansteel-inox-antitrace",
@@ -9021,10 +9092,11 @@
     "k": 54,
     "w": 8.2
    },
-   "deviceSlug": "miele-g-5611-sci-active"
+   "deviceSlug": "miele-g-5611-sci-active",
+   "oD": 1
   },
   {
-   "rank": 311,
+   "rank": 317,
    "model": "12852000 - G5611 SCU F ED230 1.9 CLST Active",
    "salesName": "Miele G 5611 SCU Active",
    "salesNameSource": "https://www.miele.fr/product/12852000/lave-vaisselle-encastrable-g-5611-scu-active-inox-cleansteel-inox-antitrace",
@@ -9058,7 +9130,7 @@
    "deviceSlug": "miele-g-5611-scu-active"
   },
   {
-   "rank": 312,
+   "rank": 318,
    "model": "12852070 - G5612 SCi F ED230 1.9 CLST Active",
    "salesName": "Miele G 5612 SCi Active",
    "salesNameSource": "https://www.miele.fr/product/12852070/lave-vaisselle-integre-g-5612-sci-active-inox-cleansteel-inox-antitrace",
@@ -9089,10 +9161,11 @@
     "k": 54,
     "w": 8.2
    },
-   "deviceSlug": "miele-g-5612-sci-active"
+   "deviceSlug": "miele-g-5612-sci-active",
+   "oD": 1
   },
   {
-   "rank": 313,
+   "rank": 319,
    "model": "12852110 - G5656 SCVi XXL F ED230 1.9 Active",
    "salesName": "Miele G 5656 SCVi XXL Active",
    "salesNameSource": "https://www.miele.fr/product/12852110/lave-vaisselle-totalement-integrable-xxl-g-5656-scvi-xxl-active-acier-inoxydable",
@@ -9126,7 +9199,7 @@
    "deviceSlug": "miele-g-5656-scvi-xxl-active"
   },
   {
-   "rank": 314,
+   "rank": 320,
    "model": "12852150 - G5811 SC F ED230 1.9 ActivePlus CS Front",
    "salesName": "Miele G 5811 SC Front Active Plus",
    "salesNameSource": "https://www.miele.fr/product/12852150/lave-vaisselle-posable-g-5811-sc-front-active-plus-facade-cleansteel-inox-antitrace",
@@ -9149,10 +9222,11 @@
     "04002516908425"
    ],
    "image": null,
-   "deviceSlug": "miele-g-5811-sc-front-active-plus"
+   "deviceSlug": "miele-g-5811-sc-front-active-plus",
+   "oD": 1
   },
   {
-   "rank": 315,
+   "rank": 321,
    "model": "12852190 - G5812 SC F ED230 1.9 ActivePlus CS Front",
    "salesName": "Miele G 5812 SC Front Active Plus",
    "salesNameSource": "https://www.miele.fr/product/12852190/lave-vaisselle-posable-g-5812-sc-front-active-plus-facade-cleansteel-inox-antitrace",
@@ -9175,10 +9249,11 @@
     "04002516908463"
    ],
    "image": null,
-   "deviceSlug": "miele-g-5812-sc-front-active-plus"
+   "deviceSlug": "miele-g-5812-sc-front-active-plus",
+   "oD": 1
   },
   {
-   "rank": 316,
+   "rank": 322,
    "model": "S175EAX16E",
    "salesName": "Neff N 50",
    "salesNameSource": "https://www.neff-home.com/fr/liste-des-produits/S175EAX16E",
@@ -9212,7 +9287,7 @@
    "deviceSlug": "neff-n-50"
   },
   {
-   "rank": 317,
+   "rank": 323,
    "model": "S175HCX03E",
    "salesName": "Neff N 50",
    "salesNameSource": "https://www.neff-home.com/fr/liste-des-produits/S175HCX03E",
@@ -9246,7 +9321,7 @@
    "deviceSlug": "neff-n-50"
   },
   {
-   "rank": 318,
+   "rank": 324,
    "model": "S275EAX16E",
    "salesName": "Neff N 50",
    "salesNameSource": "https://www.neff-home.com/fr/liste-des-produits/S275EAX16E",
@@ -9280,7 +9355,7 @@
    "deviceSlug": "neff-n-50"
   },
   {
-   "rank": 319,
+   "rank": 325,
    "model": "S875EMX35E",
    "salesName": "Neff N 50",
    "salesNameSource": "https://www.neff-home.com/fr/liste-des-produits/S875EMX35E",
@@ -9314,7 +9389,7 @@
    "deviceSlug": "neff-n-50"
   },
   {
-   "rank": 320,
+   "rank": 326,
    "model": "S177ECX17E",
    "salesName": "Neff N 70",
    "salesNameSource": "https://www.neff-home.com/fr/liste-des-produits/S177ECX17E",
@@ -9345,10 +9420,11 @@
     "k": 54,
     "w": 9
    },
-   "deviceSlug": "neff-n-70"
+   "deviceSlug": "neff-n-70",
+   "oD": 1
   },
   {
-   "rank": 321,
+   "rank": 327,
    "model": "SN23HI05KE",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN23HI05KE/52",
@@ -9382,7 +9458,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 322,
+   "rank": 328,
    "model": "SN63E800VE",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN63E800VE",
@@ -9416,7 +9492,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 323,
+   "rank": 329,
    "model": "SN73H806CE",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN73H806CE/67",
@@ -9450,7 +9526,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 324,
+   "rank": 330,
    "model": "SN73HX16CE",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN73HX16CE",
@@ -9484,7 +9560,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 325,
+   "rank": 331,
    "model": "SN93E807CE",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN93E807CE",
@@ -9518,7 +9594,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 326,
+   "rank": 332,
    "model": "SR73EX25ME",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SR73EX25ME",
@@ -9552,7 +9628,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 327,
+   "rank": 333,
    "model": "SX63E800VE",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SX63E800VE",
@@ -9586,7 +9662,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 328,
+   "rank": 334,
    "model": "SX93E807CE",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SX93E807CE",
@@ -9620,7 +9696,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 329,
+   "rank": 335,
    "model": "SN65Z804CE",
    "salesName": "Siemens iQ500",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN65Z804CE",
@@ -9654,7 +9730,7 @@
    "deviceSlug": "siemens-iq500"
   },
   {
-   "rank": 330,
+   "rank": 336,
    "model": "SN65ZX11CS",
    "salesName": "Siemens iQ500",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN65ZX11CS",
@@ -9688,7 +9764,7 @@
    "deviceSlug": "siemens-iq500"
   },
   {
-   "rank": 331,
+   "rank": 337,
    "model": "SN75EX13CE",
    "salesName": "Siemens iQ500",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN75EX13CE",
@@ -9722,7 +9798,7 @@
    "deviceSlug": "siemens-iq500"
   },
   {
-   "rank": 332,
+   "rank": 338,
    "model": "SN75EX23CE",
    "salesName": "Siemens iQ500",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN75EX23CE",
@@ -9756,7 +9832,7 @@
    "deviceSlug": "siemens-iq500"
   },
   {
-   "rank": 333,
+   "rank": 339,
    "model": "SN95EX12CE",
    "salesName": "Siemens iQ500",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN95EX12CE/48",
@@ -9790,7 +9866,7 @@
    "deviceSlug": "siemens-iq500"
   },
   {
-   "rank": 334,
+   "rank": 340,
    "model": "SX65Z804CE",
    "salesName": "Siemens iQ500",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SX65Z804CE/44",
@@ -9824,7 +9900,7 @@
    "deviceSlug": "siemens-iq500"
   },
   {
-   "rank": 335,
+   "rank": 341,
    "model": "SX75EX04CE",
    "salesName": "Siemens iQ500",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SX75EX04CE",
@@ -9858,7 +9934,7 @@
    "deviceSlug": "siemens-iq500"
   },
   {
-   "rank": 336,
+   "rank": 342,
    "model": "SX75EX13CE",
    "salesName": "Siemens iQ500",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SX75EX13CE/01",
@@ -9892,7 +9968,7 @@
    "deviceSlug": "siemens-iq500"
   },
   {
-   "rank": 337,
+   "rank": 343,
    "model": "SX75EX23CE",
    "salesName": "Siemens iQ500",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SX75EX23CE",
@@ -9926,7 +10002,7 @@
    "deviceSlug": "siemens-iq500"
   },
   {
-   "rank": 338,
+   "rank": 344,
    "model": "SN87TX02CE",
    "salesName": "Siemens iQ700",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN87TX02CE",
@@ -9957,10 +10033,11 @@
     "k": 54,
     "w": 9.5
    },
-   "deviceSlug": "siemens-iq700"
+   "deviceSlug": "siemens-iq700",
+   "oD": 1
   },
   {
-   "rank": 339,
+   "rank": 345,
    "model": "GX890BT",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 9.2,
@@ -9979,7 +10056,7 @@
    "image": null
   },
   {
-   "rank": 340,
+   "rank": 346,
    "model": "12851970 - G5611 F ED230 1.9 Front Active",
    "placedOnMarketBy": "Miele & Cie. KG",
    "brandName": "Miele",
@@ -10010,7 +10087,7 @@
    }
   },
   {
-   "rank": 341,
+   "rank": 347,
    "model": "12851990 - G5611 SC F BW230 1.9 Active",
    "placedOnMarketBy": "Miele & Cie. KG",
    "brandName": "Miele",
@@ -10042,7 +10119,7 @@
    "deviceSlug": "miele-g5611-sc-f-bw230-1-9-active"
   },
   {
-   "rank": 342,
+   "rank": 348,
    "model": "12852050 - G5612 SC F BW230 1.9 Active",
    "placedOnMarketBy": "Miele & Cie. KG",
    "brandName": "Miele",
@@ -10065,7 +10142,7 @@
    "image": null
   },
   {
-   "rank": 343,
+   "rank": 349,
    "model": "12852120 - G5661 SCVi F ED230 1.9 DUOCLEAN",
    "placedOnMarketBy": "Miele & Cie. KG",
    "brandName": "Miele",
@@ -10088,7 +10165,7 @@
    "image": null
   },
   {
-   "rank": 344,
+   "rank": 350,
    "model": "BCF422DQD",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -10111,7 +10188,7 @@
    "image": null
   },
   {
-   "rank": 345,
+   "rank": 351,
    "model": "BCF422DQX",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -10134,7 +10211,7 @@
    "image": null
   },
   {
-   "rank": 346,
+   "rank": 352,
    "model": "SMI2HTS02E",
    "salesName": "Bosch Série 2",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMI2HTS02E",
@@ -10168,7 +10245,7 @@
    "deviceSlug": "bosch-serie-2"
   },
   {
-   "rank": 347,
+   "rank": 353,
    "model": "SMS2HVI02E",
    "salesName": "Bosch Série 2",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMS2HVI02E",
@@ -10202,7 +10279,7 @@
    "deviceSlug": "bosch-serie-2"
   },
   {
-   "rank": 348,
+   "rank": 354,
    "model": "SMV2HTX06E",
    "salesName": "Bosch Série 2",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV2HTX06E",
@@ -10236,7 +10313,7 @@
    "deviceSlug": "bosch-serie-2"
   },
   {
-   "rank": 349,
+   "rank": 355,
    "model": "SMV2HTX08E",
    "salesName": "Bosch Série 2",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV2HTX08E",
@@ -10270,7 +10347,7 @@
    "deviceSlug": "bosch-serie-2"
   },
   {
-   "rank": 350,
+   "rank": 356,
    "model": "SPS2HMI02E",
    "salesName": "Bosch Série 2",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SPS2HMI02E",
@@ -10304,7 +10381,7 @@
    "deviceSlug": "bosch-serie-2"
   },
   {
-   "rank": 351,
+   "rank": 357,
    "model": "SPV2HMX02E",
    "salesName": "Bosch Série 2",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SPV2HMX02E",
@@ -10338,7 +10415,7 @@
    "deviceSlug": "bosch-serie-2"
   },
   {
-   "rank": 352,
+   "rank": 358,
    "model": "SBH4HVX14E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SBH4HVX14E",
@@ -10372,7 +10449,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 353,
+   "rank": 359,
    "model": "SMH4EVX08E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMH4EVX08E",
@@ -10406,7 +10483,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 354,
+   "rank": 360,
    "model": "SMH4HVX14E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMH4HVX14E",
@@ -10440,7 +10517,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 355,
+   "rank": 361,
    "model": "SMS4ETI16E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMS4ETI16E",
@@ -10474,7 +10551,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 356,
+   "rank": 362,
    "model": "SMS4HMW08E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMS4HMW08E",
@@ -10508,7 +10585,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 357,
+   "rank": 363,
    "model": "SMV4EU800E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV4EU800E",
@@ -10542,7 +10619,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 358,
+   "rank": 364,
    "model": "SMV4HU801E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SMV4HU801E/46",
@@ -10576,7 +10653,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 359,
+   "rank": 365,
    "model": "SPS4EMI61E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SPS4EMI61E",
@@ -10610,7 +10687,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 360,
+   "rank": 366,
    "model": "12852030 - G5611 SCi F BW230 1.9 Active",
    "salesName": "Miele G 5611 SCi Active",
    "salesNameSource": "https://www.miele.fr/product/12852030/lave-vaisselle-integre-g-5611-sci-active-blanc-brillant",
@@ -10641,10 +10718,11 @@
     "k": 54,
     "w": 8.2
    },
-   "deviceSlug": "miele-g-5611-sci-active"
+   "deviceSlug": "miele-g-5611-sci-active",
+   "oD": 1
   },
   {
-   "rank": 361,
+   "rank": 367,
    "model": "12852090 - G5651 SCVi F ED230 1.9 Active",
    "salesName": "Miele G 5651 SCVi Active",
    "salesNameSource": "https://www.miele.fr/product/12852090/lave-vaisselle-totalement-integrable-g-5651-scvi-active-acier-inoxydable",
@@ -10678,7 +10756,7 @@
    "deviceSlug": "miele-g-5651-scvi-active"
   },
   {
-   "rank": 362,
+   "rank": 368,
    "model": "12852100 - G5652 SCVi F ED230 1.9 Active",
    "salesName": "Miele G 5652 SCVi Active",
    "salesNameSource": "https://www.miele.fr/product/12852100/lave-vaisselle-totalement-integrable-g-5652-scvi-active-acier-inoxydable",
@@ -10712,7 +10790,7 @@
    "deviceSlug": "miele-g-5652-scvi-active"
   },
   {
-   "rank": 363,
+   "rank": 369,
    "model": "12852130 - G5663 SCVi F ED230 1.9 Excellence",
    "salesName": "Miele G 5663 SCVi Active E",
    "salesNameSource": "https://www.miele.fr/product/12852130/lave-vaisselle-totalement-integrable-g-5663-scvi-active-e-acier-inoxydable",
@@ -10735,10 +10813,11 @@
     "04002516908401"
    ],
    "image": null,
-   "deviceSlug": "miele-g-5663-scvi-active-e"
+   "deviceSlug": "miele-g-5663-scvi-active-e",
+   "oD": 1
   },
   {
-   "rank": 364,
+   "rank": 370,
    "model": "12852140 - G5811 SC F BW230 1.9 Active Plus",
    "salesName": "Miele G 5811 SC Active Plus",
    "salesNameSource": "https://www.miele.fr/product/12852140/lave-vaisselle-posable-g-5811-sc-active-plus-blanc-brillant",
@@ -10769,10 +10848,11 @@
     "k": 54,
     "w": 8.2
    },
-   "deviceSlug": "miele-g-5811-sc-active-plus"
+   "deviceSlug": "miele-g-5811-sc-active-plus",
+   "oD": 1
   },
   {
-   "rank": 365,
+   "rank": 371,
    "model": "12852180 - G5812 SC F BW230 1.9 Active Plus",
    "salesName": "Miele G 5812 SC Active Plus",
    "salesNameSource": "https://www.miele.fr/product/12852180/lave-vaisselle-posable-g-5812-sc-active-plus-blanc-brillant",
@@ -10806,7 +10886,7 @@
    "deviceSlug": "miele-g-5812-sc-active-plus"
   },
   {
-   "rank": 366,
+   "rank": 372,
    "model": "12852210 - G5833 SC F BW230 1.9 Excellence",
    "salesName": "Miele G 5833 SC Active Plus E",
    "salesNameSource": "https://www.miele.fr/product/12852210/lave-vaisselle-posable-g-5833-sc-active-plus-e-blanc-brillant",
@@ -10832,7 +10912,7 @@
    "deviceSlug": "miele-g-5833-sc-active-plus-e"
   },
   {
-   "rank": 367,
+   "rank": 373,
    "model": "S155HTX04E",
    "salesName": "Neff N 50",
    "salesNameSource": "https://www.neff-home.com/fr/supportdetail/product/S155HTX04E/01",
@@ -10866,7 +10946,7 @@
    "deviceSlug": "neff-n-50"
   },
   {
-   "rank": 368,
+   "rank": 374,
    "model": "S175HVX07E",
    "salesName": "Neff N 50",
    "salesNameSource": "https://www.neff-home.com/fr/liste-des-produits/S175HVX07E",
@@ -10900,7 +10980,7 @@
    "deviceSlug": "neff-n-50"
   },
   {
-   "rank": 369,
+   "rank": 375,
    "model": "S275HTX06E",
    "salesName": "Neff N 50",
    "salesNameSource": "https://www.neff-home.com/fr/liste-des-produits/S275HTX06E",
@@ -10934,7 +11014,7 @@
    "deviceSlug": "neff-n-50"
   },
   {
-   "rank": 370,
+   "rank": 376,
    "model": "SN23HW05KE",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN23HW05KE",
@@ -10968,7 +11048,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 371,
+   "rank": 377,
    "model": "SN23HW05ME",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN23HW05ME/47",
@@ -11002,7 +11082,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 372,
+   "rank": 378,
    "model": "SN23HW07ME",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN23HW07ME",
@@ -11036,7 +11116,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 373,
+   "rank": 379,
    "model": "SN53HS03VE",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN53HS03VE",
@@ -11070,7 +11150,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 374,
+   "rank": 380,
    "model": "SN63HX03TE",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN63HX03TE",
@@ -11104,7 +11184,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 375,
+   "rank": 381,
    "model": "SN63HX03VE",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN63HX03VE",
@@ -11138,7 +11218,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 376,
+   "rank": 382,
    "model": "SN73HX03VE",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN73HX03VE",
@@ -11172,7 +11252,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 377,
+   "rank": 383,
    "model": "SX73HX03VE",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SX73HX03VE",
@@ -11206,7 +11286,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 378,
+   "rank": 384,
    "model": "7632697377 - BDFN26B4C0W",
    "placedOnMarketBy": "BEKO",
    "brandName": "Beko",
@@ -11229,7 +11309,7 @@
    "image": null
   },
   {
-   "rank": 379,
+   "rank": 385,
    "model": "GI8210X2TN",
    "salesName": "AEG Série 8000 CleaningPerformance",
    "salesNameSource": "https://www.aeg.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/gi8210x2tn/",
@@ -11251,7 +11331,7 @@
    "deviceSlug": "aeg-serie-8000-cleaningperformance"
   },
   {
-   "rank": 380,
+   "rank": 386,
    "model": "GF6200B2SNW",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 9.1,
@@ -11270,7 +11350,7 @@
    "image": null
   },
   {
-   "rank": 381,
+   "rank": 387,
    "model": "GF6200C2SNM",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 9.1,
@@ -11289,7 +11369,7 @@
    "image": null
   },
   {
-   "rank": 382,
+   "rank": 388,
    "model": "GF6201B2SNM",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 9.1,
@@ -11308,7 +11388,7 @@
    "image": null
   },
   {
-   "rank": 383,
+   "rank": 389,
    "model": "GN870BT",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 9.1,
@@ -11327,7 +11407,7 @@
    "image": null
   },
   {
-   "rank": 384,
+   "rank": 390,
    "model": "12851960 - G5611 F BW230 1.9 Active",
    "placedOnMarketBy": "Miele & Cie. KG",
    "brandName": "Miele",
@@ -11358,7 +11438,7 @@
    }
   },
   {
-   "rank": 385,
+   "rank": 391,
    "model": "12852080 - G5651 Vi F ED230 1.9 Active",
    "placedOnMarketBy": "Miele & Cie. KG",
    "brandName": "Miele",
@@ -11390,7 +11470,7 @@
    "deviceSlug": "miele-g5651-vi-f-ed230-1-9-active"
   },
   {
-   "rank": 386,
+   "rank": 392,
    "model": "SMS2HTI02E",
    "salesName": "Bosch Série 2",
    "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SMS2HTI02E/01",
@@ -11424,7 +11504,7 @@
    "deviceSlug": "bosch-serie-2"
   },
   {
-   "rank": 387,
+   "rank": 393,
    "model": "SMS2HTI06E",
    "salesName": "Bosch Série 2",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMS2HTI06E",
@@ -11458,7 +11538,7 @@
    "deviceSlug": "bosch-serie-2"
   },
   {
-   "rank": 388,
+   "rank": 394,
    "model": "SMS2HTI19E",
    "salesName": "Bosch Série 2",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMS2HTI19E",
@@ -11492,7 +11572,7 @@
    "deviceSlug": "bosch-serie-2"
   },
   {
-   "rank": 389,
+   "rank": 395,
    "model": "SMS2HTW02E",
    "salesName": "Bosch Série 2",
    "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SMS2HTW02E/01",
@@ -11526,7 +11606,7 @@
    "deviceSlug": "bosch-serie-2"
   },
   {
-   "rank": 390,
+   "rank": 396,
    "model": "SPS2HKI55E",
    "salesName": "Bosch Série 2",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SPS2HKI55E",
@@ -11560,7 +11640,7 @@
    "deviceSlug": "bosch-serie-2"
   },
   {
-   "rank": 391,
+   "rank": 397,
    "model": "SPS2HKW55E",
    "salesName": "Bosch Série 2",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SPS2HKW55E",
@@ -11594,7 +11674,7 @@
    "deviceSlug": "bosch-serie-2"
   },
   {
-   "rank": 392,
+   "rank": 398,
    "model": "SPS2HMW03E",
    "salesName": "Bosch Série 2",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SPS2HMW03E",
@@ -11628,7 +11708,7 @@
    "deviceSlug": "bosch-serie-2"
   },
   {
-   "rank": 393,
+   "rank": 399,
    "model": "SMS4HUW18E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMS4HUW18E",
@@ -11662,7 +11742,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 394,
+   "rank": 400,
    "model": "SMS8TCI04E",
    "salesName": "Bosch Série 8",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMS8TCI04E",
@@ -11693,10 +11773,11 @@
     "k": 54,
     "w": 9.5
    },
-   "deviceSlug": "bosch-serie-8"
+   "deviceSlug": "bosch-serie-8",
+   "oD": 1
   },
   {
-   "rank": 395,
+   "rank": 401,
    "model": "LVC144IB",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -11719,7 +11800,7 @@
    "image": null
   },
   {
-   "rank": 396,
+   "rank": 402,
    "model": "LVC144IX",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -11742,7 +11823,7 @@
    "image": null
   },
   {
-   "rank": 397,
+   "rank": 403,
    "model": "S175HTX06E",
    "salesName": "Neff N 50",
    "salesNameSource": "https://www.neff-home.com/fr/liste-des-produits/S175HTX06E",
@@ -11776,7 +11857,7 @@
    "deviceSlug": "neff-n-50"
   },
   {
-   "rank": 398,
+   "rank": 404,
    "model": "SR61HX17KE",
    "salesName": "Siemens iQ100",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SR61HX17KE",
@@ -11807,10 +11888,11 @@
     "k": 67,
     "w": 8.9
    },
-   "deviceSlug": "siemens-iq100"
+   "deviceSlug": "siemens-iq100",
+   "oD": 1
   },
   {
-   "rank": 399,
+   "rank": 405,
    "model": "SN73HX04TE",
    "salesName": "Siemens iQ300",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN73HX04TE/72",
@@ -11844,7 +11926,7 @@
    "deviceSlug": "siemens-iq300"
   },
   {
-   "rank": 400,
+   "rank": 406,
    "model": "SN65YX06CE",
    "salesName": "Siemens iQ500",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN65YX06CE",
@@ -11878,7 +11960,7 @@
    "deviceSlug": "siemens-iq500"
   },
   {
-   "rank": 401,
+   "rank": 407,
    "model": "SN27TI02CE",
    "salesName": "Siemens iQ700",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN27TI02CE/01",
@@ -11909,10 +11991,11 @@
     "k": 54,
     "w": 9.5
    },
-   "deviceSlug": "siemens-iq700"
+   "deviceSlug": "siemens-iq700",
+   "oD": 1
   },
   {
-   "rank": 402,
+   "rank": 408,
    "model": "7626697335 - BDFS26041WQ",
    "placedOnMarketBy": "BEKO",
    "brandName": "Beko",
@@ -11935,7 +12018,7 @@
    "image": null
   },
   {
-   "rank": 403,
+   "rank": 409,
    "model": "GI6210C2SN",
    "salesName": "AEG Série 6000 SmartSelect",
    "salesNameSource": "https://www.aeg.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/gi6210c2sn/",
@@ -11955,10 +12038,11 @@
     "07333394146256"
    ],
    "image": null,
-   "deviceSlug": "aeg-serie-6000-smartselect"
+   "deviceSlug": "aeg-serie-6000-smartselect",
+   "oD": 1
   },
   {
-   "rank": 404,
+   "rank": 410,
    "model": "GI8200X5TN",
    "salesName": "AEG Série 8000 CleaningPerformance",
    "salesNameSource": "https://www.aeg.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/gi8200x5tn/",
@@ -11980,7 +12064,7 @@
    "deviceSlug": "aeg-serie-8000-cleaningperformance"
   },
   {
-   "rank": 405,
+   "rank": 411,
    "model": "GT9200A2SNM",
    "salesName": "AEG Série 9000 Flexibility",
    "salesNameSource": "https://www.aeg.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/gt9200a2snm/",
@@ -12000,10 +12084,11 @@
     "07333394146942"
    ],
    "image": null,
-   "deviceSlug": "aeg-serie-9000-flexibility"
+   "deviceSlug": "aeg-serie-9000-flexibility",
+   "oD": 1
   },
   {
-   "rank": 406,
+   "rank": 412,
    "model": "GT9200A2SNT",
    "salesName": "AEG Série 9000 Flexibility",
    "salesNameSource": "https://www.aeg.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/gt9200a2snt/",
@@ -12023,10 +12108,11 @@
     "07333394153513"
    ],
    "image": null,
-   "deviceSlug": "aeg-serie-9000-flexibility"
+   "deviceSlug": "aeg-serie-9000-flexibility",
+   "oD": 1
   },
   {
-   "rank": 407,
+   "rank": 413,
    "model": "GX970XT",
    "salesName": "AEG Série 9000 XXL Max Flexibility",
    "salesNameSource": "https://www.aeg.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/gx970xt/",
@@ -12045,10 +12131,11 @@
    "gtins": [
     "07333394125114"
    ],
-   "deviceSlug": "aeg-serie-9000-xxl-max-flexibility"
+   "deviceSlug": "aeg-serie-9000-xxl-max-flexibility",
+   "oD": 1
   },
   {
-   "rank": 408,
+   "rank": 414,
    "model": "GX990XT",
    "salesName": "AEG Série 9000 XXL Max Flexibility",
    "salesNameSource": "https://www.aeg.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/gx990xt/",
@@ -12067,10 +12154,11 @@
    "gtins": [
     "07333394125107"
    ],
-   "deviceSlug": "aeg-serie-9000-xxl-max-flexibility"
+   "deviceSlug": "aeg-serie-9000-xxl-max-flexibility",
+   "oD": 1
   },
   {
-   "rank": 409,
+   "rank": 415,
    "model": "E62SB200SX",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 9,
@@ -12089,7 +12177,7 @@
    "image": null
   },
   {
-   "rank": 410,
+   "rank": 416,
    "model": "E82LX520T",
    "salesName": "Electrolux Série 800 CleaningPerformance",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/e82lx520t/",
@@ -12111,7 +12199,7 @@
    "deviceSlug": "electrolux-serie-800-cleaningperformance"
   },
   {
-   "rank": 411,
+   "rank": 417,
    "model": "KL82B500S",
    "salesName": "Electrolux Série 800 CleaningPerformance",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/kl82b500s/",
@@ -12133,7 +12221,7 @@
    "deviceSlug": "electrolux-serie-800-cleaningperformance"
   },
   {
-   "rank": 412,
+   "rank": 418,
    "model": "GF6200C2SNW",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 9,
@@ -12152,7 +12240,7 @@
    "image": null
   },
   {
-   "rank": 413,
+   "rank": 419,
    "model": "GT8200B4SFM",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 9,
@@ -12171,7 +12259,7 @@
    "image": null
   },
   {
-   "rank": 414,
+   "rank": 420,
    "model": "SMI2HTB06E",
    "salesName": "Bosch Série 2",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMI2HTB06E",
@@ -12205,7 +12293,7 @@
    "deviceSlug": "bosch-serie-2"
   },
   {
-   "rank": 415,
+   "rank": 421,
    "model": "SMS2HTW06E",
    "salesName": "Bosch Série 2",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMS2HTW06E",
@@ -12239,7 +12327,7 @@
    "deviceSlug": "bosch-serie-2"
   },
   {
-   "rank": 416,
+   "rank": 422,
    "model": "SMS2HTW19E",
    "salesName": "Bosch Série 2",
    "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMS2HTW19E",
@@ -12273,7 +12361,7 @@
    "deviceSlug": "bosch-serie-2"
   },
   {
-   "rank": 417,
+   "rank": 423,
    "model": "SN97T801CE",
    "salesName": "Siemens iQ700",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN97T801CE",
@@ -12304,10 +12392,11 @@
     "k": 54,
     "w": 9.5
    },
-   "deviceSlug": "siemens-iq700"
+   "deviceSlug": "siemens-iq700",
+   "oD": 1
   },
   {
-   "rank": 418,
+   "rank": 424,
    "model": "SX97T801CE",
    "salesName": "Siemens iQ700",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SX97T801CE",
@@ -12338,10 +12427,11 @@
     "k": 54,
     "w": 9.5
    },
-   "deviceSlug": "siemens-iq700"
+   "deviceSlug": "siemens-iq700",
+   "oD": 1
   },
   {
-   "rank": 419,
+   "rank": 425,
    "model": "GI6200C2SG",
    "salesName": "AEG Série 6000 SmartSelect",
    "salesNameSource": "https://www.aeg.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/gi6200c2sg/",
@@ -12361,10 +12451,11 @@
     "07333394136318"
    ],
    "image": null,
-   "deviceSlug": "aeg-serie-6000-smartselect"
+   "deviceSlug": "aeg-serie-6000-smartselect",
+   "oD": 1
   },
   {
-   "rank": 420,
+   "rank": 426,
    "model": "NG72IA20PK",
    "salesName": "AEG Série 7000 WaterSavings",
    "salesNameSource": "https://www.aeg.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/ng72ia20pk/",
@@ -12383,10 +12474,11 @@
    "gtins": [
     "07333394147031"
    ],
-   "deviceSlug": "aeg-serie-7000-watersavings"
+   "deviceSlug": "aeg-serie-7000-watersavings",
+   "oD": 1
   },
   {
-   "rank": 421,
+   "rank": 427,
    "model": "NG72IA22SK",
    "salesName": "AEG Série 7000 WaterSavings",
    "salesNameSource": "https://www.aeg.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/ng72ia22sk/",
@@ -12405,10 +12497,11 @@
    "gtins": [
     "07333394147024"
    ],
-   "deviceSlug": "aeg-serie-7000-watersavings"
+   "deviceSlug": "aeg-serie-7000-watersavings",
+   "oD": 1
   },
   {
-   "rank": 422,
+   "rank": 428,
    "model": "GI8200A2SN",
    "salesName": "AEG Série 8000 CleaningPerformance",
    "salesNameSource": "https://www.aeg.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/gi8200a2sn/",
@@ -12430,7 +12523,7 @@
    "deviceSlug": "aeg-serie-8000-cleaningperformance"
   },
   {
-   "rank": 423,
+   "rank": 429,
    "model": "GI8200A2TC",
    "salesName": "AEG Série 8000 CleaningPerformance",
    "salesNameSource": "https://www.aeg.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/gi8200a2tc/",
@@ -12452,7 +12545,7 @@
    "deviceSlug": "aeg-serie-8000-cleaningperformance"
   },
   {
-   "rank": 424,
+   "rank": 430,
    "model": "GI8700B2SC",
    "salesName": "AEG Série 8000 XXL Max CleaningPerformance",
    "salesNameSource": "https://www.aeg.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/gi8700b2sc/",
@@ -12471,10 +12564,11 @@
    "gtins": [
     "07333394125046"
    ],
-   "deviceSlug": "aeg-serie-8000-xxl-max-cleaningperformance"
+   "deviceSlug": "aeg-serie-8000-xxl-max-cleaningperformance",
+   "oD": 1
   },
   {
-   "rank": 425,
+   "rank": 431,
    "model": "FFB83816PW",
    "salesName": "AEG Série 9000 ComfortLift",
    "salesNameSource": "https://www.aeg.fr/kitchen/dishwashing/dishwashers/free-standing-dishwasher/ffb83816pw/",
@@ -12494,10 +12588,11 @@
     "07333394124445"
    ],
    "image": null,
-   "deviceSlug": "aeg-serie-9000-comfortlift"
+   "deviceSlug": "aeg-serie-9000-comfortlift",
+   "oD": 1
   },
   {
-   "rank": 426,
+   "rank": 432,
    "model": "FSK96818P",
    "salesName": "AEG Série 9000 ComfortLift",
    "salesNameSource": "https://www.aeg.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/fsk96818p/",
@@ -12517,10 +12612,11 @@
     "07333394112015"
    ],
    "image": null,
-   "deviceSlug": "aeg-serie-9000-comfortlift"
+   "deviceSlug": "aeg-serie-9000-comfortlift",
+   "oD": 1
   },
   {
-   "rank": 427,
+   "rank": 433,
    "model": "E62IB200SX",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.9,
@@ -12539,7 +12635,7 @@
    "image": null
   },
   {
-   "rank": 428,
+   "rank": 434,
    "model": "E62ID220SX",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.9,
@@ -12558,7 +12654,7 @@
    "image": null
   },
   {
-   "rank": 429,
+   "rank": 435,
    "model": "E62LC210S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.9,
@@ -12577,7 +12673,7 @@
    "image": null
   },
   {
-   "rank": 430,
+   "rank": 436,
    "model": "E62SB100SX",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.9,
@@ -12596,7 +12692,7 @@
    "image": null
   },
   {
-   "rank": 431,
+   "rank": 437,
    "model": "E62SB200SW",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.9,
@@ -12615,7 +12711,7 @@
    "image": null
   },
   {
-   "rank": 432,
+   "rank": 438,
    "model": "E62SB201SX",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.9,
@@ -12634,7 +12730,7 @@
    "image": null
   },
   {
-   "rank": 433,
+   "rank": 439,
    "model": "EEC67600L",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.9,
@@ -12653,7 +12749,7 @@
    "image": null
   },
   {
-   "rank": 434,
+   "rank": 440,
    "model": "EEG68600IX",
    "salesName": "Electrolux Série 700 GlassCare",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/eeg68600ix/",
@@ -12672,10 +12768,11 @@
    "gtins": [
     "07333394112053"
    ],
-   "deviceSlug": "electrolux-serie-700-glasscare"
+   "deviceSlug": "electrolux-serie-700-glasscare",
+   "oD": 1
   },
   {
-   "rank": 435,
+   "rank": 441,
    "model": "KL72A202S",
    "salesName": "Electrolux Série 700 WaterSavings",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/kl72a202s/",
@@ -12694,10 +12791,11 @@
    "gtins": [
     "07333394155210"
    ],
-   "deviceSlug": "electrolux-serie-700-watersavings"
+   "deviceSlug": "electrolux-serie-700-watersavings",
+   "oD": 1
   },
   {
-   "rank": 436,
+   "rank": 442,
    "model": "E82IX220ST",
    "salesName": "Electrolux Série 800 CleaningPerformance",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/e82ix220st/",
@@ -12719,7 +12817,7 @@
    "deviceSlug": "electrolux-serie-800-cleaningperformance"
   },
   {
-   "rank": 437,
+   "rank": 443,
    "model": "EEC87600W",
    "salesName": "Electrolux Série 900 ComfortLift",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/eec87600w/",
@@ -12738,10 +12836,11 @@
    "gtins": [
     "07333394112046"
    ],
-   "deviceSlug": "electrolux-serie-900-comfortlift"
+   "deviceSlug": "electrolux-serie-900-comfortlift",
+   "oD": 1
   },
   {
-   "rank": 438,
+   "rank": 444,
    "model": "FSE96817P",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.9,
@@ -12760,7 +12859,7 @@
    "image": null
   },
   {
-   "rank": 439,
+   "rank": 445,
    "model": "GF6100C2SNM",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.9,
@@ -12779,7 +12878,7 @@
    "image": null
   },
   {
-   "rank": 440,
+   "rank": 446,
    "model": "GI7212A2SN",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.9,
@@ -12798,7 +12897,7 @@
    "image": null
   },
   {
-   "rank": 441,
+   "rank": 447,
    "model": "GT620C2SCM",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.9,
@@ -12817,7 +12916,7 @@
    "image": null
   },
   {
-   "rank": 442,
+   "rank": 448,
    "model": "GT8200A2SFM",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.9,
@@ -12836,7 +12935,7 @@
    "image": null
   },
   {
-   "rank": 443,
+   "rank": 449,
    "model": "GX750C",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.9,
@@ -12855,7 +12954,7 @@
    "image": null
   },
   {
-   "rank": 444,
+   "rank": 450,
    "model": "KL62B200S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.9,
@@ -12874,7 +12973,7 @@
    "image": null
   },
   {
-   "rank": 445,
+   "rank": 451,
    "model": "KL62D120S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.9,
@@ -12893,7 +12992,7 @@
    "image": null
   },
   {
-   "rank": 446,
+   "rank": 452,
    "model": "DBJ44CDB",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -12916,7 +13015,7 @@
    "image": null
   },
   {
-   "rank": 447,
+   "rank": 453,
    "model": "DFP3129DW",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -12939,7 +13038,7 @@
    "image": null
   },
   {
-   "rank": 448,
+   "rank": 454,
    "model": "LVC144IW",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -12962,7 +13061,7 @@
    "image": null
   },
   {
-   "rank": 449,
+   "rank": 455,
    "model": "GI8222B1SC",
    "salesName": "AEG Série 8000 CleaningPerformance",
    "salesNameSource": "https://www.aeg.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/gi8222b1sc/",
@@ -12984,7 +13083,7 @@
    "deviceSlug": "aeg-serie-8000-cleaningperformance"
   },
   {
-   "rank": 450,
+   "rank": 456,
    "model": "FSE87708P",
    "salesName": "AEG Série 8000 SprayZone",
    "salesNameSource": "https://www.aeg.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/fse87708p/",
@@ -13004,10 +13103,11 @@
     "07333394112008"
    ],
    "image": null,
-   "deviceSlug": "aeg-serie-8000-sprayzone"
+   "deviceSlug": "aeg-serie-8000-sprayzone",
+   "oD": 1
   },
   {
-   "rank": 451,
+   "rank": 457,
    "model": "E62IC200SX",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.8,
@@ -13026,7 +13126,7 @@
    "image": null
   },
   {
-   "rank": 452,
+   "rank": 458,
    "model": "E62SB100SW",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.8,
@@ -13045,7 +13145,7 @@
    "image": null
   },
   {
-   "rank": 453,
+   "rank": 459,
    "model": "E62SB101SX",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.8,
@@ -13064,7 +13164,7 @@
    "image": null
   },
   {
-   "rank": 454,
+   "rank": 460,
    "model": "E62SB201SW",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.8,
@@ -13083,7 +13183,7 @@
    "image": null
   },
   {
-   "rank": 455,
+   "rank": 461,
    "model": "E62SC201SX",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.8,
@@ -13102,7 +13202,7 @@
    "image": null
   },
   {
-   "rank": 456,
+   "rank": 462,
    "model": "EES63400L",
    "salesName": "Electrolux Série 600 SatelliteClean",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/ees63400l/",
@@ -13121,10 +13221,11 @@
    "gtins": [
     "07333394138497"
    ],
-   "deviceSlug": "electrolux-serie-600-satelliteclean"
+   "deviceSlug": "electrolux-serie-600-satelliteclean",
+   "oD": 1
   },
   {
-   "rank": 457,
+   "rank": 463,
    "model": "EEG69400IX",
    "salesName": "Electrolux Série 700 GlassCare",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/eeg69400ix/",
@@ -13143,10 +13244,11 @@
    "gtins": [
     "07333394112060"
    ],
-   "deviceSlug": "electrolux-serie-700-glasscare"
+   "deviceSlug": "electrolux-serie-700-glasscare",
+   "oD": 1
   },
   {
-   "rank": 458,
+   "rank": 464,
    "model": "EEG69430W",
    "salesName": "Electrolux Série 700 GlassCare",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/eeg69430w/",
@@ -13165,10 +13267,11 @@
    "gtins": [
     "07333394112152"
    ],
-   "deviceSlug": "electrolux-serie-700-glasscare"
+   "deviceSlug": "electrolux-serie-700-glasscare",
+   "oD": 1
   },
   {
-   "rank": 459,
+   "rank": 465,
    "model": "E72LA200P",
    "salesName": "Electrolux Série 700 WaterSavings",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/e72la200p/",
@@ -13187,10 +13290,11 @@
    "gtins": [
     "07333394149318"
    ],
-   "deviceSlug": "electrolux-serie-700-watersavings"
+   "deviceSlug": "electrolux-serie-700-watersavings",
+   "oD": 1
   },
   {
-   "rank": 460,
+   "rank": 466,
    "model": "KL72A200P",
    "salesName": "Electrolux Série 700 WaterSavings",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/kl72a200p/",
@@ -13209,10 +13313,11 @@
    "gtins": [
     "07333394149301"
    ],
-   "deviceSlug": "electrolux-serie-700-watersavings"
+   "deviceSlug": "electrolux-serie-700-watersavings",
+   "oD": 1
   },
   {
-   "rank": 461,
+   "rank": 467,
    "model": "KL72B100S",
    "salesName": "Electrolux Série 700 WaterSavings",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/kl72b100s/",
@@ -13231,10 +13336,11 @@
    "gtins": [
     "07333394155227"
    ],
-   "deviceSlug": "electrolux-serie-700-watersavings"
+   "deviceSlug": "electrolux-serie-700-watersavings",
+   "oD": 1
   },
   {
-   "rank": 462,
+   "rank": 468,
    "model": "E82LA201S",
    "salesName": "Electrolux Série 800 CleaningPerformance",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/e82la201s/",
@@ -13256,7 +13362,7 @@
    "deviceSlug": "electrolux-serie-800-cleaningperformance"
   },
   {
-   "rank": 463,
+   "rank": 469,
    "model": "E82LX220S",
    "salesName": "Electrolux Série 800 CleaningPerformance",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/e82lx220s/",
@@ -13278,7 +13384,7 @@
    "deviceSlug": "electrolux-serie-800-cleaningperformance"
   },
   {
-   "rank": 464,
+   "rank": 470,
    "model": "FSE77707P",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.8,
@@ -13297,7 +13403,7 @@
    "image": null
   },
   {
-   "rank": 465,
+   "rank": 471,
    "model": "FSE77717P",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.8,
@@ -13316,7 +13422,7 @@
    "image": null
   },
   {
-   "rank": 466,
+   "rank": 472,
    "model": "GF6100C2SNW",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.8,
@@ -13335,7 +13441,7 @@
    "image": null
   },
   {
-   "rank": 467,
+   "rank": 473,
    "model": "GN750C",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.8,
@@ -13354,7 +13460,7 @@
    "image": null
   },
   {
-   "rank": 468,
+   "rank": 474,
    "model": "GT7200A2SNM",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.8,
@@ -13373,7 +13479,7 @@
    "image": null
   },
   {
-   "rank": 469,
+   "rank": 475,
    "model": "GT8200B2SFM",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.8,
@@ -13392,7 +13498,7 @@
    "image": null
   },
   {
-   "rank": 470,
+   "rank": 476,
    "model": "KL62C200S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.8,
@@ -13411,7 +13517,7 @@
    "image": null
   },
   {
-   "rank": 471,
+   "rank": 477,
    "model": "KL62D110S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.8,
@@ -13430,7 +13536,7 @@
    "image": null
   },
   {
-   "rank": 472,
+   "rank": 478,
    "model": "DBJ35DLB",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -13453,7 +13559,7 @@
    "image": null
   },
   {
-   "rank": 473,
+   "rank": 479,
    "model": "GT6210D1SNM",
    "salesName": "AEG Série 6000 SmartSelect",
    "salesNameSource": "https://www.aeg.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/gt6210d1snm/",
@@ -13473,10 +13579,11 @@
     "07333394156194"
    ],
    "image": null,
-   "deviceSlug": "aeg-serie-6000-smartselect"
+   "deviceSlug": "aeg-serie-6000-smartselect",
+   "oD": 1
   },
   {
-   "rank": 474,
+   "rank": 480,
    "model": "FEE77707PM",
    "salesName": "AEG Série 7000 GlassCare",
    "salesNameSource": "https://www.aeg.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/fee77707pm/",
@@ -13496,10 +13603,11 @@
     "07333394111940"
    ],
    "image": null,
-   "deviceSlug": "aeg-serie-7000-glasscare"
+   "deviceSlug": "aeg-serie-7000-glasscare",
+   "oD": 1
   },
   {
-   "rank": 475,
+   "rank": 481,
    "model": "FSE76607P",
    "salesName": "AEG Série 7000 GlassCare",
    "salesNameSource": "https://www.aeg.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/fse76607p/",
@@ -13519,10 +13627,11 @@
     "07333394112022"
    ],
    "image": null,
-   "deviceSlug": "aeg-serie-7000-glasscare"
+   "deviceSlug": "aeg-serie-7000-glasscare",
+   "oD": 1
   },
   {
-   "rank": 476,
+   "rank": 482,
    "model": "FEE86717PM",
    "salesName": "AEG Série 8000 SprayZone",
    "salesNameSource": "https://www.aeg.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/fee86717pm/",
@@ -13542,10 +13651,11 @@
     "07333394112114"
    ],
    "image": null,
-   "deviceSlug": "aeg-serie-8000-sprayzone"
+   "deviceSlug": "aeg-serie-8000-sprayzone",
+   "oD": 1
   },
   {
-   "rank": 477,
+   "rank": 483,
    "model": "E62IB201SX",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.7,
@@ -13564,7 +13674,7 @@
    "image": null
   },
   {
-   "rank": 478,
+   "rank": 484,
    "model": "E62IC101SX",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.7,
@@ -13583,7 +13693,7 @@
    "image": null
   },
   {
-   "rank": 479,
+   "rank": 485,
    "model": "E62IC201SX",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.7,
@@ -13602,7 +13712,7 @@
    "image": null
   },
   {
-   "rank": 480,
+   "rank": 486,
    "model": "E62ID221SX",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.7,
@@ -13621,7 +13731,7 @@
    "image": null
   },
   {
-   "rank": 481,
+   "rank": 487,
    "model": "E62LB100S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.7,
@@ -13640,7 +13750,7 @@
    "image": null
   },
   {
-   "rank": 482,
+   "rank": 488,
    "model": "E62LB200S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.7,
@@ -13659,7 +13769,7 @@
    "image": null
   },
   {
-   "rank": 483,
+   "rank": 489,
    "model": "E62LB202S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.7,
@@ -13678,7 +13788,7 @@
    "image": null
   },
   {
-   "rank": 484,
+   "rank": 490,
    "model": "E62LB204S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.7,
@@ -13697,7 +13807,7 @@
    "image": null
   },
   {
-   "rank": 485,
+   "rank": 491,
    "model": "E62LC212S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.7,
@@ -13716,7 +13826,7 @@
    "image": null
   },
   {
-   "rank": 486,
+   "rank": 492,
    "model": "E62SB101SW",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.7,
@@ -13735,7 +13845,7 @@
    "image": null
   },
   {
-   "rank": 487,
+   "rank": 493,
    "model": "E62SC101SX",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.7,
@@ -13754,7 +13864,7 @@
    "image": null
   },
   {
-   "rank": 488,
+   "rank": 494,
    "model": "E62SC200SW",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.7,
@@ -13773,7 +13883,7 @@
    "image": null
   },
   {
-   "rank": 489,
+   "rank": 495,
    "model": "E62SC200SX",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.7,
@@ -13792,7 +13902,7 @@
    "image": null
   },
   {
-   "rank": 490,
+   "rank": 496,
    "model": "E72LA200S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.7,
@@ -13811,7 +13921,7 @@
    "image": null
   },
   {
-   "rank": 491,
+   "rank": 497,
    "model": "E72LB110S",
    "salesName": "Electrolux Série 700 WaterSavings",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/e72lb110s/",
@@ -13830,10 +13940,11 @@
    "gtins": [
     "07333394146966"
    ],
-   "deviceSlug": "electrolux-serie-700-watersavings"
+   "deviceSlug": "electrolux-serie-700-watersavings",
+   "oD": 1
   },
   {
-   "rank": 492,
+   "rank": 498,
    "model": "E72LB210S",
    "salesName": "Electrolux Série 700 WaterSavings",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/e72lb210s/",
@@ -13852,10 +13963,11 @@
    "gtins": [
     "07333394149271"
    ],
-   "deviceSlug": "electrolux-serie-700-watersavings"
+   "deviceSlug": "electrolux-serie-700-watersavings",
+   "oD": 1
   },
   {
-   "rank": 493,
+   "rank": 499,
    "model": "E82IB200SX",
    "salesName": "Electrolux Série 800 CleaningPerformance",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/e82ib200sx/",
@@ -13877,7 +13989,7 @@
    "deviceSlug": "electrolux-serie-800-cleaningperformance"
   },
   {
-   "rank": 494,
+   "rank": 500,
    "model": "E82LA202S",
    "salesName": "Electrolux Série 800 CleaningPerformance",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/e82la202s/",
@@ -13899,7 +14011,7 @@
    "deviceSlug": "electrolux-serie-800-cleaningperformance"
   },
   {
-   "rank": 495,
+   "rank": 501,
    "model": "FES7674APM",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.7,
@@ -13918,7 +14030,7 @@
    "image": null
   },
   {
-   "rank": 496,
+   "rank": 502,
    "model": "FFB76737PW",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.7,
@@ -13937,7 +14049,7 @@
    "image": null
   },
   {
-   "rank": 497,
+   "rank": 503,
    "model": "GI6200B2SN",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.7,
@@ -13956,7 +14068,7 @@
    "image": null
   },
   {
-   "rank": 498,
+   "rank": 504,
    "model": "GN700C",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.7,
@@ -13975,7 +14087,7 @@
    "image": null
   },
   {
-   "rank": 499,
+   "rank": 505,
    "model": "GT6200B2SNM",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.7,
@@ -13994,7 +14106,7 @@
    "image": null
   },
   {
-   "rank": 500,
+   "rank": 506,
    "model": "KL62C210S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.7,
@@ -14013,7 +14125,7 @@
    "image": null
   },
   {
-   "rank": 501,
+   "rank": 507,
    "model": "FSK64727P",
    "salesName": "AEG Série 6000 SatelliteClean",
    "salesNameSource": "https://www.aeg.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/fsk64727p/",
@@ -14036,7 +14148,7 @@
    "deviceSlug": "aeg-serie-6000-satelliteclean"
   },
   {
-   "rank": 502,
+   "rank": 508,
    "model": "E52IE100SX",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.6,
@@ -14055,7 +14167,7 @@
    "image": null
   },
   {
-   "rank": 503,
+   "rank": 509,
    "model": "E62ID110SX",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.6,
@@ -14074,7 +14186,7 @@
    "image": null
   },
   {
-   "rank": 504,
+   "rank": 510,
    "model": "E62LC200S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.6,
@@ -14093,7 +14205,7 @@
    "image": null
   },
   {
-   "rank": 505,
+   "rank": 511,
    "model": "E62LD220T",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.6,
@@ -14112,7 +14224,7 @@
    "image": null
   },
   {
-   "rank": 506,
+   "rank": 512,
    "model": "E62SC100SW",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.6,
@@ -14131,7 +14243,7 @@
    "image": null
   },
   {
-   "rank": 507,
+   "rank": 513,
    "model": "E62SC100SX",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.6,
@@ -14150,7 +14262,7 @@
    "image": null
   },
   {
-   "rank": 508,
+   "rank": 514,
    "model": "E62SC201SW",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.6,
@@ -14169,7 +14281,7 @@
    "image": null
   },
   {
-   "rank": 509,
+   "rank": 515,
    "model": "E62SD100SX",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.6,
@@ -14188,7 +14300,7 @@
    "image": null
   },
   {
-   "rank": 510,
+   "rank": 516,
    "model": "E62SD200SX",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.6,
@@ -14207,7 +14319,7 @@
    "image": null
   },
   {
-   "rank": 511,
+   "rank": 517,
    "model": "E62SD210SX",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.6,
@@ -14226,7 +14338,7 @@
    "image": null
   },
   {
-   "rank": 512,
+   "rank": 518,
    "model": "EEG88700W",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.6,
@@ -14245,7 +14357,7 @@
    "image": null
   },
   {
-   "rank": 513,
+   "rank": 519,
    "model": "EES68610L",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.6,
@@ -14264,7 +14376,7 @@
    "image": null
   },
   {
-   "rank": 514,
+   "rank": 520,
    "model": "EES48410L",
    "salesName": "Electrolux Série 600 SatelliteClean",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/ees48410l/",
@@ -14283,10 +14395,11 @@
    "gtins": [
     "07333394112305"
    ],
-   "deviceSlug": "electrolux-serie-600-satelliteclean"
+   "deviceSlug": "electrolux-serie-600-satelliteclean",
+   "oD": 1
   },
   {
-   "rank": 515,
+   "rank": 521,
    "model": "EES68510L",
    "salesName": "Electrolux Série 600 SatelliteClean",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/ees68510l/",
@@ -14305,10 +14418,11 @@
    "gtins": [
     "07333394112343"
    ],
-   "deviceSlug": "electrolux-serie-600-satelliteclean"
+   "deviceSlug": "electrolux-serie-600-satelliteclean",
+   "oD": 1
   },
   {
-   "rank": 516,
+   "rank": 522,
    "model": "EEG67500L",
    "salesName": "Electrolux Série 700 GlassCare",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/eeg67500l/",
@@ -14327,10 +14441,11 @@
    "gtins": [
     "07333394112145"
    ],
-   "deviceSlug": "electrolux-serie-700-glasscare"
+   "deviceSlug": "electrolux-serie-700-glasscare",
+   "oD": 1
   },
   {
-   "rank": 517,
+   "rank": 523,
    "model": "EEG67600L",
    "salesName": "Electrolux Série 700 GlassCare",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/eeg67600l/",
@@ -14349,10 +14464,11 @@
    "gtins": [
     "07333394111971"
    ],
-   "deviceSlug": "electrolux-serie-700-glasscare"
+   "deviceSlug": "electrolux-serie-700-glasscare",
+   "oD": 1
   },
   {
-   "rank": 518,
+   "rank": 524,
    "model": "ESG88600SW",
    "salesName": "Electrolux Série 700 GlassCare",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/free-standing-dishwasher/esg88600sw/",
@@ -14371,10 +14487,11 @@
    "gtins": [
     "07333394111933"
    ],
-   "deviceSlug": "electrolux-serie-700-glasscare"
+   "deviceSlug": "electrolux-serie-700-glasscare",
+   "oD": 1
   },
   {
-   "rank": 519,
+   "rank": 525,
    "model": "KEGB7400IX",
    "salesName": "Electrolux Série 700 GlassCare",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/kegb7400ix/",
@@ -14393,10 +14510,11 @@
    "gtins": [
     "07333394112084"
    ],
-   "deviceSlug": "electrolux-serie-700-glasscare"
+   "deviceSlug": "electrolux-serie-700-glasscare",
+   "oD": 1
   },
   {
-   "rank": 520,
+   "rank": 526,
    "model": "KEGB7405IX",
    "salesName": "Electrolux Série 700 GlassCare",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/kegb7405ix/",
@@ -14415,10 +14533,11 @@
    "gtins": [
     "07333394112077"
    ],
-   "deviceSlug": "electrolux-serie-700-glasscare"
+   "deviceSlug": "electrolux-serie-700-glasscare",
+   "oD": 1
   },
   {
-   "rank": 521,
+   "rank": 527,
    "model": "KEGB9405L",
    "salesName": "Electrolux Série 700 GlassCare",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/kegb9405l/",
@@ -14437,10 +14556,11 @@
    "gtins": [
     "07333394111988"
    ],
-   "deviceSlug": "electrolux-serie-700-glasscare"
+   "deviceSlug": "electrolux-serie-700-glasscare",
+   "oD": 1
   },
   {
-   "rank": 522,
+   "rank": 528,
    "model": "ESS68600SX",
    "salesName": "Electrolux Série 700 SatelliteClean",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/free-standing-dishwasher/ess68600sx/",
@@ -14459,10 +14579,11 @@
    "gtins": [
     "07333394123752"
    ],
-   "deviceSlug": "electrolux-serie-700-satelliteclean"
+   "deviceSlug": "electrolux-serie-700-satelliteclean",
+   "oD": 1
   },
   {
-   "rank": 523,
+   "rank": 529,
    "model": "KECB7215L",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.6,
@@ -14481,7 +14602,7 @@
    "image": null
   },
   {
-   "rank": 524,
+   "rank": 530,
    "model": "E62LC100S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.5,
@@ -14500,7 +14621,7 @@
    "image": null
   },
   {
-   "rank": 525,
+   "rank": 531,
    "model": "E62LD210S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.5,
@@ -14519,7 +14640,7 @@
    "image": null
   },
   {
-   "rank": 526,
+   "rank": 532,
    "model": "ESM48320SX",
    "salesName": "Electrolux Série 600 SatelliteClean",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/free-standing-dishwasher/esm48320sx/",
@@ -14538,10 +14659,11 @@
    "gtins": [
     "07333394127446"
    ],
-   "deviceSlug": "electrolux-serie-600-satelliteclean"
+   "deviceSlug": "electrolux-serie-600-satelliteclean",
+   "oD": 1
   },
   {
-   "rank": 527,
+   "rank": 533,
    "model": "ESM48400SX",
    "salesName": "Electrolux Série 600 SatelliteClean",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/free-standing-dishwasher/esm48400sx/",
@@ -14560,10 +14682,11 @@
    "gtins": [
     "07333394124162"
    ],
-   "deviceSlug": "electrolux-serie-600-satelliteclean"
+   "deviceSlug": "electrolux-serie-600-satelliteclean",
+   "oD": 1
   },
   {
-   "rank": 528,
+   "rank": 534,
    "model": "KEGB7400IK",
    "salesName": "Electrolux Série 700 GlassCare",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/kegb7400ik/",
@@ -14582,10 +14705,11 @@
    "gtins": [
     "07333394112091"
    ],
-   "deviceSlug": "electrolux-serie-700-glasscare"
+   "deviceSlug": "electrolux-serie-700-glasscare",
+   "oD": 1
   },
   {
-   "rank": 529,
+   "rank": 535,
    "model": "ESS68500SX",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.5,
@@ -14604,7 +14728,7 @@
    "image": null
   },
   {
-   "rank": 530,
+   "rank": 536,
    "model": "ESS68600SW",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.5,
@@ -14623,7 +14747,7 @@
    "image": null
   },
   {
-   "rank": 531,
+   "rank": 537,
    "model": "KI62D100SX",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.5,
@@ -14642,7 +14766,7 @@
    "image": null
   },
   {
-   "rank": 532,
+   "rank": 538,
    "model": "E52SD110SW",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.4,
@@ -14661,7 +14785,7 @@
    "image": null
   },
   {
-   "rank": 533,
+   "rank": 539,
    "model": "E52SD110SX",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.4,
@@ -14680,7 +14804,7 @@
    "image": null
   },
   {
-   "rank": 534,
+   "rank": 540,
    "model": "E62LD111S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.4,
@@ -14699,7 +14823,7 @@
    "image": null
   },
   {
-   "rank": 535,
+   "rank": 541,
    "model": "E62SC101SW",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.4,
@@ -14718,7 +14842,7 @@
    "image": null
   },
   {
-   "rank": 536,
+   "rank": 542,
    "model": "E62SD200SW",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.4,
@@ -14737,7 +14861,7 @@
    "image": null
   },
   {
-   "rank": 537,
+   "rank": 543,
    "model": "E62SD210SW",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.4,
@@ -14756,7 +14880,7 @@
    "image": null
   },
   {
-   "rank": 538,
+   "rank": 544,
    "model": "ESS68500SW",
    "salesName": "Electrolux Série 700 SatelliteClean",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/free-standing-dishwasher/ess68500sw/",
@@ -14775,10 +14899,11 @@
    "gtins": [
     "07333394124438"
    ],
-   "deviceSlug": "electrolux-serie-700-satelliteclean"
+   "deviceSlug": "electrolux-serie-700-satelliteclean",
+   "oD": 1
   },
   {
-   "rank": 539,
+   "rank": 545,
    "model": "EES47300L",
    "salesName": "Electrolux Série 600 SatelliteClean",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/ees47300l/",
@@ -14797,10 +14922,11 @@
    "gtins": [
     "07333394111698"
    ],
-   "deviceSlug": "electrolux-serie-600-satelliteclean"
+   "deviceSlug": "electrolux-serie-600-satelliteclean",
+   "oD": 1
   },
   {
-   "rank": 540,
+   "rank": 546,
    "model": "KESC7325L",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.3,
@@ -14819,7 +14945,7 @@
    "image": null
   },
   {
-   "rank": 541,
+   "rank": 547,
    "model": "E62LA202S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.2,
@@ -14838,7 +14964,7 @@
    "image": null
   },
   {
-   "rank": 542,
+   "rank": 548,
    "model": "EEG47400IK",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.2,
@@ -14857,7 +14983,7 @@
    "image": null
   },
   {
-   "rank": 543,
+   "rank": 549,
    "model": "EES48400IX",
    "salesName": "Electrolux Série 600 SatelliteClean",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/ees48400ix/",
@@ -14876,10 +15002,11 @@
    "gtins": [
     "07333394112374"
    ],
-   "deviceSlug": "electrolux-serie-600-satelliteclean"
+   "deviceSlug": "electrolux-serie-600-satelliteclean",
+   "oD": 1
   },
   {
-   "rank": 544,
+   "rank": 550,
    "model": "ESA47400SX",
    "salesName": "Electrolux Série 600 AirDry",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/free-standing-dishwasher/esa47400sx/",
@@ -14898,10 +15025,11 @@
    "gtins": [
     "07333394112350"
    ],
-   "deviceSlug": "electrolux-serie-600-airdry"
+   "deviceSlug": "electrolux-serie-600-airdry",
+   "oD": 1
   },
   {
-   "rank": 545,
+   "rank": 551,
    "model": "ESS47420SX",
    "salesName": "Electrolux Série 600 SatelliteClean",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/free-standing-dishwasher/ess47420sx/",
@@ -14920,10 +15048,11 @@
    "gtins": [
     "07333394112275"
    ],
-   "deviceSlug": "electrolux-serie-600-satelliteclean"
+   "deviceSlug": "electrolux-serie-600-satelliteclean",
+   "oD": 1
   },
   {
-   "rank": 546,
+   "rank": 552,
    "model": "KESC8415L",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8,
@@ -14942,7 +15071,7 @@
    "image": null
   },
   {
-   "rank": 547,
+   "rank": 553,
    "model": "ESA47400SW",
    "salesName": "Electrolux Série 600 AirDry",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/free-standing-dishwasher/esa47400sw/",
@@ -14961,10 +15090,11 @@
    "gtins": [
     "07333394112367"
    ],
-   "deviceSlug": "electrolux-serie-600-airdry"
+   "deviceSlug": "electrolux-serie-600-airdry",
+   "oD": 1
   },
   {
-   "rank": 548,
+   "rank": 554,
    "model": "ESS47420SW",
    "salesName": "Electrolux Série 600 SatelliteClean",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/free-standing-dishwasher/ess47420sw/",
@@ -14983,10 +15113,11 @@
    "gtins": [
     "07333394112282"
    ],
-   "deviceSlug": "electrolux-serie-600-satelliteclean"
+   "deviceSlug": "electrolux-serie-600-satelliteclean",
+   "oD": 1
   },
   {
-   "rank": 549,
+   "rank": 555,
    "model": "JGVL608E2",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.9,
@@ -15005,7 +15136,7 @@
    "image": null
   },
   {
-   "rank": 550,
+   "rank": 556,
    "model": "KESC7415L",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.9,
@@ -15024,7 +15155,7 @@
    "image": null
   },
   {
-   "rank": 551,
+   "rank": 557,
    "model": "NG52IC10K",
    "salesName": "AEG Série 5000 AirDry",
    "salesNameSource": "https://www.aeg.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/ng52ic10k/",
@@ -15044,10 +15175,11 @@
     "07333394135441"
    ],
    "image": null,
-   "deviceSlug": "aeg-serie-5000-airdry"
+   "deviceSlug": "aeg-serie-5000-airdry",
+   "oD": 1
   },
   {
-   "rank": 552,
+   "rank": 558,
    "model": "JGVX608D1",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.8,
@@ -15066,7 +15198,7 @@
    "image": null
   },
   {
-   "rank": 553,
+   "rank": 559,
    "model": "E52LD200S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.7,
@@ -15085,7 +15217,7 @@
    "image": null
   },
   {
-   "rank": 554,
+   "rank": 560,
    "model": "KL52C100S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.7,
@@ -15104,7 +15236,7 @@
    "image": null
   },
   {
-   "rank": 555,
+   "rank": 561,
    "model": "JGVN606E4",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.6,
@@ -15123,7 +15255,7 @@
    "image": null
   },
   {
-   "rank": 556,
+   "rank": 562,
    "model": "JGVX605E1",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.6,
@@ -15142,7 +15274,7 @@
    "image": null
   },
   {
-   "rank": 557,
+   "rank": 563,
    "model": "JGVX608E2",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.6,
@@ -15161,7 +15293,7 @@
    "image": null
   },
   {
-   "rank": 558,
+   "rank": 564,
    "model": "KL52C200S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.6,
@@ -15180,7 +15312,7 @@
    "image": null
   },
   {
-   "rank": 559,
+   "rank": 565,
    "model": "KL52E120S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.6,
@@ -15199,7 +15331,7 @@
    "image": null
   },
   {
-   "rank": 560,
+   "rank": 566,
    "model": "E52LC201S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.5,
@@ -15218,7 +15350,7 @@
    "image": null
   },
   {
-   "rank": 561,
+   "rank": 567,
    "model": "E52LC202S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.5,
@@ -15237,7 +15369,7 @@
    "image": null
   },
   {
-   "rank": 562,
+   "rank": 568,
    "model": "E52LC111S",
    "salesName": "Electrolux Série 500 AirDry",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/e52lc111s/",
@@ -15257,10 +15389,11 @@
     "07333394146027"
    ],
    "image": null,
-   "deviceSlug": "electrolux-serie-500-airdry"
+   "deviceSlug": "electrolux-serie-500-airdry",
+   "oD": 1
   },
   {
-   "rank": 563,
+   "rank": 569,
    "model": "SMH4HVX00E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SMH4HVX00E/01",
@@ -15294,7 +15427,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 564,
+   "rank": 570,
    "model": "E52LC100S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.4,
@@ -15313,7 +15446,7 @@
    "image": null
   },
   {
-   "rank": 565,
+   "rank": 571,
    "model": "E52LC200S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.4,
@@ -15332,7 +15465,7 @@
    "image": null
   },
   {
-   "rank": 566,
+   "rank": 572,
    "model": "EEA28405L",
    "salesName": "Electrolux Série 300 AirDry",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/eea28405l/",
@@ -15352,10 +15485,11 @@
     "07333394129501"
    ],
    "image": null,
-   "deviceSlug": "electrolux-serie-300-airdry"
+   "deviceSlug": "electrolux-serie-300-airdry",
+   "oD": 1
   },
   {
-   "rank": 567,
+   "rank": 573,
    "model": "E52LC110S",
    "salesName": "Electrolux Série 500 AirDry",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/e52lc110s/",
@@ -15375,10 +15509,11 @@
     "07333394146010"
    ],
    "image": null,
-   "deviceSlug": "electrolux-serie-500-airdry"
+   "deviceSlug": "electrolux-serie-500-airdry",
+   "oD": 1
   },
   {
-   "rank": 568,
+   "rank": 574,
    "model": "KL52E200S",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.3,
@@ -15397,7 +15532,7 @@
    "image": null
   },
   {
-   "rank": 569,
+   "rank": 575,
    "model": "SBH4HVX00E",
    "salesName": "Bosch Série 4",
    "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SBH4HVX00E/48",
@@ -15431,7 +15566,7 @@
    "deviceSlug": "bosch-serie-4"
   },
   {
-   "rank": 570,
+   "rank": 576,
    "model": "SN95EX22CE",
    "salesName": "Siemens iQ500",
    "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN95EX22CE",
@@ -15465,7 +15600,7 @@
    "deviceSlug": "siemens-iq500"
   },
   {
-   "rank": 571,
+   "rank": 577,
    "model": "FSE73427P",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.2,
@@ -15484,7 +15619,7 @@
    "image": null
   },
   {
-   "rank": 572,
+   "rank": 578,
    "model": "NG52ID10K",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.2,
@@ -15503,7 +15638,7 @@
    "image": null
   },
   {
-   "rank": 573,
+   "rank": 579,
    "model": "E52LE120S",
    "salesName": "Electrolux Série 500 AirDry",
    "salesNameSource": "https://www.electrolux.fr/kitchen/dishwashing/dishwashers/built-in-dishwasher/e52le120s/",
@@ -15523,10 +15658,11 @@
     "07333394156057"
    ],
    "image": null,
-   "deviceSlug": "electrolux-serie-500-airdry"
+   "deviceSlug": "electrolux-serie-500-airdry",
+   "oD": 1
   },
   {
-   "rank": 574,
+   "rank": 580,
    "model": "NG52IE10K",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.1,
@@ -15545,7 +15681,7 @@
    "image": null
   },
   {
-   "rank": 575,
+   "rank": 581,
    "model": "FSE32407Z",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 6.9,
@@ -15564,7 +15700,7 @@
    "image": null
   },
   {
-   "rank": 576,
+   "rank": 582,
    "model": "KEAD2215L",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 6.7,
@@ -15583,7 +15719,7 @@
    "image": null
   },
   {
-   "rank": 577,
+   "rank": 583,
    "model": "KESD7315L",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 6.6,
@@ -15602,7 +15738,7 @@
    "image": null
   },
   {
-   "rank": 578,
+   "rank": 584,
    "model": "KEAD7215L",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 6.4,
@@ -15621,7 +15757,7 @@
    "image": null
   },
   {
-   "rank": 579,
+   "rank": 585,
    "model": "KEAF7215L",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 6.2,
@@ -15640,7 +15776,7 @@
    "image": null
   },
   {
-   "rank": 580,
+   "rank": 586,
    "model": "JGVN456E4",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 6,

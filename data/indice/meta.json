@@ -3,29 +3,29 @@
  "datei": "https://www.data.gouv.fr/api/1/datasets/r/b0fddb1d-7032-4e30-a055-9d923e94ce59",
  "lizenz": "Licence Ouverte / Open Licence 2.0",
  "lizenzUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
- "abgerufen": "2026-11-16",
- "modelle": 2822,
- "mitErsatzteilJahren": 656,
- "mitDokumentation": 573,
+ "abgerufen": "2026-11-30",
+ "modelle": 2827,
+ "mitErsatzteilJahren": 662,
+ "mitDokumentation": 579,
  "mehrdeutig": 6,
  "zeilen": {
-  "roh": 4896,
+  "roh": 4822,
   "verworfen": {
    "ohneGtin": 16,
    "gtinFormat": 167,
    "pruefziffer": 18,
-   "aeltereBerechnung": 1867
+   "aeltereBerechnung": 1788
   }
  },
  "kriterien": {
-  "skala20": 4584,
+  "skala20": 4506,
   "skala10": 96,
-  "unpassend": 15,
+  "unpassend": 19,
   "ohne": 0
  },
  "kategorien": {
-  "ordinateur portable": 1946,
-  "Lave-vaisselle": 580,
+  "ordinateur portable": 1945,
+  "Lave-vaisselle": 586,
   "Aspirateur non filaire": 95,
   "Aspirateur filaire": 77,
   "Lave-linge à chargement par le haut (ou Lave-linge top)": 66,
@@ -38,14 +38,14 @@
  },
  "jeKategorie": {
   "ordinateur portable": {
-   "modelle": 1946,
+   "modelle": 1945,
    "mitErsatzteilJahren": 16,
    "mitDokumentation": 16
   },
   "Lave-vaisselle": {
-   "modelle": 580,
-   "mitErsatzteilJahren": 408,
-   "mitDokumentation": 407
+   "modelle": 586,
+   "mitErsatzteilJahren": 414,
+   "mitDokumentation": 413
   },
   "Aspirateur non filaire": {
    "modelle": 95,

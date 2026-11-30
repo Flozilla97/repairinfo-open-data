@@ -323,6 +323,70 @@
    "art": "verordnung"
   },
   {
+   "id": "vo-2012-392",
+   "titel": {
+    "de": "Delegierte Verordnung (EU) Nr. 392/2012 (früheres Energielabel für Wäschetrockner)",
+    "en": "Delegated Regulation (EU) No 392/2012 (former energy label for tumble driers)",
+    "fr": "Règlement délégué (UE) n° 392/2012 (ancienne étiquette énergétique des sèche-linge)"
+   },
+   "von": "EUR-Lex",
+   "url": {
+    "de": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32012R0392",
+    "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32012R0392",
+    "fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32012R0392"
+   },
+   "datum": "2012-03-01",
+   "art": "verordnung"
+  },
+  {
+   "id": "vo-2019-2014",
+   "titel": {
+    "de": "Delegierte Verordnung (EU) 2019/2014 (Energielabel für Waschmaschinen und Waschtrockner)",
+    "en": "Delegated Regulation (EU) 2019/2014 (energy labelling of washing machines and washer-dryers)",
+    "fr": "Règlement délégué (UE) 2019/2014 (étiquetage énergétique des lave-linge et lave-linge séchants)"
+   },
+   "von": "EUR-Lex",
+   "url": {
+    "de": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32019R2014",
+    "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R2014",
+    "fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32019R2014"
+   },
+   "datum": "2019-03-11",
+   "art": "verordnung"
+  },
+  {
+   "id": "vo-2019-2016",
+   "titel": {
+    "de": "Delegierte Verordnung (EU) 2019/2016 (Energielabel für Kühlgeräte)",
+    "en": "Delegated Regulation (EU) 2019/2016 (energy labelling of refrigerating appliances)",
+    "fr": "Règlement délégué (UE) 2019/2016 (étiquetage énergétique des appareils de réfrigération)"
+   },
+   "von": "EUR-Lex",
+   "url": {
+    "de": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32019R2016",
+    "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R2016",
+    "fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32019R2016"
+   },
+   "datum": "2019-03-11",
+   "art": "verordnung"
+  },
+  {
+   "id": "vo-2019-2013",
+   "titel": {
+    "de": "Delegierte Verordnung (EU) 2019/2013 (Energielabel für elektronische Displays)",
+    "en": "Delegated Regulation (EU) 2019/2013 (energy labelling of electronic displays)",
+    "fr": "Règlement délégué (UE) 2019/2013 (étiquetage énergétique des écrans électroniques)"
+   },
+   "von": "EUR-Lex",
+   "url": {
+    "de": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32019R2013",
+    "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R2013",
+    "fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32019R2013"
+   },
+   "datum": "2019-03-11",
+   "art": "verordnung"
+  },
+  {
    "id": "vo-2025-1353",
    "titel": {
     "de": "Delegierte Verordnung (EU) 2025/1353 (Reparierbarkeitsklasse für Wäschetrockner)",

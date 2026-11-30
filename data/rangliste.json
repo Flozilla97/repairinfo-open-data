@@ -3,34 +3,34 @@
  "licenseUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence",
  "publisher": "MMR Labs GmbH",
  "source": "data.gouv.fr",
- "updated": "2026-11-16",
+ "updated": "2026-11-30",
  "note": "Extract of the French repairability index (indice de réparabilité). National French score, not an EU repairability score.",
  "sourceUrl": "https://www.data.gouv.fr/datasets/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-reparabilite",
  "title": "Repairability rankings from the French repairability index",
- "datasetDate": "2026-11-16",
+ "datasetDate": "2026-11-30",
  "sourceDataset": "https://www.data.gouv.fr/datasets/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-reparabilite",
  "sourceFile": "https://www.data.gouv.fr/api/1/datasets/r/b0fddb1d-7032-4e30-a055-9d923e94ce59",
  "method": "Models sorted by the score of the French repairability index (indice de réparabilité, Code de l'environnement, Art. L. 541-9-2) as published by the company that placed them on the French market. No own rating. Same score, same rank; ranks consecutive; within a score, longer spare parts supply first, then name. Entries with the same model name or the same barcode count as one model (latest entry). Rows without a valid GTIN, with a wrong check digit and older calculations of the same model are removed.",
  "cleaning": {
-  "rows": 4896,
+  "rows": 4822,
   "removed": {
    "noGtin": 16,
    "invalidGtin": 167,
    "wrongCheckDigit": 18,
-   "olderCalculation": 1867
+   "olderCalculation": 1788
   },
-  "barcodesAfterCleaning": 2822
+  "barcodesAfterCleaning": 2827
  },
  "notRanked": "Washing machines (indice de durabilité instead since 8 April 2025) and smartphones (no French index since 7 July 2025) are still in the dataset but not ranked.",
  "categories": {
   "dishwashers": {
    "name": "Dishwashers (lave-vaisselle)",
-   "models": 580,
-   "barcodes": 580,
-   "datasetEntries": 581,
+   "models": 586,
+   "barcodes": 586,
+   "datasetEntries": 587,
    "highestScore": 9.9,
    "modelsWithHighestScore": 14,
-   "modelsWithSparePartsYears": 408,
+   "modelsWithSparePartsYears": 414,
    "top": [
     {
      "rank": 1,
@@ -366,6 +366,94 @@
     },
     {
      "rank": 16,
+     "model": "32002769 - XF 6A0M2SBX",
+     "placedOnMarketBy": "HAIER FRANCE",
+     "score": 9.5,
+     "calculated": "2026-09-10",
+     "spareParts": {
+      "yearsFrom": ">14",
+      "yearsTo": ">14"
+     },
+     "criteria": [
+      18.5,
+      19.7,
+      19.6,
+      20,
+      17.5
+     ],
+     "gtins": [
+      "08059019132051"
+     ],
+     "image": null
+    },
+    {
+     "rank": 17,
+     "model": "32002772 - XF 5A38M1PSX",
+     "placedOnMarketBy": "HAIER FRANCE",
+     "score": 9.5,
+     "calculated": "2026-09-10",
+     "spareParts": {
+      "yearsFrom": ">14",
+      "yearsTo": ">14"
+     },
+     "criteria": [
+      18.5,
+      19.7,
+      19.6,
+      20,
+      17.5
+     ],
+     "gtins": [
+      "08059019132136"
+     ],
+     "image": null
+    },
+    {
+     "rank": 18,
+     "model": "32901996 - XI 5A38M2PSB",
+     "placedOnMarketBy": "HAIER FRANCE",
+     "score": 9.5,
+     "calculated": "2026-09-10",
+     "spareParts": {
+      "yearsFrom": ">14",
+      "yearsTo": ">14"
+     },
+     "criteria": [
+      18.5,
+      19.7,
+      19.6,
+      20,
+      17.5
+     ],
+     "gtins": [
+      "08059019132020"
+     ],
+     "image": null
+    },
+    {
+     "rank": 19,
+     "model": "32901998 - XS 6A0M2SBB",
+     "placedOnMarketBy": "HAIER FRANCE",
+     "score": 9.5,
+     "calculated": "2026-09-10",
+     "spareParts": {
+      "yearsFrom": ">14",
+      "yearsTo": ">14"
+     },
+     "criteria": [
+      18.5,
+      19.7,
+      19.6,
+      20,
+      17.5
+     ],
+     "gtins": [
+      "08059019132068"
+     ],
+     "image": null
+    },
+    {
+     "rank": 20,
      "model": "12852170 - G5811 SCi F ED230 1.9 Active Plus CS",
      "salesName": "Miele G 5811 SCi Active Plus",
      "salesNameSource": "https://www.miele.fr/product/12852170/lave-vaisselle-integre-g-5811-sci-active-plus-inox-cleansteel-inox-antitrace",
@@ -390,7 +478,7 @@
      "image": null
     },
     {
-     "rank": 17,
+     "rank": 21,
      "model": "12852310 - G7040 SCi F ED230 1.9 CLST AutoDos",
      "salesName": "Miele G 7040 SCi AutoDos",
      "salesNameSource": "https://www.miele.fr/product/12852310/lave-vaisselle-integre-g-7040-sci-autodos-inox-cleansteel-inox-antitrace",
@@ -415,7 +503,7 @@
      "image": null
     },
     {
-     "rank": 18,
+     "rank": 22,
      "model": "12852330 - G7080 SCVi F ED230 1.9 AutoDos",
      "salesName": "Miele G 7080 SCVi AutoDos",
      "salesNameSource": "https://www.miele.fr/product/12852330/lave-vaisselle-totalement-integrable-g-7080-scvi-autodos-acier-inoxydable",
@@ -440,7 +528,7 @@
      "image": null
     },
     {
-     "rank": 19,
+     "rank": 23,
      "model": "12852340 - G7085 SCVi XXL F ED230 1.9 AutoDos",
      "salesName": "Miele G 7085 SCVi XXL AutoDos",
      "salesNameSource": "https://www.miele.fr/product/12852340/lave-vaisselle-totalement-integrable-xxl-g-7085-scvi-xxl-autodos-acier-inoxydable",
@@ -465,7 +553,7 @@
      "image": null
     },
     {
-     "rank": 20,
+     "rank": 24,
      "model": "12852350 - G7090 SCVi F ED230 1.9 AutoDos FF",
      "salesName": "Miele G 7090 SCVi AutoDos FF",
      "salesNameSource": "https://www.miele.fr/product/12852350/lave-vaisselle-totalement-integrable-g-7090-scvi-autodos-ff-acier-inoxydable",
@@ -490,7 +578,7 @@
      "image": null
     },
     {
-     "rank": 21,
+     "rank": 25,
      "model": "7622997377 - BDFN26446G",
      "placedOnMarketBy": "BEKO",
      "brandName": "Beko",
@@ -513,7 +601,7 @@
      "image": null
     },
     {
-     "rank": 22,
+     "rank": 26,
      "model": "7640497377 - BDFN26560GP",
      "placedOnMarketBy": "BEKO",
      "brandName": "Beko",
@@ -536,7 +624,7 @@
      "image": null
     },
     {
-     "rank": 23,
+     "rank": 27,
      "model": "7642393977 - BDFN26550XP",
      "placedOnMarketBy": "BEKO",
      "brandName": "Beko",
@@ -559,7 +647,7 @@
      "image": null
     },
     {
-     "rank": 24,
+     "rank": 28,
      "model": "7680203935 - BDFS26041XQ",
      "placedOnMarketBy": "BEKO",
      "brandName": "Beko",
@@ -588,7 +676,7 @@
      "image": null
     },
     {
-     "rank": 25,
+     "rank": 29,
      "model": "BDFN15440S_7614597377",
      "placedOnMarketBy": "BEKO",
      "brandName": "Beko",
@@ -611,7 +699,7 @@
      "image": null
     },
     {
-     "rank": 26,
+     "rank": 30,
      "model": "BDFN26443G_7608297377",
      "placedOnMarketBy": "BEKO",
      "brandName": "Beko",
@@ -634,7 +722,7 @@
      "image": null
     },
     {
-     "rank": 27,
+     "rank": 31,
      "model": "BDFN26451G_7614497377",
      "placedOnMarketBy": "BEKO",
      "brandName": "Beko",
@@ -657,7 +745,7 @@
      "image": null
     },
     {
-     "rank": 28,
+     "rank": 32,
      "model": "SBV4EB806E",
      "salesName": "Bosch Série 4",
      "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SBV4EB806E",
@@ -682,7 +770,7 @@
      "image": null
     },
     {
-     "rank": 29,
+     "rank": 33,
      "model": "SBV4HBX13E",
      "salesName": "Bosch Série 4",
      "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SBV4HBX13E/66",
@@ -707,7 +795,7 @@
      "image": null
     },
     {
-     "rank": 30,
+     "rank": 34,
      "model": "SBV4HCX07E",
      "salesName": "Bosch Série 4",
      "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SBV4HCX07E",
@@ -732,7 +820,7 @@
      "image": null
     },
     {
-     "rank": 31,
+     "rank": 35,
      "model": "SMI4ECS29E",
      "salesName": "Bosch Série 4",
      "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SMI4ECS29E/01",
@@ -757,7 +845,7 @@
      "image": null
     },
     {
-     "rank": 32,
+     "rank": 36,
      "model": "SMI4ECS35E",
      "salesName": "Bosch Série 4",
      "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMI4ECS35E",
@@ -782,7 +870,7 @@
      "image": null
     },
     {
-     "rank": 33,
+     "rank": 37,
      "model": "SMI4HBS12E",
      "salesName": "Bosch Série 4",
      "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMI4HBS12E",
@@ -807,7 +895,7 @@
      "image": null
     },
     {
-     "rank": 34,
+     "rank": 38,
      "model": "SMI4HBS23E",
      "salesName": "Bosch Série 4",
      "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SMI4HBS23E/01",
@@ -832,7 +920,7 @@
      "image": null
     },
     {
-     "rank": 35,
+     "rank": 39,
      "model": "SMI4HCB07E",
      "salesName": "Bosch Série 4",
      "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMI4HCB07E",
@@ -857,7 +945,7 @@
      "image": null
     },
     {
-     "rank": 36,
+     "rank": 40,
      "model": "SMI4HCB19E",
      "salesName": "Bosch Série 4",
      "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMI4HCB19E",
@@ -882,7 +970,7 @@
      "image": null
     },
     {
-     "rank": 37,
+     "rank": 41,
      "model": "SMI4HCS07E",
      "salesName": "Bosch Série 4",
      "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMI4HCS07E",
@@ -907,7 +995,7 @@
      "image": null
     },
     {
-     "rank": 38,
+     "rank": 42,
      "model": "SMI4HCS19F",
      "salesName": "Bosch Série 4",
      "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SMI4HCS19F/48",
@@ -932,7 +1020,7 @@
      "image": null
     },
     {
-     "rank": 39,
+     "rank": 43,
      "model": "SMU4ECS28E",
      "salesName": "Bosch Série 4",
      "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMU4ECS28E",
@@ -957,7 +1045,7 @@
      "image": null
     },
     {
-     "rank": 40,
+     "rank": 44,
      "model": "SMV4EB806E",
      "salesName": "Bosch Série 4",
      "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV4EB806E",
@@ -982,7 +1070,7 @@
      "image": null
     },
     {
-     "rank": 41,
+     "rank": 45,
      "model": "SMV4EBX33E",
      "salesName": "Bosch Série 4",
      "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV4EBX33E",
@@ -1007,7 +1095,7 @@
      "image": null
     },
     {
-     "rank": 42,
+     "rank": 46,
      "model": "SMV4ECX07E",
      "salesName": "Bosch Série 4",
      "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV4ECX07E",
@@ -1032,7 +1120,7 @@
      "image": null
     },
     {
-     "rank": 43,
+     "rank": 47,
      "model": "SMV4ECX35E",
      "salesName": "Bosch Série 4",
      "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SMV4ECX35E/66",
@@ -1057,7 +1145,7 @@
      "image": null
     },
     {
-     "rank": 44,
+     "rank": 48,
      "model": "SMV4EUX09F",
      "salesName": "Bosch Série 4",
      "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV4EUX09F",
@@ -1082,7 +1170,7 @@
      "image": null
     },
     {
-     "rank": 45,
+     "rank": 49,
      "model": "SMV4EVX02F",
      "salesName": "Bosch Série 4",
      "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SMV4EVX02F/01",
@@ -1107,7 +1195,7 @@
      "image": null
     },
     {
-     "rank": 46,
+     "rank": 50,
      "model": "SMV4EVX36F",
      "salesName": "Bosch Série 4",
      "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV4EVX36F",
@@ -1132,7 +1220,7 @@
      "image": null
     },
     {
-     "rank": 47,
+     "rank": 51,
      "model": "SMV4HBX13E",
      "salesName": "Bosch Série 4",
      "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV4HBX13E",
@@ -1157,7 +1245,7 @@
      "image": null
     },
     {
-     "rank": 48,
+     "rank": 52,
      "model": "SMV4HCX07E",
      "salesName": "Bosch Série 4",
      "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV4HCX07E",
@@ -1182,7 +1270,7 @@
      "image": null
     },
     {
-     "rank": 49,
+     "rank": 53,
      "model": "SMV4HVX01E",
      "salesName": "Bosch Série 4",
      "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SMV4HVX01E/01",
@@ -1207,7 +1295,7 @@
      "image": null
     },
     {
-     "rank": 50,
+     "rank": 54,
      "model": "SBD6ECX12E",
      "salesName": "Bosch Série 6",
      "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SBD6ECX12E/01",
@@ -1232,7 +1320,7 @@
      "image": null
     },
     {
-     "rank": 51,
+     "rank": 55,
      "model": "SBV6EB801E",
      "salesName": "Bosch Série 6",
      "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SBV6EB801E",
@@ -1257,7 +1345,7 @@
      "image": null
     },
     {
-     "rank": 52,
+     "rank": 56,
      "model": "SBV6ECX00F",
      "salesName": "Bosch Série 6",
      "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SBV6ECX00F/45",
@@ -1282,7 +1370,7 @@
      "image": null
     },
     {
-     "rank": 53,
+     "rank": 57,
      "model": "SMD6ECX12E",
      "salesName": "Bosch Série 6",
      "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SMD6ECX12E/45",
@@ -1307,7 +1395,7 @@
      "image": null
     },
     {
-     "rank": 54,
+     "rank": 58,
      "model": "SMV6EB801E",
      "salesName": "Bosch Série 6",
      "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV6EB801E",
@@ -1332,7 +1420,7 @@
      "image": null
     },
     {
-     "rank": 55,
+     "rank": 59,
      "model": "SMV6ECX00F",
      "salesName": "Bosch Série 6",
      "salesNameSource": "https://www.bosch-home.fr/supportdetail/product/SMV6ECX00F/45",
@@ -1357,7 +1445,7 @@
      "image": null
     },
     {
-     "rank": 56,
+     "rank": 60,
      "model": "SMV6ECX93E",
      "salesName": "Bosch Série 6",
      "salesNameSource": "https://www.bosch-home.fr/liste-des-produits/SMV6ECX93E",
@@ -1382,7 +1470,7 @@
      "image": null
     },
     {
-     "rank": 57,
+     "rank": 61,
      "model": "DF210100",
      "salesName": "Gaggenau Série 200",
      "salesNameSource": "https://www.gaggenau.com/fr/liste-des-produits/DF210100",
@@ -1407,7 +1495,7 @@
      "image": null
     },
     {
-     "rank": 58,
+     "rank": 62,
      "model": "H3FTD861W_869993359080",
      "placedOnMarketBy": "HOTPOINT",
      "brandName": "Hotpoint",
@@ -1430,7 +1518,7 @@
      "image": null
     },
     {
-     "rank": 59,
+     "rank": 63,
      "model": "H4ITP41W_869993356460",
      "placedOnMarketBy": "HOTPOINT",
      "brandName": "Hotpoint",
@@ -1453,7 +1541,7 @@
      "image": null
     },
     {
-     "rank": 60,
+     "rank": 64,
      "model": "HA2ITC14B1N60W_869993319230",
      "placedOnMarketBy": "HOTPOINT",
      "brandName": "Hotpoint",
@@ -1476,7 +1564,7 @@
      "image": null
     },
     {
-     "rank": 61,
+     "rank": 65,
      "model": "HA3FA14B3N6SB_869993361950",
      "placedOnMarketBy": "HOTPOINT",
      "brandName": "Hotpoint",
@@ -1499,7 +1587,7 @@
      "image": null
     },
     {
-     "rank": 62,
+     "rank": 66,
      "model": "HA3FA14B3N6W_869993361960",
      "placedOnMarketBy": "HOTPOINT",
      "brandName": "Hotpoint",
@@ -1522,7 +1610,7 @@
      "image": null
     },
     {
-     "rank": 63,
+     "rank": 67,
      "model": "HA3ITA14B1N6W_869993317350",
      "placedOnMarketBy": "HOTPOINT",
      "brandName": "Hotpoint",
@@ -1545,7 +1633,7 @@
      "image": null
     },
     {
-     "rank": 64,
+     "rank": 68,
      "model": "HA3PTA14B1N6X_869993359130",
      "placedOnMarketBy": "HOTPOINT",
      "brandName": "Hotpoint",
@@ -1568,7 +1656,7 @@
      "image": null
     },
     {
-     "rank": 65,
+     "rank": 69,
      "model": "IN2ITC14B1N6S_869993315590",
      "placedOnMarketBy": "INDESIT",
      "brandName": "Indesit",
@@ -1591,7 +1679,7 @@
      "image": null
     },
     {
-     "rank": 66,
+     "rank": 70,
      "model": "IN4FB14B1N6W_869993359140",
      "placedOnMarketBy": "INDESIT",
      "brandName": "Indesit",
@@ -1614,7 +1702,7 @@
      "image": null
     },
     {
-     "rank": 67,
+     "rank": 71,
      "model": "12852160 - G5811 SCi F BW230 1.9 Active Plus",
      "salesName": "Miele G 5811 SCi Active Plus",
      "salesNameSource": "https://www.miele.fr/product/12852160/lave-vaisselle-integre-g-5811-sci-active-plus-blanc-brillant",
@@ -1639,7 +1727,7 @@
      "image": null
     },
     {
-     "rank": 68,
+     "rank": 72,
      "model": "12852200 - G5812 SCi F OS230 1.9 Active Plus",
      "salesName": "Miele G 5812 SCi Active Plus",
      "salesNameSource": "https://www.miele.fr/product/12852200/lave-vaisselle-integre-g-5812-sci-active-plus-noir-obsidien",
@@ -1664,7 +1752,7 @@
      "image": null
     },
     {
-     "rank": 69,
+     "rank": 73,
      "model": "12852220 - G5851 SCVi F ED230 1.9 Active Plus",
      "salesName": "Miele G 5851 SCVi Active Plus",
      "salesNameSource": "https://www.miele.fr/product/12852220/lave-vaisselle-totalement-integrable-g-5851-scvi-active-plus-acier-inoxydable",
@@ -1689,7 +1777,7 @@
      "image": null
     },
     {
-     "rank": 70,
+     "rank": 74,
      "model": "12852250 - G5856 SCVi XXL F ED230 1.9 Active Plus",
      "salesName": "Miele G 5856 SCVi XXL Active Plus",
      "salesNameSource": "https://www.miele.fr/product/12852250/lave-vaisselle-totalement-integrable-xxl-g-5856-scvi-xxl-active-plus-acier-inoxydable",
@@ -1714,7 +1802,7 @@
      "image": null
     },
     {
-     "rank": 71,
+     "rank": 75,
      "model": "12852260 - G5863 SCVi F ED230 1.9 EXCELLENCE",
      "salesName": "Miele G 5863 SCVi Active Plus E",
      "salesNameSource": "https://www.miele.fr/product/12852260/lave-vaisselle-totalement-integrable-g-5863-scvi-active-plus-e-acier-inoxydable",
@@ -1739,7 +1827,7 @@
      "image": null
     },
     {
-     "rank": 72,
+     "rank": 76,
      "model": "12852270 - G5868 SCVi XXL F ED230 1.9 EXCELLENCE",
      "salesName": "Miele G 5868 SCVi XXL Active Plus E",
      "salesNameSource": "https://www.miele.fr/product/12852270/lave-vaisselle-totalement-integrable-xxl-g-5868-scvi-xxl-active-plus-e-acier-inoxydable",
@@ -1764,7 +1852,7 @@
      "image": null
     },
     {
-     "rank": 73,
+     "rank": 77,
      "model": "12852300 - G7040 SC F ED230 1.9 CLST Front AutoDos",
      "salesName": "Miele G 7040 SC Front AutoDos",
      "salesNameSource": "https://www.miele.fr/product/12852300/lave-vaisselle-posable-g-7040-sc-front-autodos-facade-cleansteel-inox-antitrace",
@@ -1789,7 +1877,7 @@
      "image": null
     },
     {
-     "rank": 74,
+     "rank": 78,
      "model": "S155ECX06E",
      "salesName": "Neff N 50",
      "salesNameSource": "https://www.neff-home.com/fr/supportdetail/product/S155ECX06E/01",
@@ -1814,7 +1902,7 @@
      "image": null
     },
     {
-     "rank": 75,
+     "rank": 79,
      "model": "S255ECX06E",
      "salesName": "Neff N 50",
      "salesNameSource": "https://www.neff-home.com/fr/supportdetail/product/S255ECX06E/01",
@@ -1839,7 +1927,7 @@
      "image": null
     },
     {
-     "rank": 76,
+     "rank": 80,
      "model": "S255ECX15E",
      "salesName": "Neff N 50",
      "salesNameSource": "https://www.neff-home.com/fr/liste-des-produits/S255ECX15E",
@@ -1864,7 +1952,7 @@
      "image": null
     },
     {
-     "rank": 77,
+     "rank": 81,
      "model": "SN43HI01MS",
      "salesName": "Siemens iQ300",
      "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN43HI01MS",
@@ -1889,7 +1977,7 @@
      "image": null
     },
     {
-     "rank": 78,
+     "rank": 82,
      "model": "SN63EX01CF",
      "salesName": "Siemens iQ300",
      "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN63EX01CF/48",
@@ -1914,7 +2002,7 @@
      "image": null
     },
     {
-     "rank": 79,
+     "rank": 83,
      "model": "SN63EX02CF",
      "salesName": "Siemens iQ300",
      "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN63EX02CF/48",
@@ -1939,7 +2027,7 @@
      "image": null
     },
     {
-     "rank": 80,
+     "rank": 84,
      "model": "SN63EX04ME",
      "salesName": "Siemens iQ300",
      "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN63EX04ME",
@@ -1964,7 +2052,7 @@
      "image": null
     },
     {
-     "rank": 81,
+     "rank": 85,
      "model": "SN63EX05ME",
      "salesName": "Siemens iQ300",
      "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN63EX05ME",
@@ -1989,7 +2077,7 @@
      "image": null
     },
     {
-     "rank": 82,
+     "rank": 86,
      "model": "SN63EX06VF",
      "salesName": "Siemens iQ300",
      "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN63EX06VF/01",
@@ -2014,7 +2102,7 @@
      "image": null
     },
     {
-     "rank": 83,
+     "rank": 87,
      "model": "SN63EX27VF",
      "salesName": "Siemens iQ300",
      "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN63EX27VF",
@@ -2039,7 +2127,7 @@
      "image": null
     },
     {
-     "rank": 84,
+     "rank": 88,
      "model": "SN63H800MF",
      "salesName": "Siemens iQ300",
      "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN63H800MF/39",
@@ -2064,7 +2152,7 @@
      "image": null
     },
     {
-     "rank": 85,
+     "rank": 89,
      "model": "SN63HX16CE",
      "salesName": "Siemens iQ300",
      "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN63HX16CE",
@@ -2089,7 +2177,7 @@
      "image": null
     },
     {
-     "rank": 86,
+     "rank": 90,
      "model": "SR53HS52MF",
      "salesName": "Siemens iQ300",
      "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SR53HS52MF",
@@ -2114,7 +2202,7 @@
      "image": null
     },
     {
-     "rank": 87,
+     "rank": 91,
      "model": "SX63EX01CF",
      "salesName": "Siemens iQ300",
      "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SX63EX01CF/48",
@@ -2139,7 +2227,7 @@
      "image": null
     },
     {
-     "rank": 88,
+     "rank": 92,
      "model": "SX63H802CF",
      "salesName": "Siemens iQ300",
      "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SX63H802CF",
@@ -2164,7 +2252,7 @@
      "image": null
     },
     {
-     "rank": 89,
+     "rank": 93,
      "model": "SX63H803CE",
      "salesName": "Siemens iQ300",
      "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SX63H803CE/01",
@@ -2189,7 +2277,7 @@
      "image": null
     },
     {
-     "rank": 90,
+     "rank": 94,
      "model": "SX63HX10VF",
      "salesName": "Siemens iQ300",
      "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SX63HX10VF",
@@ -2214,7 +2302,7 @@
      "image": null
     },
     {
-     "rank": 91,
+     "rank": 95,
      "model": "SX63HX16CE",
      "salesName": "Siemens iQ300",
      "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SX63HX16CE",
@@ -2239,7 +2327,7 @@
      "image": null
     },
     {
-     "rank": 92,
+     "rank": 96,
      "model": "SN15EC06CS",
      "salesName": "Siemens iQ500",
      "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN15EC06CS",
@@ -2264,7 +2352,7 @@
      "image": null
     },
     {
-     "rank": 93,
+     "rank": 97,
      "model": "SN15ES06CS",
      "salesName": "Siemens iQ500",
      "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN15ES06CS/60",
@@ -2289,7 +2377,7 @@
      "image": null
     },
     {
-     "rank": 94,
+     "rank": 98,
      "model": "SN15EW06CS",
      "salesName": "Siemens iQ500",
      "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN15EW06CS",
@@ -2314,7 +2402,7 @@
      "image": null
     },
     {
-     "rank": 95,
+     "rank": 99,
      "model": "SN55ES11CE",
      "salesName": "Siemens iQ500",
      "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN55ES11CE/01",
@@ -2339,7 +2427,7 @@
      "image": null
     },
     {
-     "rank": 96,
+     "rank": 100,
      "model": "SN55ES12CE",
      "salesName": "Siemens iQ500",
      "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN55ES12CE",
@@ -2364,7 +2452,7 @@
      "image": null
     },
     {
-     "rank": 97,
+     "rank": 101,
      "model": "SN65EX08CE",
      "salesName": "Siemens iQ500",
      "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/supportdetail/product/SN65EX08CE/01",
@@ -2389,7 +2477,7 @@
      "image": null
     },
     {
-     "rank": 98,
+     "rank": 102,
      "model": "SN65EX23CE",
      "salesName": "Siemens iQ500",
      "salesNameSource": "https://www.siemens-home.bsh-group.com/fr/liste-des-produits/SN65EX23CE",
@@ -2414,7 +2502,7 @@
      "image": null
     },
     {
-     "rank": 99,
+     "rank": 103,
      "model": "W0ITP33LS_869993349890",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -2437,7 +2525,7 @@
      "image": null
     },
     {
-     "rank": 100,
+     "rank": 104,
      "model": "W0ITP43LW_869993349930",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -2460,7 +2548,7 @@
      "image": null
     },
     {
-     "rank": 101,
+     "rank": 105,
      "model": "W0ITP44LWS_869993356480",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -2483,7 +2571,7 @@
      "image": null
     },
     {
-     "rank": 102,
+     "rank": 106,
      "model": "W0ITP51W_869993317190",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -2506,7 +2594,7 @@
      "image": null
     },
     {
-     "rank": 103,
+     "rank": 107,
      "model": "W0ITP61LSW_869993317420",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -2529,7 +2617,7 @@
      "image": null
     },
     {
-     "rank": 104,
+     "rank": 108,
      "model": "W3ITP34S_869993315640",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -2552,7 +2640,7 @@
      "image": null
     },
     {
-     "rank": 105,
+     "rank": 109,
      "model": "W3ITP51SW_869993317010",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -2575,7 +2663,7 @@
      "image": null
     },
     {
-     "rank": 106,
+     "rank": 110,
      "model": "W4ITP44LW_869993349920",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -2598,7 +2686,7 @@
      "image": null
     },
     {
-     "rank": 107,
+     "rank": 111,
      "model": "WH2FFA14B3N6W_869993370420",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -2621,7 +2709,7 @@
      "image": null
     },
     {
-     "rank": 108,
+     "rank": 112,
      "model": "WH2FFB14B4N6W_869993370400",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -2644,7 +2732,7 @@
      "image": null
     },
     {
-     "rank": 109,
+     "rank": 113,
      "model": "WH2ITD14B4N6L_869993356490",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -2667,7 +2755,7 @@
      "image": null
     },
     {
-     "rank": 110,
+     "rank": 114,
      "model": "WH3FA14B1N6WW_869993368030",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -2690,7 +2778,7 @@
      "image": null
     },
     {
-     "rank": 111,
+     "rank": 115,
      "model": "WH3FB14B1N6WW_869993364050",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -2713,7 +2801,7 @@
      "image": null
     },
     {
-     "rank": 112,
+     "rank": 116,
      "model": "WH3FB14B1N6X_869993364010",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -2736,7 +2824,7 @@
      "image": null
     },
     {
-     "rank": 113,
+     "rank": 117,
      "model": "WH3ITC14B4N6LW_869993319090",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -2759,7 +2847,7 @@
      "image": null
     },
     {
-     "rank": 114,
+     "rank": 118,
      "model": "WH4FFA14B3N6X_869993370410",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -2782,7 +2870,7 @@
      "image": null
     },
     {
-     "rank": 115,
+     "rank": 119,
      "model": "WH4FFB14B4NW_869993370390",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -2805,7 +2893,7 @@
      "image": null
     },
     {
-     "rank": 116,
+     "rank": 120,
      "model": "WH4ITD14B4N6_869993316690",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -2828,7 +2916,7 @@
      "image": null
     },
     {
-     "rank": 117,
+     "rank": 121,
      "model": "WH6FTA14B1N6WX_869993359150",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -2851,7 +2939,7 @@
      "image": null
     },
     {
-     "rank": 118,
+     "rank": 122,
      "model": "WH6IATP61W_869993317480",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -2874,7 +2962,7 @@
      "image": null
     },
     {
-     "rank": 119,
+     "rank": 123,
      "model": "WH6IB16AM6T0_869991697740",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -2897,7 +2985,7 @@
      "image": null
     },
     {
-     "rank": 120,
+     "rank": 124,
      "model": "WH6IC16B4M6T0_869991697810",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -2920,7 +3008,7 @@
      "image": null
     },
     {
-     "rank": 121,
+     "rank": 125,
      "model": "WH6ITA14B1N6LW_869993317400",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -2943,7 +3031,7 @@
      "image": null
     },
     {
-     "rank": 122,
+     "rank": 126,
      "model": "WH6ITB14B1N6SW_869993317330",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -2966,7 +3054,7 @@
      "image": null
     },
     {
-     "rank": 123,
+     "rank": 127,
      "model": "WH6ITC14B3N6L_869993356500",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -2989,7 +3077,7 @@
      "image": null
     },
     {
-     "rank": 124,
+     "rank": 128,
      "model": "WH6ITC14B4N6LWS_869993349900",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -3012,7 +3100,7 @@
      "image": null
     },
     {
-     "rank": 125,
+     "rank": 129,
      "model": "WH7IA15AM3TUS0_869991697650",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -3035,7 +3123,7 @@
      "image": null
     },
     {
-     "rank": 126,
+     "rank": 130,
      "model": "WH7IA15AM6L0_869991697820",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -3058,7 +3146,7 @@
      "image": null
     },
     {
-     "rank": 127,
+     "rank": 131,
      "model": "WH8IA15AM6LSC0_869991697660",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -3081,7 +3169,7 @@
      "image": null
     },
     {
-     "rank": 128,
+     "rank": 132,
      "model": "WH8IB15AM6THC0_869991697680",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -3104,7 +3192,7 @@
      "image": null
     },
     {
-     "rank": 129,
+     "rank": 133,
      "model": "WH8IB15AM6TS0_869991697670",
      "placedOnMarketBy": "WHIRLPOOL",
      "brandName": "Whirlpool",
@@ -3127,7 +3215,7 @@
      "image": null
     },
     {
-     "rank": 130,
+     "rank": 134,
      "model": "WH7IA115B2M3TUS0_869991699060",
      "salesName": "Whirlpool MaxiSpace",
      "salesNameSource": "https://www.whirlpool.fr/whirlpool-lavevaisselle-encastrable-maxispace-wh7ia115b2m3tus0-869991699060/p",
@@ -3152,7 +3240,7 @@
      "image": null
     },
     {
-     "rank": 131,
+     "rank": 135,
      "model": "WH8IA15AM3TU0_869991697590",
      "salesName": "Whirlpool MaxiSpace",
      "salesNameSource": "https://www.whirlpool.fr/whirlpool-lavevaisselle-encastrable-maxispace-wh8ia15am3tu0-869991697590/p",
@@ -3208,10 +3296,10 @@
     },
     {
      "name": "WHIRLPOOL",
-     "models": 39,
+     "models": 41,
      "averageScore": 9.39,
      "highestScore": 9.6,
-     "modelsWithSparePartsYears": 39
+     "modelsWithSparePartsYears": 41
     },
     {
      "name": "HOTPOINT",
@@ -3221,18 +3309,18 @@
      "modelsWithSparePartsYears": 9
     },
     {
+     "name": "HAIER FRANCE",
+     "models": 24,
+     "averageScore": 9.33,
+     "highestScore": 9.5,
+     "modelsWithSparePartsYears": 24
+    },
+    {
      "name": "BEKO",
      "models": 9,
      "averageScore": 9.32,
      "highestScore": 9.4,
      "modelsWithSparePartsYears": 9
-    },
-    {
-     "name": "HAIER FRANCE",
-     "models": 20,
-     "averageScore": 9.3,
-     "highestScore": 9.3,
-     "modelsWithSparePartsYears": 20
     },
     {
      "name": "Daan Technologies",
@@ -3288,12 +3376,12 @@
     {
      "from": 9.5,
      "to": 10,
-     "models": 20
+     "models": 24
     },
     {
      "from": 9,
      "to": 9.4,
-     "models": 393
+     "models": 395
     },
     {
      "from": 8.5,
@@ -3327,11 +3415,11 @@
     }
    ],
    "averageCriteria": {
-    "models": 580,
-    "documentation": 15.59,
+    "models": 586,
+    "documentation": 15.62,
     "disassembly": 18.95,
     "sparePartsAvailability": 19.64,
-    "sparePartsPrice": 18.22,
+    "sparePartsPrice": 18.23,
     "productSpecific": 18.02
    }
   },
@@ -5358,9 +5446,9 @@
   },
   "laptops": {
    "name": "Laptops (ordinateurs portables)",
-   "models": 1881,
-   "barcodes": 1946,
-   "datasetEntries": 1951,
+   "models": 1888,
+   "barcodes": 1945,
+   "datasetEntries": 1950,
    "highestScore": 10,
    "modelsWithHighestScore": 38,
    "modelsWithSparePartsYears": 6,
@@ -5537,28 +5625,6 @@
     },
     {
      "rank": 9,
-     "model": "STRIX-G16-G614FM-S5100W",
-     "salesName": "ASUS ROG Strix G16",
-     "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g16-2025-g614/spec/",
-     "placedOnMarketBy": "TD SYNNEX",
-     "brandName": "ASUS",
-     "score": 10,
-     "calculated": "2025-02-21",
-     "spareParts": null,
-     "criteria": [
-      20,
-      19.5,
-      20,
-      20,
-      20
-     ],
-     "gtins": [
-      "04711636432962"
-     ],
-     "image": null
-    },
-    {
-     "rank": 10,
      "model": "STRIX-G16-G614FP-DRF5049W",
      "salesName": "ASUS ROG Strix G16",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g16-2025-g614/spec/",
@@ -5580,7 +5646,7 @@
      "image": null
     },
     {
-     "rank": 11,
+     "rank": 10,
      "model": "STRIX-G16-G614FP-DRS5045W",
      "salesName": "ASUS ROG Strix G16",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g16-2025-g614/spec/",
@@ -5602,7 +5668,7 @@
      "image": null
     },
     {
-     "rank": 12,
+     "rank": 11,
      "model": "STRIX-G16-G614FP-S5008W",
      "salesName": "ASUS ROG Strix G16",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g16-2025-g614/spec/",
@@ -5624,7 +5690,7 @@
      "image": null
     },
     {
-     "rank": 13,
+     "rank": 12,
      "model": "STRIX-G16-G614FP-S5050W",
      "salesName": "ASUS ROG Strix G16",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g16-2025-g614/spec/",
@@ -5646,7 +5712,7 @@
      "image": null
     },
     {
-     "rank": 14,
+     "rank": 13,
      "model": "STRIX-G16-G614FP-S5117W",
      "salesName": "ASUS ROG Strix G16",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g16-2025-g614/spec/",
@@ -5668,7 +5734,7 @@
      "image": null
     },
     {
-     "rank": 15,
+     "rank": 14,
      "model": "STRIX-G16-G614FP-S5170W",
      "salesName": "ASUS ROG Strix G16",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g16-2025-g614/spec/",
@@ -5690,7 +5756,7 @@
      "image": null
     },
     {
-     "rank": 16,
+     "rank": 15,
      "model": "STRIX-G16-G614FR-DRFS261W",
      "salesName": "ASUS ROG Strix G16",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g16-2025-g614/spec/",
@@ -5706,7 +5772,7 @@
      "image": null
     },
     {
-     "rank": 17,
+     "rank": 16,
      "model": "STRIX-G16-G614FR-S5002W",
      "salesName": "ASUS ROG Strix G16",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g16-2025-g614/spec/",
@@ -5722,7 +5788,7 @@
      "image": null
     },
     {
-     "rank": 18,
+     "rank": 17,
      "model": "STRIX-G16-G614FR-S5211W",
      "salesName": "ASUS ROG Strix G16",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g16-2025-g614/spec/",
@@ -5738,7 +5804,7 @@
      "image": null
     },
     {
-     "rank": 19,
+     "rank": 18,
      "model": "STRIX-G16-G614FR-TS292W",
      "salesName": "ASUS ROG Strix G16",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g16-2025-g614/spec/",
@@ -5754,7 +5820,7 @@
      "image": null
     },
     {
-     "rank": 20,
+     "rank": 19,
      "model": "STRIX-G16-G614FR-TS396W",
      "salesName": "ASUS ROG Strix G16",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g16-2025-g614/spec/",
@@ -5770,7 +5836,7 @@
      "image": null
     },
     {
-     "rank": 21,
+     "rank": 20,
      "model": "STRIX-G16-G614PM-DRF5048W",
      "salesName": "ASUS ROG Strix G16",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g16-2025-g614/spec/",
@@ -5792,7 +5858,7 @@
      "image": null
     },
     {
-     "rank": 22,
+     "rank": 21,
      "model": "STRIX-G16-G614PM-DRS5045W",
      "salesName": "ASUS ROG Strix G16",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g16-2025-g614/spec/",
@@ -5814,7 +5880,7 @@
      "image": null
     },
     {
-     "rank": 23,
+     "rank": 22,
      "model": "STRIX-G16-G614PM-RV066W",
      "salesName": "ASUS ROG Strix G16",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g16-2025-g614/spec/",
@@ -5836,7 +5902,7 @@
      "image": null
     },
     {
-     "rank": 24,
+     "rank": 23,
      "model": "STRIX-G16-G614PM-RV092W",
      "salesName": "ASUS ROG Strix G16",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g16-2025-g614/spec/",
@@ -5858,7 +5924,7 @@
      "image": null
     },
     {
-     "rank": 25,
+     "rank": 24,
      "model": "STRIX-G16-G614PM-RV177W",
      "salesName": "ASUS ROG Strix G16",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g16-2025-g614/spec/",
@@ -5880,7 +5946,7 @@
      "image": null
     },
     {
-     "rank": 26,
+     "rank": 25,
      "model": "STRIX-G16-G614PM-RV230W",
      "salesName": "ASUS ROG Strix G16",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g16-2025-g614/spec/",
@@ -5902,7 +5968,7 @@
      "image": null
     },
     {
-     "rank": 27,
+     "rank": 26,
      "model": "STRIX-G16-G614PM-RV247W",
      "salesName": "ASUS ROG Strix G16",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g16-2025-g614/spec/",
@@ -5924,7 +5990,7 @@
      "image": null
     },
     {
-     "rank": 28,
+     "rank": 27,
      "model": "STRIX-G16-G614PM-RV272W",
      "salesName": "ASUS ROG Strix G16",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g16-2025-g614/spec/",
@@ -5946,7 +6012,7 @@
      "image": null
     },
     {
-     "rank": 29,
+     "rank": 28,
      "model": "STRIX-G16-G614PP-RV021W",
      "salesName": "ASUS ROG Strix G16",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g16-2025-g614/spec/",
@@ -5968,7 +6034,7 @@
      "image": null
     },
     {
-     "rank": 30,
+     "rank": 29,
      "model": "STRIX-G16-G614PP-RV202W",
      "salesName": "ASUS ROG Strix G16",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g16-2025-g614/spec/",
@@ -5990,7 +6056,7 @@
      "image": null
     },
     {
-     "rank": 31,
+     "rank": 30,
      "model": "STRIX-G18-G814FP-DR9033W",
      "salesName": "ASUS ROG Strix G18",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g18-2025-g814/spec/",
@@ -6012,7 +6078,7 @@
      "image": null
     },
     {
-     "rank": 32,
+     "rank": 31,
      "model": "STRIX-G18-G814FP-DRF095W",
      "salesName": "ASUS ROG Strix G18",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g18-2025-g814/spec/",
@@ -6034,7 +6100,7 @@
      "image": null
     },
     {
-     "rank": 33,
+     "rank": 32,
      "model": "STRIX-G18-G814FP-DRF9034W",
      "salesName": "ASUS ROG Strix G18",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g18-2025-g814/spec/",
@@ -6056,7 +6122,7 @@
      "image": null
     },
     {
-     "rank": 34,
+     "rank": 33,
      "model": "STRIX-G18-G814FP-DRF9057W",
      "salesName": "ASUS ROG Strix G18",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g18-2025-g814/spec/",
@@ -6078,7 +6144,7 @@
      "image": null
     },
     {
-     "rank": 35,
+     "rank": 34,
      "model": "STRIX-G18-G814FP-S9035W",
      "salesName": "ASUS ROG Strix G18",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g18-2025-g814/spec/",
@@ -6100,7 +6166,7 @@
      "image": null
     },
     {
-     "rank": 36,
+     "rank": 35,
      "model": "STRIX-G18-G814FP-S9036W",
      "salesName": "ASUS ROG Strix G18",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g18-2025-g814/spec/",
@@ -6122,7 +6188,7 @@
      "image": null
     },
     {
-     "rank": 37,
+     "rank": 36,
      "model": "STRIX-G18-G814FP-S9078W",
      "salesName": "ASUS ROG Strix G18",
      "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g18-2025-g814/spec/",
@@ -6140,6 +6206,28 @@
      ],
      "gtins": [
       "04711636432993"
+     ],
+     "image": null
+    },
+    {
+     "rank": 37,
+     "model": "STRIX-G18-G814PM-S8057W",
+     "salesName": "ASUS ROG Strix G18",
+     "salesNameSource": "https://rog.asus.com/laptops/rog-strix/rog-strix-g18-2025-g814/spec/",
+     "placedOnMarketBy": "TD SYNNEX",
+     "brandName": "ASUS",
+     "score": 10,
+     "calculated": "2025-05-02",
+     "spareParts": null,
+     "criteria": [
+      20,
+      19.5,
+      20,
+      20,
+      20
+     ],
+     "gtins": [
+      "04711636209564"
      ],
      "image": null
     },
@@ -6166,30 +6254,37 @@
    ],
    "placedOnMarketBy": [
     {
+     "name": "Cdiscount",
+     "models": 16,
+     "averageScore": 9.71,
+     "highestScore": 9.9,
+     "modelsWithSparePartsYears": 0
+    },
+    {
      "name": "ASUS",
-     "models": 767,
+     "models": 680,
      "averageScore": 9.67,
      "highestScore": 10,
      "modelsWithSparePartsYears": 0
     },
     {
      "name": "FNAC DARTY PARTICIPATIONS ET SERVICES",
-     "models": 5,
+     "models": 4,
      "averageScore": 9.5,
      "highestScore": 9.7,
      "modelsWithSparePartsYears": 0
     },
     {
      "name": "BOULANGER",
-     "models": 17,
-     "averageScore": 9.26,
+     "models": 18,
+     "averageScore": 9.28,
      "highestScore": 9.8,
      "modelsWithSparePartsYears": 0
     },
     {
      "name": "TD SYNNEX",
-     "models": 1086,
-     "averageScore": 9.24,
+     "models": 1164,
+     "averageScore": 9.27,
      "highestScore": 10,
      "modelsWithSparePartsYears": 0
     },
@@ -6212,12 +6307,12 @@
     {
      "from": 9.5,
      "to": 10,
-     "models": 980
+     "models": 985
     },
     {
      "from": 9,
      "to": 9.4,
-     "models": 600
+     "models": 602
     },
     {
      "from": 8.5,
@@ -6226,11 +6321,11 @@
     }
    ],
    "averageCriteria": {
-    "models": 1875,
-    "documentation": 19.94,
+    "models": 1880,
+    "documentation": 19.93,
     "disassembly": 17.85,
-    "sparePartsAvailability": 18.3,
-    "sparePartsPrice": 18.05,
+    "sparePartsAvailability": 18.31,
+    "sparePartsPrice": 18.03,
     "productSpecific": 19.99
    }
   },
