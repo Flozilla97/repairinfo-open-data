@@ -3,11 +3,11 @@
  "licenseUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence",
  "publisher": "MMR Labs GmbH",
  "source": "data.gouv.fr",
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "note": "Extract of the French repairability index (indice de réparabilité). National French score, not an EU repairability score.",
  "sourceUrl": "https://www.data.gouv.fr/datasets/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-reparabilite",
  "title": "Vacuum cleaners ranked by the French repairability index",
- "datasetDate": "2026-11-30",
+ "datasetDate": "2026-12-07",
  "sourceDataset": "https://www.data.gouv.fr/datasets/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-reparabilite",
  "scale": "0 to 10 (indice de réparabilité, Code de l'environnement, Art. L. 541-9-2)",
  "method": "Sorted by the score as published by the company that placed the model on the French market. No own rating. Ranks are consecutive (1, 2, 3); with equal scores, the longer spare parts supply (upper bound of years) comes first, then the name. One row per model (entries with the same model name or the same barcode merged, newest entry kept).",
@@ -367,7 +367,8 @@
    "gtins": [
     "04242005468362"
    ],
-   "image": null
+   "image": null,
+   "deviceSlug": "bosch-bbs931pet"
   },
   {
    "rank": 15,
@@ -1945,7 +1946,8 @@
    "gtins": [
     "03221616163492"
    ],
-   "image": null
+   "image": null,
+   "deviceSlug": "rowenta-rh9cd9e0"
   },
   {
    "rank": 77,

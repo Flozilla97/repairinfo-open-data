@@ -3,16 +3,16 @@
  "licenseUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence",
  "publisher": "MMR Labs GmbH",
  "source": "data.gouv.fr",
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "note": "Extract of the French durability index (indice de durabilité). National French score, not an EU score.",
  "sourceUrl": "https://www.data.gouv.fr/datasets/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-lave-linge",
  "title": "Washing machines ranked by the French durability index",
- "datasetDate": "2026-11-30",
+ "datasetDate": "2026-12-07",
  "sourceDataset": "https://www.data.gouv.fr/datasets/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-lave-linge",
- "sourceFile": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-lave-linge/20261129-094818/consolidation-etalab-indice-durabilite-lave-linge-v-0.1.1-20261129.csv",
+ "sourceFile": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-lave-linge/53b4d56e-5e23-4e52-9527-9921ef1934d0/20261207-094333/consolidation-etalab-indice-durabilite-lave-linge-v-0.1.1-20261207.csv",
  "scale": "0 to 10 (indice de durabilité, Code de l'environnement, Art. L. 541-9-2); sub-scores repairability and reliability 0 to 10",
  "method": "Sorted by the score as published by the company that placed the model on the French market, rounded to one decimal. No own rating. Ranks are consecutive (1, 2, 3); with equal scores, the longer spare parts supply (upper bound of years) comes first, then the name. One row per model (entries with the same model name or barcode merged, newest entry kept).",
- "models": 1554,
+ "models": 1558,
  "highestScore": 9.4,
  "averageScore": 8.27,
  "averageRepairability": 8.88,
@@ -2633,6 +2633,7 @@
    "reliability": 8.7,
    "calculated": "2025-04-08",
    "gtins": [],
+   "image": null,
    "eck": {
     "m": 10.5,
     "db": 72,
@@ -2640,9 +2641,7 @@
     "nr": "2275202",
     "k": 31,
     "w": 41
-   },
-   "deviceSlug": "hisense-wf5i1045bwq",
-   "oD": 1
+   }
   },
   {
    "rank": 169,
@@ -3993,14 +3992,6 @@
     "04242003963524"
    ],
    "image": null,
-   "eck": {
-    "m": 10,
-    "db": 74,
-    "b": 60,
-    "nr": "1965470",
-    "k": 35,
-    "w": 48
-   },
    "deviceSlug": "siemens-iq700"
   },
   {
@@ -5598,7 +5589,15 @@
    "gtins": [
     "08690842895661"
    ],
-   "image": null
+   "image": null,
+   "eck": {
+    "m": 13,
+    "db": 77,
+    "b": 60,
+    "nr": "2619292",
+    "k": 55,
+    "w": 58
+   }
   },
   {
    "rank": 341,
@@ -5752,7 +5751,15 @@
    "reliability": 8.8,
    "calculated": "2025-07-17",
    "gtins": [],
-   "image": null
+   "image": null,
+   "eck": {
+    "m": 9,
+    "db": 75,
+    "b": 60,
+    "nr": "2350537",
+    "k": 44,
+    "w": 44
+   }
   },
   {
    "rank": 353,
@@ -6092,7 +6099,8 @@
    "gtins": [
     "04002516857761"
    ],
-   "image": null
+   "image": null,
+   "deviceSlug": "miele-wq-1000-wps"
   },
   {
    "rank": 375,
@@ -14343,8 +14351,8 @@
    "reliability": 8.3,
    "calculated": "2025-04-18",
    "gtins": [
-    "07332543973484",
-    "07333394105475"
+    "07333394105475",
+    "07332543973484"
    ],
    "image": null
   },
@@ -15130,8 +15138,7 @@
     "nr": "1858749",
     "k": 34,
     "w": 39
-   },
-   "deviceSlug": "hisense-wf3s9043bb3"
+   }
   },
   {
    "rank": 963,
@@ -15143,6 +15150,7 @@
    "reliability": 7.5,
    "calculated": "2025-03-06",
    "gtins": [],
+   "image": null,
    "eck": {
     "m": 9,
     "db": 72,
@@ -15150,8 +15158,7 @@
     "nr": "1858739",
     "k": 34,
     "w": 39
-   },
-   "deviceSlug": "hisense-wf3s9043bw3"
+   }
   },
   {
    "rank": 964,
@@ -15737,6 +15744,20 @@
   },
   {
    "rank": 997,
+   "model": "600211603",
+   "placedOnMarketBy": "QILIVE",
+   "brandName": "Qilive",
+   "score": 8.2,
+   "repairability": 8.7,
+   "reliability": 7.7,
+   "calculated": "2026-09-03",
+   "gtins": [
+    "03665257841072"
+   ],
+   "image": null
+  },
+  {
+   "rank": 998,
    "model": "LTR6G6120A",
    "salesName": "AEG Série 6000",
    "salesNameSource": "https://www.aeg.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ltr6g6120a/",
@@ -15752,7 +15773,7 @@
    "deviceSlug": "aeg-serie-6000"
   },
   {
-   "rank": 998,
+   "rank": 999,
    "model": "31020453 - TCAS2854TM4-S",
    "salesName": "Candy ProWash 500",
    "salesNameSource": "https://www.candy-home.com/fr_FR/lave-linge-top/31020453/tcas2854tm4-s/",
@@ -15776,7 +15797,7 @@
    "deviceSlug": "candy-prowash-500"
   },
   {
-   "rank": 999,
+   "rank": 1000,
    "model": "CNB8489BMVAFR_869993361320",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -15790,7 +15811,7 @@
    "image": null
   },
   {
-   "rank": 1000,
+   "rank": 1001,
    "model": "CTDLR6261FR_859991694960",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -15812,7 +15833,7 @@
    }
   },
   {
-   "rank": 1001,
+   "rank": 1002,
    "model": "EW6S3626BM",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/front-loader-washing-machine/ew6s3626bm/",
@@ -15829,7 +15850,7 @@
    "oD": 1
   },
   {
-   "rank": 1002,
+   "rank": 1003,
    "model": "EW6T3164AB",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ew6t3164ab/",
@@ -15846,7 +15867,7 @@
    "oD": 1
   },
   {
-   "rank": 1003,
+   "rank": 1004,
    "model": "EW6T3263EC",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ew6t3263ec/",
@@ -15863,7 +15884,7 @@
    "oD": 1
   },
   {
-   "rank": 1004,
+   "rank": 1005,
    "model": "EW6T3264CK",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ew6t3264ck/",
@@ -15880,7 +15901,7 @@
    "oD": 1
   },
   {
-   "rank": 1005,
+   "rank": 1006,
    "model": "EW6T4264AM",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ew6t4264am/",
@@ -15897,7 +15918,7 @@
    "oD": 1
   },
   {
-   "rank": 1006,
+   "rank": 1007,
    "model": "EW6T4364BM",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ew6t4364bm/",
@@ -15914,7 +15935,7 @@
    "oD": 1
   },
   {
-   "rank": 1007,
+   "rank": 1008,
    "model": "EW6T4613HA",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ew6t4613ha/",
@@ -15931,7 +15952,7 @@
    "oD": 1
   },
   {
-   "rank": 1008,
+   "rank": 1009,
    "model": "EW6T5265IC",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ew6t5265ic/",
@@ -15948,7 +15969,7 @@
    "oD": 1
   },
   {
-   "rank": 1009,
+   "rank": 1010,
    "model": "EW6T5274BW",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ew6t5274bw/",
@@ -15965,7 +15986,7 @@
    "oD": 1
   },
   {
-   "rank": 1010,
+   "rank": 1011,
    "model": "EW6T5274CW",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ew6t5274cw/",
@@ -15982,7 +16003,7 @@
    "oD": 1
   },
   {
-   "rank": 1011,
+   "rank": 1012,
    "model": "EW5F148A",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.2,
@@ -15995,7 +16016,7 @@
    "image": null
   },
   {
-   "rank": 1012,
+   "rank": 1013,
    "model": "EW6F4814SA",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.2,
@@ -16008,7 +16029,7 @@
    "image": null
   },
   {
-   "rank": 1013,
+   "rank": 1014,
    "model": "EW6FI1483SA",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.2,
@@ -16021,7 +16042,7 @@
    "image": null
   },
   {
-   "rank": 1014,
+   "rank": 1015,
    "model": "EW6FI6834BA",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.2,
@@ -16034,7 +16055,7 @@
    "image": null
   },
   {
-   "rank": 1015,
+   "rank": 1016,
    "model": "EW6T3164A",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.2,
@@ -16047,7 +16068,7 @@
    "image": null
   },
   {
-   "rank": 1016,
+   "rank": 1017,
    "model": "EW6T3164AC",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.2,
@@ -16060,7 +16081,7 @@
    "image": null
   },
   {
-   "rank": 1017,
+   "rank": 1018,
    "model": "EW6T3364CZ",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.2,
@@ -16073,7 +16094,7 @@
    "image": null
   },
   {
-   "rank": 1018,
+   "rank": 1019,
    "model": "EW6T3465DC",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.2,
@@ -16086,7 +16107,7 @@
    "image": null
   },
   {
-   "rank": 1019,
+   "rank": 1020,
    "model": "EW6T4622DC",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.2,
@@ -16099,7 +16120,7 @@
    "image": null
   },
   {
-   "rank": 1020,
+   "rank": 1021,
    "model": "EW6T5365CC",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.2,
@@ -16112,7 +16133,7 @@
    "image": null
   },
   {
-   "rank": 1021,
+   "rank": 1022,
    "model": "EW6T5621SC",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.2,
@@ -16125,7 +16146,7 @@
    "image": null
   },
   {
-   "rank": 1022,
+   "rank": 1023,
    "model": "EW6T7622CC",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.2,
@@ -16138,7 +16159,7 @@
    "image": null
   },
   {
-   "rank": 1023,
+   "rank": 1024,
    "model": "EW7T1368HC",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.2,
@@ -16151,7 +16172,7 @@
    "image": null
   },
   {
-   "rank": 1024,
+   "rank": 1025,
    "model": "FWF1422A32",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.2,
@@ -16164,7 +16185,7 @@
    "image": null
   },
   {
-   "rank": 1025,
+   "rank": 1026,
    "model": "31020208 - THASN266TM5-S",
    "salesName": "Haier T Series 7",
    "salesNameSource": "https://www.haier-europe.com/fr_FR/lave-linge-top/31020208/thasn266tm5-s/",
@@ -16189,7 +16210,7 @@
    "oD": 1
   },
   {
-   "rank": 1026,
+   "rank": 1027,
    "model": "31020601 - THASN466TM5-S",
    "salesName": "Haier T Series 7",
    "salesNameSource": "https://www.haier-europe.com/fr_FR/lave-linge-top/31020601/thasn466tm5-s/",
@@ -16214,7 +16235,7 @@
    "oD": 1
   },
   {
-   "rank": 1027,
+   "rank": 1028,
    "model": "31020199 - THO476TM5-S",
    "salesName": "Hoover H-WASH 500",
    "salesNameSource": "https://www.hoover-home.com/es_ES/products/31020199-tho476tm5-s",
@@ -16239,7 +16260,7 @@
    "oD": 1
   },
   {
-   "rank": 1028,
+   "rank": 1029,
    "model": "L7FBR847E",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.2,
@@ -16252,7 +16273,7 @@
    "image": null
   },
   {
-   "rank": 1029,
+   "rank": 1030,
    "model": "LTA6K6230B",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.2,
@@ -16265,7 +16286,7 @@
    "image": null
   },
   {
-   "rank": 1030,
+   "rank": 1031,
    "model": "LTR6G6112A",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.2,
@@ -16278,7 +16299,7 @@
    "image": null
   },
   {
-   "rank": 1031,
+   "rank": 1032,
    "model": "LTR6G6131A",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.2,
@@ -16291,7 +16312,7 @@
    "image": null
   },
   {
-   "rank": 1032,
+   "rank": 1033,
    "model": "MTW91496WKFR_869991730270",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -16303,7 +16324,7 @@
    "image": null
   },
   {
-   "rank": 1033,
+   "rank": 1034,
    "model": "NWB11489WMVAFR_869991685870",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -16315,7 +16336,7 @@
    "image": null
   },
   {
-   "rank": 1034,
+   "rank": 1035,
    "model": "TDLR6243SFRN_859991653920",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -16337,7 +16358,7 @@
    }
   },
   {
-   "rank": 1035,
+   "rank": 1036,
    "model": "TDLR6261BFR_859991698370",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -16359,7 +16380,7 @@
    }
   },
   {
-   "rank": 1036,
+   "rank": 1037,
    "model": "TDLR7251BFR_859991723930",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -16381,7 +16402,7 @@
    }
   },
   {
-   "rank": 1037,
+   "rank": 1038,
    "model": "TDLR65231FRN_859991603880",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -16395,7 +16416,7 @@
    "image": null
   },
   {
-   "rank": 1038,
+   "rank": 1039,
    "model": "TDLR65261FR_859991709340",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -16417,7 +16438,7 @@
    }
   },
   {
-   "rank": 1039,
+   "rank": 1040,
    "model": "TDLR72223SSFRN_859991618250",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -16439,7 +16460,7 @@
    }
   },
   {
-   "rank": 1040,
+   "rank": 1041,
    "model": "TDLRB6252BSFRN_859991644900",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -16461,7 +16482,7 @@
    }
   },
   {
-   "rank": 1041,
+   "rank": 1042,
    "model": "TDLRG65261FR_859991709350",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -16483,7 +16504,7 @@
    }
   },
   {
-   "rank": 1042,
+   "rank": 1043,
    "model": "TDLR6242SFRN_859991653690",
    "salesName": "Whirlpool FreshCare",
    "salesNameSource": "https://www.whirlpool.fr/lavelinge-a-ouverture-par-le-dessus-posable-whirlpool-6-0-kg-tdlr-6242s-frn-859991653690/p",
@@ -16507,7 +16528,7 @@
    "deviceSlug": "whirlpool-freshcare"
   },
   {
-   "rank": 1043,
+   "rank": 1044,
    "model": "TDLR65230SFRN_859991603610",
    "salesName": "Whirlpool FreshCare",
    "salesNameSource": "https://www.whirlpool.fr/lavelinge-a-ouverture-par-le-dessus-posable-whirlpool-6-5-kg-tdlr-65230s-frn-859991603610/p",
@@ -16523,7 +16544,7 @@
    "deviceSlug": "whirlpool-freshcare"
   },
   {
-   "rank": 1044,
+   "rank": 1045,
    "model": "TDLR7220SSFRN_859991618240",
    "salesName": "Whirlpool FreshCare",
    "salesNameSource": "https://www.whirlpool.fr/lavelinge-top-7-kg-tdlr-7220ss-frn-859991618240/p",
@@ -16547,7 +16568,7 @@
    "deviceSlug": "whirlpool-freshcare"
   },
   {
-   "rank": 1045,
+   "rank": 1046,
    "model": "TDLR7251FR_859991723920",
    "salesName": "Whirlpool FreshCare",
    "salesNameSource": "https://www.whirlpool.fr/whirlpool-lavelinge-top-posable-7kg-tdlr7251fr-859991723920/p",
@@ -16571,7 +16592,7 @@
    "deviceSlug": "whirlpool-freshcare"
   },
   {
-   "rank": 1046,
+   "rank": 1047,
    "model": "TDLRS6261FR_859991698000",
    "salesName": "Whirlpool FreshCare",
    "salesNameSource": "https://www.whirlpool.fr/whirlpool-lavelinge-top-posable-6kg-freshcare-tdlrs6261fr-859991698000/p",
@@ -16595,7 +16616,7 @@
    "deviceSlug": "whirlpool-freshcare"
   },
   {
-   "rank": 1047,
+   "rank": 1048,
    "model": "FFB10469SVFR_869991641880",
    "salesName": "Whirlpool FreshCare+",
    "salesNameSource": "https://www.whirlpool.fr/lavelinge-hublot-posable-whirlpool-10-0-kg-ffb-10469-sv-fr-869991641880/p",
@@ -16609,7 +16630,7 @@
    "deviceSlug": "whirlpool-freshcare-plus"
   },
   {
-   "rank": 1048,
+   "rank": 1049,
    "model": "TDLRBX65242BSFR_859991666030",
    "salesName": "Whirlpool FreshCare+",
    "salesNameSource": "https://www.whirlpool.fr/whirlpool-lavelinge-top-6-5kg-freshcare-plus-tdlrbx65242bsfr-859991666030/p",
@@ -16633,7 +16654,7 @@
    "deviceSlug": "whirlpool-freshcare-plus"
   },
   {
-   "rank": 1049,
+   "rank": 1050,
    "model": "WMT_914A25.D",
    "placedOnMarketBy": "WESTPOINT",
    "brandName": "Westpoint",
@@ -16645,7 +16666,7 @@
    "image": null
   },
   {
-   "rank": 1050,
+   "rank": 1051,
    "model": "WMT-1214A25.D",
    "placedOnMarketBy": "WESTPOINT",
    "brandName": "Westpoint",
@@ -16665,7 +16686,7 @@
    }
   },
   {
-   "rank": 1051,
+   "rank": 1052,
    "model": "YW6F4843DA",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.2,
@@ -16678,7 +16699,7 @@
    "image": null
   },
   {
-   "rank": 1052,
+   "rank": 1053,
    "model": "ZENTDLRBX6252BSFR_859991653330",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -16692,7 +16713,7 @@
    "image": null
   },
   {
-   "rank": 1053,
+   "rank": 1054,
    "model": "10003290 WF 814 A-10 S566C2",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -16706,7 +16727,7 @@
    "image": null
   },
   {
-   "rank": 1054,
+   "rank": 1055,
    "model": "10003313 WF 1214 A-20 W566C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -16720,7 +16741,7 @@
    "image": null
   },
   {
-   "rank": 1055,
+   "rank": 1056,
    "model": "10005640 WF 712 A W180C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -16734,7 +16755,7 @@
    "image": null
   },
   {
-   "rank": 1056,
+   "rank": 1057,
    "model": "10007350 WF 1214 A-20 S566C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -16748,7 +16769,7 @@
    "image": null
   },
   {
-   "rank": 1057,
+   "rank": 1058,
    "model": "10012329 WF 1014 A-10 W566C2",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -16762,7 +16783,7 @@
    "image": null
   },
   {
-   "rank": 1058,
+   "rank": 1059,
    "model": "10016506 WF 612 A-10 W566C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -16776,7 +16797,7 @@
    "image": null
   },
   {
-   "rank": 1059,
+   "rank": 1060,
    "model": "31020061 - CSTG 082D2/1-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 8.1,
@@ -16789,7 +16810,7 @@
    "image": null
   },
   {
-   "rank": 1060,
+   "rank": 1061,
    "model": "600147732",
    "placedOnMarketBy": "QILIVE",
    "brandName": "Qilive",
@@ -16803,7 +16824,21 @@
    "image": null
   },
   {
-   "rank": 1061,
+   "rank": 1062,
+   "model": "600197547",
+   "placedOnMarketBy": "QILIVE",
+   "brandName": "Qilive",
+   "score": 8.1,
+   "repairability": 8.6,
+   "reliability": 7.6,
+   "calculated": "2025-12-04",
+   "gtins": [
+    "03665257763145"
+   ],
+   "image": null
+  },
+  {
+   "rank": 1063,
    "model": "BIWMIL9146FR_869991732820",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -16815,7 +16850,7 @@
    "image": null
   },
   {
-   "rank": 1062,
+   "rank": 1064,
    "model": "BIWMIL91485EU_869991664740",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -16827,7 +16862,7 @@
    "image": null
   },
   {
-   "rank": 1063,
+   "rank": 1065,
    "model": "BWE91498XWVFR_859993357320",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -16841,7 +16876,7 @@
    "image": null
   },
   {
-   "rank": 1064,
+   "rank": 1066,
    "model": "31020185 - TCA474TM5-S",
    "salesName": "Candy ProWash 500",
    "salesNameSource": "https://www.candy-home.com/fr_FR/lave-linge-top/31020185/tca474tm5-s/",
@@ -16865,7 +16900,7 @@
    "deviceSlug": "candy-prowash-500"
   },
   {
-   "rank": 1065,
+   "rank": 1067,
    "model": "31020057 - CSTG 27L3/1-47",
    "salesName": "Candy Smart",
    "salesNameSource": "https://www.candy-home.com/fr_FR/lave-linge-top/31020057/cstg-27l3-1-47/",
@@ -16882,7 +16917,7 @@
    "oD": 1
   },
   {
-   "rank": 1066,
+   "rank": 1068,
    "model": "CWMTG6241FRN_859991687880",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -16896,7 +16931,7 @@
    "image": null
   },
   {
-   "rank": 1067,
+   "rank": 1069,
    "model": "EW6T3264AK",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ew6t3264ak/",
@@ -16913,7 +16948,7 @@
    "oD": 1
   },
   {
-   "rank": 1068,
+   "rank": 1070,
    "model": "EW6T3465DA",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ew6t3465da/",
@@ -16930,7 +16965,7 @@
    "oD": 1
   },
   {
-   "rank": 1069,
+   "rank": 1071,
    "model": "EW6T4622DA",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ew6t4622da/",
@@ -16947,7 +16982,7 @@
    "oD": 1
   },
   {
-   "rank": 1070,
+   "rank": 1072,
    "model": "EW6T4622DB",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ew6t4622db/",
@@ -16964,7 +16999,7 @@
    "oD": 1
   },
   {
-   "rank": 1071,
+   "rank": 1073,
    "model": "EW6T5265IB",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ew6t5265ib/",
@@ -16981,7 +17016,7 @@
    "oD": 1
   },
   {
-   "rank": 1072,
+   "rank": 1074,
    "model": "EW6T5621UB",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ew6t5621ub/",
@@ -16998,7 +17033,7 @@
    "oD": 1
   },
   {
-   "rank": 1073,
+   "rank": 1075,
    "model": "EW6T5625BF",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ew6t5625bf/",
@@ -17015,7 +17050,7 @@
    "oD": 1
   },
   {
-   "rank": 1074,
+   "rank": 1076,
    "model": "EW6T7622HB",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ew6t7622hb/",
@@ -17032,7 +17067,7 @@
    "oD": 1
   },
   {
-   "rank": 1075,
+   "rank": 1077,
    "model": "YW6T4613DA",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/yw6t4613da/",
@@ -17049,7 +17084,7 @@
    "oD": 1
   },
   {
-   "rank": 1076,
+   "rank": 1078,
    "model": "EW2F2148CB",
    "salesName": "Electrolux TimeCare",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/front-loader-washing-machine/ew2f2148cb/",
@@ -17066,7 +17101,7 @@
    "oD": 1
   },
   {
-   "rank": 1077,
+   "rank": 1079,
    "model": "EW2F6812AW",
    "salesName": "Electrolux TimeCare",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/front-loader-washing-machine/ew2f6812aw/",
@@ -17083,7 +17118,7 @@
    "oD": 1
   },
   {
-   "rank": 1078,
+   "rank": 1080,
    "model": "EW2F7144AN",
    "salesName": "Electrolux TimeCare",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/front-loader-washing-machine/ew2f7144an/",
@@ -17100,7 +17135,7 @@
    "oD": 1
   },
   {
-   "rank": 1079,
+   "rank": 1081,
    "model": "EW5F1483SA",
    "salesName": "Electrolux TimeCare",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/front-loader-washing-machine/ew5f1483sa/",
@@ -17117,7 +17152,7 @@
    "oD": 1
   },
   {
-   "rank": 1080,
+   "rank": 1082,
    "model": "EW5F6834BA",
    "salesName": "Electrolux TimeCare",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/front-loader-washing-machine/ew5f6834ba/",
@@ -17134,7 +17169,7 @@
    "oD": 1
   },
   {
-   "rank": 1081,
+   "rank": 1083,
    "model": "ELF814-5b_code_article_8012171",
    "placedOnMarketBy": "ESSENTIELB",
    "brandName": "Essentiel b",
@@ -17146,7 +17181,7 @@
    "image": null
   },
   {
-   "rank": 1082,
+   "rank": 1084,
    "model": "EW2F6811BC",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.1,
@@ -17159,7 +17194,7 @@
    "image": null
   },
   {
-   "rank": 1083,
+   "rank": 1085,
    "model": "EW6F1428ES",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.1,
@@ -17172,7 +17207,7 @@
    "image": null
   },
   {
-   "rank": 1084,
+   "rank": 1086,
    "model": "EW6S626AM",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.1,
@@ -17185,7 +17220,7 @@
    "image": null
   },
   {
-   "rank": 1085,
+   "rank": 1087,
    "model": "EW6T4612HB",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.1,
@@ -17198,7 +17233,7 @@
    "image": null
   },
   {
-   "rank": 1086,
+   "rank": 1088,
    "model": "EW6T5136DC",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.1,
@@ -17211,7 +17246,7 @@
    "image": null
   },
   {
-   "rank": 1087,
+   "rank": 1089,
    "model": "EW6T5625CF",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.1,
@@ -17224,7 +17259,7 @@
    "image": null
   },
   {
-   "rank": 1088,
+   "rank": 1090,
    "model": "EWT1262WD",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.1,
@@ -17237,7 +17272,7 @@
    "image": null
   },
   {
-   "rank": 1089,
+   "rank": 1091,
    "model": "EWT1263DB",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.1,
@@ -17250,7 +17285,7 @@
    "image": null
   },
   {
-   "rank": 1090,
+   "rank": 1092,
    "model": "LFVQ1800W",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -17264,7 +17299,7 @@
    "image": null
   },
   {
-   "rank": 1091,
+   "rank": 1093,
    "model": "NS11469FBKFR_869991725400",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -17284,7 +17319,7 @@
    }
   },
   {
-   "rank": 1092,
+   "rank": 1094,
    "model": "TDLR6240LFRN_859991653810",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -17306,7 +17341,7 @@
    }
   },
   {
-   "rank": 1093,
+   "rank": 1095,
    "model": "TDLR6241LFRN_859991653760",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -17328,7 +17363,7 @@
    }
   },
   {
-   "rank": 1094,
+   "rank": 1096,
    "model": "TDLR6244LFR_859991692250",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -17350,7 +17385,7 @@
    }
   },
   {
-   "rank": 1095,
+   "rank": 1097,
    "model": "TDLR6245FRN_859991653740",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -17372,7 +17407,7 @@
    }
   },
   {
-   "rank": 1096,
+   "rank": 1098,
    "model": "TDLR6247FRN_859991653750",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -17394,7 +17429,7 @@
    }
   },
   {
-   "rank": 1097,
+   "rank": 1099,
    "model": "TDLR6248FRN_859991653730",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -17408,7 +17443,7 @@
    "image": null
   },
   {
-   "rank": 1098,
+   "rank": 1100,
    "model": "TDLR6260FR_859991697960",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -17430,7 +17465,7 @@
    }
   },
   {
-   "rank": 1099,
+   "rank": 1101,
    "model": "TDLR6261FR_859991697940",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -17452,7 +17487,7 @@
    }
   },
   {
-   "rank": 1100,
+   "rank": 1102,
    "model": "TDLR7251BCFR_859991723960",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -17474,7 +17509,7 @@
    }
   },
   {
-   "rank": 1101,
+   "rank": 1103,
    "model": "TDLR62422LFRN_859991653800",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -17496,7 +17531,7 @@
    }
   },
   {
-   "rank": 1102,
+   "rank": 1104,
    "model": "TDLR62667FR_859991697950",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -17518,7 +17553,7 @@
    }
   },
   {
-   "rank": 1103,
+   "rank": 1105,
    "model": "WFB218QW",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -17532,7 +17567,7 @@
    "image": null
   },
   {
-   "rank": 1104,
+   "rank": 1106,
    "model": "PFFS38258WFR_859991664330",
    "salesName": "Whirlpool FreshCare",
    "salesNameSource": "https://www.whirlpool.fr/whirlpool-lavelinge-hublot-posable-8kg-freshcare-pffs38258wfr-859991664330/p",
@@ -17546,7 +17581,7 @@
    "deviceSlug": "whirlpool-freshcare"
   },
   {
-   "rank": 1105,
+   "rank": 1107,
    "model": "TDLRS6246FR_859991664510",
    "salesName": "Whirlpool FreshCare",
    "salesNameSource": "https://www.whirlpool.fr/whirlpool-lavelinge-top-6kg-freshcare-tdlrs6246fr-859991664510/p",
@@ -17570,7 +17605,7 @@
    "deviceSlug": "whirlpool-freshcare"
   },
   {
-   "rank": 1106,
+   "rank": 1108,
    "model": "WMT_712B24",
    "placedOnMarketBy": "WESTPOINT",
    "brandName": "Westpoint",
@@ -17582,7 +17617,7 @@
    "image": null
   },
   {
-   "rank": 1107,
+   "rank": 1109,
    "model": "WMT_814A25",
    "placedOnMarketBy": "WESTPOINT",
    "brandName": "Westpoint",
@@ -17594,7 +17629,7 @@
    "image": null
   },
   {
-   "rank": 1108,
+   "rank": 1110,
    "model": "WMT_914A25.DS",
    "placedOnMarketBy": "WESTPOINT",
    "brandName": "Westpoint",
@@ -17606,7 +17641,7 @@
    "image": null
   },
   {
-   "rank": 1109,
+   "rank": 1111,
    "model": "WMT-610B25",
    "placedOnMarketBy": "WESTPOINT",
    "brandName": "Westpoint",
@@ -17626,7 +17661,7 @@
    }
   },
   {
-   "rank": 1110,
+   "rank": 1112,
    "model": "WMT-610E124",
    "placedOnMarketBy": "WESTPOINT",
    "brandName": "Westpoint",
@@ -17646,7 +17681,7 @@
    }
   },
   {
-   "rank": 1111,
+   "rank": 1113,
    "model": "YW6T4622DB",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8.1,
@@ -17659,7 +17694,7 @@
    "image": null
   },
   {
-   "rank": 1112,
+   "rank": 1114,
    "model": "980540 WF 914 A MF W566C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -17673,7 +17708,7 @@
    "image": null
   },
   {
-   "rank": 1113,
+   "rank": 1115,
    "model": "10003289 WF 714 A-10 W566C2",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -17687,7 +17722,7 @@
    "image": null
   },
   {
-   "rank": 1114,
+   "rank": 1116,
    "model": "10005833 WF 714 A-10 W180C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -17701,7 +17736,7 @@
    "image": null
   },
   {
-   "rank": 1115,
+   "rank": 1117,
    "model": "10007348 WF 714 A-10 S566C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -17715,7 +17750,7 @@
    "image": null
   },
   {
-   "rank": 1116,
+   "rank": 1118,
    "model": "10009854 WF 1214 A W566C2",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -17729,7 +17764,7 @@
    "image": null
   },
   {
-   "rank": 1117,
+   "rank": 1119,
    "model": "10011548 WF 814 A-30 F S566C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -17743,7 +17778,7 @@
    "image": null
   },
   {
-   "rank": 1118,
+   "rank": 1120,
    "model": "10012852 WT 612 A W566C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -17757,7 +17792,7 @@
    "image": null
   },
   {
-   "rank": 1119,
+   "rank": 1121,
    "model": "10015223 WF 814 A-30 F W566C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -17771,7 +17806,7 @@
    "image": null
   },
   {
-   "rank": 1120,
+   "rank": 1122,
    "model": "600146931",
    "placedOnMarketBy": "QILIVE",
    "brandName": "Qilive",
@@ -17785,7 +17820,7 @@
    "image": null
   },
   {
-   "rank": 1121,
+   "rank": 1123,
    "model": "600147704",
    "placedOnMarketBy": "QILIVE",
    "brandName": "Qilive",
@@ -17799,7 +17834,7 @@
    "image": null
   },
   {
-   "rank": 1122,
+   "rank": 1124,
    "model": "600187460",
    "placedOnMarketBy": "QILIVE",
    "brandName": "Qilive",
@@ -17813,7 +17848,21 @@
    "image": null
   },
   {
-   "rank": 1123,
+   "rank": 1125,
+   "model": "600196387",
+   "placedOnMarketBy": "QILIVE",
+   "brandName": "Qilive",
+   "score": 8,
+   "repairability": 8.3,
+   "reliability": 7.6,
+   "calculated": "2025-11-10",
+   "gtins": [
+    "03665257755775"
+   ],
+   "image": null
+  },
+  {
+   "rank": 1126,
    "model": "859991723360 _ BTL1WFP10652FR",
    "placedOnMarketBy": "Beko",
    "brandName": "Beko",
@@ -17827,7 +17876,7 @@
    "image": null
   },
   {
-   "rank": 1124,
+   "rank": 1127,
    "model": "BIWMIL8146FR_869991732840",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -17839,7 +17888,7 @@
    "image": null
   },
   {
-   "rank": 1125,
+   "rank": 1128,
    "model": "BTWB7251FR_859991723950",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -17861,7 +17910,7 @@
    }
   },
   {
-   "rank": 1126,
+   "rank": 1129,
    "model": "31020226 - CSO4146TWMB5-S",
    "salesName": "Candy Smart Pro Inverter",
    "salesNameSource": "https://www.candy-home.com/it_IT/products/31020226-cso4146twmb5-s",
@@ -17886,7 +17935,7 @@
    "oD": 1
   },
   {
-   "rank": 1127,
+   "rank": 1130,
    "model": "CWMTG652UFRN_859991655400",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -17900,7 +17949,7 @@
    "image": null
   },
   {
-   "rank": 1128,
+   "rank": 1131,
    "model": "EW6T1265CA",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ew6t1265ca/",
@@ -17917,7 +17966,7 @@
    "oD": 1
   },
   {
-   "rank": 1129,
+   "rank": 1132,
    "model": "EW6T5136DA",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ew6t5136da/",
@@ -17934,7 +17983,7 @@
    "oD": 1
   },
   {
-   "rank": 1130,
+   "rank": 1133,
    "model": "EW6T5161IC",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ew6t5161ic/",
@@ -17951,7 +18000,7 @@
    "oD": 1
   },
   {
-   "rank": 1131,
+   "rank": 1134,
    "model": "EW6T5612BA",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ew6t5612ba/",
@@ -17968,7 +18017,7 @@
    "oD": 1
   },
   {
-   "rank": 1132,
+   "rank": 1135,
    "model": "EW6T5625AF",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ew6t5625af/",
@@ -17985,7 +18034,7 @@
    "oD": 1
   },
   {
-   "rank": 1133,
+   "rank": 1136,
    "model": "YW2F4814WA",
    "salesName": "Electrolux TimeCare",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/front-loader-washing-machine/yw2f4814wa/",
@@ -18002,7 +18051,7 @@
    "oD": 1
   },
   {
-   "rank": 1134,
+   "rank": 1137,
    "model": "EW5T7622DD",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8,
@@ -18015,7 +18064,7 @@
    "image": null
   },
   {
-   "rank": 1135,
+   "rank": 1138,
    "model": "EW6T3164AD",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8,
@@ -18028,7 +18077,7 @@
    "image": null
   },
   {
-   "rank": 1136,
+   "rank": 1139,
    "model": "EW6T3263ED",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8,
@@ -18041,7 +18090,7 @@
    "image": null
   },
   {
-   "rank": 1137,
+   "rank": 1140,
    "model": "EW6T7662DB",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8,
@@ -18054,7 +18103,7 @@
    "image": null
   },
   {
-   "rank": 1138,
+   "rank": 1141,
    "model": "EW7F8433OP",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8,
@@ -18067,7 +18116,7 @@
    "image": null
   },
   {
-   "rank": 1139,
+   "rank": 1142,
    "model": "FWQ71435DS",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 8,
@@ -18080,7 +18129,7 @@
    "image": null
   },
   {
-   "rank": 1140,
+   "rank": 1143,
    "model": "LF510-L2b_8012059",
    "placedOnMarketBy": "LISTO",
    "brandName": "Listo",
@@ -18092,7 +18141,7 @@
    "image": null
   },
   {
-   "rank": 1141,
+   "rank": 1144,
    "model": "LF510-L2b_code 8012059",
    "placedOnMarketBy": "LISTO",
    "brandName": "Listo",
@@ -18104,7 +18153,7 @@
    "image": null
   },
   {
-   "rank": 1142,
+   "rank": 1145,
    "model": "MTW91296WKFR_869991732480",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -18116,7 +18165,7 @@
    "image": null
   },
   {
-   "rank": 1143,
+   "rank": 1146,
    "model": "NAM111044WMFRN_869991607920",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -18128,7 +18177,7 @@
    "image": null
   },
   {
-   "rank": 1144,
+   "rank": 1147,
    "model": "NS827WBFR_869991735380",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -18142,7 +18191,7 @@
    "image": null
   },
   {
-   "rank": 1145,
+   "rank": 1148,
    "model": "NS1069CWKEUN_869991680960",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -18162,7 +18211,7 @@
    }
   },
   {
-   "rank": 1146,
+   "rank": 1149,
    "model": "NS7469BMVAFR_869993361330",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -18176,7 +18225,7 @@
    "image": null
   },
   {
-   "rank": 1147,
+   "rank": 1150,
    "model": "NS8489WKFR_869991738170",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -18188,7 +18237,7 @@
    "image": null
   },
   {
-   "rank": 1148,
+   "rank": 1151,
    "model": "NS11469FWKFR_869991725360",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -18208,7 +18257,7 @@
    }
   },
   {
-   "rank": 1149,
+   "rank": 1152,
    "model": "PNS825CFR_869991663910",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -18228,7 +18277,7 @@
    }
   },
   {
-   "rank": 1150,
+   "rank": 1153,
    "model": "PWBI714A",
    "placedOnMarketBy": "PROLINE",
    "brandName": "Proline",
@@ -18250,7 +18299,7 @@
    }
   },
   {
-   "rank": 1151,
+   "rank": 1154,
    "model": "TDLR6231LFRN_859991611030",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -18272,7 +18321,7 @@
    }
   },
   {
-   "rank": 1152,
+   "rank": 1155,
    "model": "TDLR6265FR_859991694950",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -18294,7 +18343,7 @@
    }
   },
   {
-   "rank": 1153,
+   "rank": 1156,
    "model": "TDLR6266FR_859991698380",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -18308,7 +18357,7 @@
    "image": null
   },
   {
-   "rank": 1154,
+   "rank": 1157,
    "model": "TDLR6267FR_859991698410",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -18330,7 +18379,7 @@
    }
   },
   {
-   "rank": 1155,
+   "rank": 1158,
    "model": "TDLR6268FR_859991694940",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -18352,7 +18401,7 @@
    }
   },
   {
-   "rank": 1156,
+   "rank": 1159,
    "model": "TDLR65230LFRN_859991605460",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -18366,7 +18415,7 @@
    "image": null
   },
   {
-   "rank": 1157,
+   "rank": 1160,
    "model": "TDLRJ65261FR_859991709360",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -18388,7 +18437,7 @@
    }
   },
   {
-   "rank": 1158,
+   "rank": 1161,
    "model": "WCA120 - 12738370",
    "placedOnMarketBy": "Miele & Cie. KG",
    "brandName": "Miele",
@@ -18402,7 +18451,7 @@
    "image": null
   },
   {
-   "rank": 1159,
+   "rank": 1162,
    "model": "WEA 125 WCS - 12738350",
    "placedOnMarketBy": "Miele & Cie. KG",
    "brandName": "Miele",
@@ -18416,7 +18465,7 @@
    "image": null
   },
   {
-   "rank": 1160,
+   "rank": 1163,
    "model": "WMT_814A25.S",
    "placedOnMarketBy": "WESTPOINT",
    "brandName": "Westpoint",
@@ -18428,7 +18477,7 @@
    "image": null
   },
   {
-   "rank": 1161,
+   "rank": 1164,
    "model": "WMTG6261FR_859991697450",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -18450,7 +18499,7 @@
    }
   },
   {
-   "rank": 1162,
+   "rank": 1165,
    "model": "WMTG6526BFR_859991709370",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -18472,7 +18521,7 @@
    }
   },
   {
-   "rank": 1163,
+   "rank": 1166,
    "model": "WSA 123 WCS - 12738330",
    "placedOnMarketBy": "Miele & Cie. KG",
    "brandName": "Miele",
@@ -18486,7 +18535,7 @@
    "image": null
   },
   {
-   "rank": 1164,
+   "rank": 1167,
    "model": "WWA 120 WCS - 12738310",
    "placedOnMarketBy": "Miele & Cie. KG",
    "brandName": "Miele",
@@ -18500,7 +18549,7 @@
    "image": null
   },
   {
-   "rank": 1165,
+   "rank": 1168,
    "model": "WWB 100 WCS - 12420180",
    "placedOnMarketBy": "Miele & Cie. KG",
    "brandName": "Miele",
@@ -18514,7 +18563,7 @@
    "image": null
   },
   {
-   "rank": 1166,
+   "rank": 1169,
    "model": "10006173 WF 814 A-10 W180C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -18528,7 +18577,7 @@
    "image": null
   },
   {
-   "rank": 1167,
+   "rank": 1170,
    "model": "10007913 WT 813 A S566C V2",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -18542,7 +18591,7 @@
    "image": null
   },
   {
-   "rank": 1168,
+   "rank": 1171,
    "model": "31010292 - HWE 48AMBSR/1-S",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.9,
@@ -18555,7 +18604,7 @@
    "image": null
   },
   {
-   "rank": 1169,
+   "rank": 1172,
    "model": "31011181 - CST 472DE/1-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.9,
@@ -18568,7 +18617,7 @@
    "image": null
   },
   {
-   "rank": 1170,
+   "rank": 1173,
    "model": "31011263 - CSTG 28TMVE/1-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.9,
@@ -18581,7 +18630,7 @@
    "image": null
   },
   {
-   "rank": 1171,
+   "rank": 1174,
    "model": "31018853 - RO14146DWMCT/1-S",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.9,
@@ -18602,7 +18651,7 @@
    }
   },
   {
-   "rank": 1172,
+   "rank": 1175,
    "model": "31019529 - CS 1482DWB4/1-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.9,
@@ -18615,7 +18664,7 @@
    "image": null
   },
   {
-   "rank": 1173,
+   "rank": 1176,
    "model": "31019554 - CS 1482DWB4-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.9,
@@ -18628,7 +18677,7 @@
    "image": null
   },
   {
-   "rank": 1174,
+   "rank": 1177,
    "model": "31019739 - CSTG 46TE/1-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.9,
@@ -18641,7 +18690,7 @@
    "image": null
   },
   {
-   "rank": 1175,
+   "rank": 1178,
    "model": "31020060 - CSTG 28L2/1-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.9,
@@ -18654,7 +18703,7 @@
    "image": null
   },
   {
-   "rank": 1176,
+   "rank": 1179,
    "model": "31020098 - HES14134TWM/1-S",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.9,
@@ -18675,7 +18724,7 @@
    }
   },
   {
-   "rank": 1177,
+   "rank": 1180,
    "model": "31020239 - CSO4116TWMB5-S",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.9,
@@ -18696,7 +18745,7 @@
    }
   },
   {
-   "rank": 1178,
+   "rank": 1181,
    "model": "31800967 - OBWS69TWMCE-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.9,
@@ -18717,7 +18766,7 @@
    }
   },
   {
-   "rank": 1179,
+   "rank": 1182,
    "model": "600156391",
    "placedOnMarketBy": "QILIVE",
    "brandName": "Qilive",
@@ -18739,7 +18788,7 @@
    }
   },
   {
-   "rank": 1180,
+   "rank": 1183,
    "model": "7178587200_B5WFT59419W",
    "placedOnMarketBy": "Beko",
    "brandName": "Beko",
@@ -18753,7 +18802,7 @@
    "image": null
   },
   {
-   "rank": 1181,
+   "rank": 1184,
    "model": "ALF 6124",
    "placedOnMarketBy": "AYA",
    "score": 7.9,
@@ -18766,7 +18815,7 @@
    "image": null
   },
   {
-   "rank": 1182,
+   "rank": 1185,
    "model": "AQ114D497SDEUN_869991621520",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -18778,7 +18827,7 @@
    "image": null
   },
   {
-   "rank": 1183,
+   "rank": 1186,
    "model": "BT16524Q",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -18792,7 +18841,7 @@
    "image": null
   },
   {
-   "rank": 1184,
+   "rank": 1187,
    "model": "BTW7251CFR_859991723900",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -18814,7 +18863,7 @@
    }
   },
   {
-   "rank": 1185,
+   "rank": 1188,
    "model": "BTW7251FR_859991723890",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -18828,7 +18877,7 @@
    "image": null
   },
   {
-   "rank": 1186,
+   "rank": 1189,
    "model": "BTWDS6261FR_859991697600",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -18850,7 +18899,7 @@
    }
   },
   {
-   "rank": 1187,
+   "rank": 1190,
    "model": "BTWHS6261FR_859991697620",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -18872,7 +18921,7 @@
    }
   },
   {
-   "rank": 1188,
+   "rank": 1191,
    "model": "BTWL6240FRN_859991653700",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -18886,7 +18935,7 @@
    "image": null
   },
   {
-   "rank": 1189,
+   "rank": 1192,
    "model": "BTWL65230FR_859991649740",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -18900,7 +18949,7 @@
    "image": null
   },
   {
-   "rank": 1190,
+   "rank": 1193,
    "model": "BTWPS6261FR_859991697610",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -18922,7 +18971,7 @@
    }
   },
   {
-   "rank": 1191,
+   "rank": 1194,
    "model": "31010908 - CS 1292DRRE/1-S",
    "salesName": "Candy Smart",
    "salesNameSource": "https://www.candy-home.com/fr_MA/lave-linge-hublot/31010908/cs-1292drre-1-s/",
@@ -18939,7 +18988,7 @@
    "oD": 1
   },
   {
-   "rank": 1192,
+   "rank": 1195,
    "model": "31020056 - CSTG 272D3/1-47",
    "salesName": "Candy Smart",
    "salesNameSource": "https://www.candy-home.com/fr_FR/lave-linge-top/31020056/cstg-272d3-1-47/",
@@ -18956,7 +19005,7 @@
    "oD": 1
   },
   {
-   "rank": 1193,
+   "rank": 1196,
    "model": "31010611 - CSS1411TWMBE-47",
    "salesName": "Candy Smart Inverter",
    "salesNameSource": "https://www.candy-home.com/fr_FR/products/31010611-css1411twmbe-47",
@@ -18980,7 +19029,7 @@
    "deviceSlug": "candy-smart-inverter"
   },
   {
-   "rank": 1194,
+   "rank": 1197,
    "model": "31019603 - CO 12105TW4/1-S",
    "salesName": "Candy Smart Pro",
    "salesNameSource": "https://www.candy-home.com/es_ES/products/31019603-co-12105tw4-1-s",
@@ -18997,7 +19046,7 @@
    "oD": 1
   },
   {
-   "rank": 1195,
+   "rank": 1198,
    "model": "31020238 - CSO4136TWMB5-S",
    "salesName": "Candy Smart Pro Inverter",
    "salesNameSource": "https://www.candy-home.com/it_IT/products/31020238-cso4136twmb5-s",
@@ -19022,7 +19071,7 @@
    "oD": 1
   },
   {
-   "rank": 1196,
+   "rank": 1199,
    "model": "EW6T5612BB",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ew6t5612bb/",
@@ -19039,7 +19088,7 @@
    "oD": 1
   },
   {
-   "rank": 1197,
+   "rank": 1200,
    "model": "ETDLR6061FR_859991697920",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -19061,7 +19110,7 @@
    }
   },
   {
-   "rank": 1198,
+   "rank": 1201,
    "model": "FFBS9469WVFR_859991643470",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -19073,7 +19122,7 @@
    "image": null
   },
   {
-   "rank": 1199,
+   "rank": 1202,
    "model": "FP6120A10WH",
    "placedOnMarketBy": "PROLINE",
    "brandName": "Proline",
@@ -19095,7 +19144,7 @@
    }
   },
   {
-   "rank": 1200,
+   "rank": 1203,
    "model": "FWQ61228DS",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.9,
@@ -19108,7 +19157,7 @@
    "image": null
   },
   {
-   "rank": 1201,
+   "rank": 1204,
    "model": "FWQ61229SD",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.9,
@@ -19121,7 +19170,7 @@
    "image": null
   },
   {
-   "rank": 1202,
+   "rank": 1205,
    "model": "31010279 - HWP 414AMBC/1-S",
    "salesName": "Hoover H-WASH 500",
    "salesNameSource": "https://www.hoover-home.com/fr_FR/lave-linge-hublot/31010279/hwp-414ambc-1-s/",
@@ -19138,7 +19187,7 @@
    "oD": 1
   },
   {
-   "rank": 1203,
+   "rank": 1206,
    "model": "31010281 - HWP 69AMBC/1-S",
    "salesName": "Hoover H-WASH 500",
    "salesNameSource": "https://www.hoover-home.com/fr_FR/lave-linge-hublot/31010281/hwp-69ambc-1-s/",
@@ -19155,7 +19204,7 @@
    "oD": 1
   },
   {
-   "rank": 1204,
+   "rank": 1207,
    "model": "31010282 - HWE 410AMBS/1-S",
    "salesName": "Hoover H-WASH 500",
    "salesNameSource": "https://www.hoover-home.com/it_IT/products/31010282-hwe-410ambs-1-s",
@@ -19172,7 +19221,7 @@
    "oD": 1
   },
   {
-   "rank": 1205,
+   "rank": 1208,
    "model": "31010284 - HWP 610AMBC/1-S",
    "salesName": "Hoover H-WASH 500",
    "salesNameSource": "https://www.hoover-home.com/fr_FR/lave-linge-hublot/31010284/hwp-610ambc-1-s/",
@@ -19189,7 +19238,7 @@
    "oD": 1
   },
   {
-   "rank": 1206,
+   "rank": 1209,
    "model": "31010285 - HWP 48AMBCR/1-S",
    "salesName": "Hoover H-WASH 500",
    "salesNameSource": "https://www.hoover-home.com/fr_FR/lave-linge-hublot/31010285/hwp-48ambcr-1-s/",
@@ -19206,7 +19255,7 @@
    "oD": 1
   },
   {
-   "rank": 1207,
+   "rank": 1210,
    "model": "31010294 - HWP 49AMBCR/1-S",
    "salesName": "Hoover H-WASH 500",
    "salesNameSource": "https://www.hoover-home.com/es_ES/products/31010294-hwp-49ambcr-1-s",
@@ -19223,7 +19272,7 @@
    "oD": 1
   },
   {
-   "rank": 1208,
+   "rank": 1211,
    "model": "31010835 - HWE 413AMBS/1-S",
    "salesName": "Hoover H-WASH 500",
    "salesNameSource": "https://www.hoover-home.com/fr_FR/lave-linge-hublot/31010835/hwe-413ambs-1-s/",
@@ -19240,7 +19289,7 @@
    "oD": 1
   },
   {
-   "rank": 1209,
+   "rank": 1212,
    "model": "31011206 - HWP 411AMBC/1-S",
    "salesName": "Hoover H-WASH 500",
    "salesNameSource": "https://www.hoover-home.com/fr_FR/lave-linge-hublot/31011206/hwp-411ambc-1-s/",
@@ -19257,7 +19306,7 @@
    "oD": 1
   },
   {
-   "rank": 1210,
+   "rank": 1213,
    "model": "31018766 - H5WPB414AMBC-S",
    "salesName": "Hoover H-WASH 550",
    "salesNameSource": "https://www.hoover-home.com/fr_FR/lave-linge-hublot/31018766/h5wpb414ambc-s/",
@@ -19282,7 +19331,7 @@
    "oD": 1
   },
   {
-   "rank": 1211,
+   "rank": 1214,
    "model": "JBTWDS6261FR_859991729190",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -19304,7 +19353,7 @@
    }
   },
   {
-   "rank": 1212,
+   "rank": 1215,
    "model": "LTB62000",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -19318,7 +19367,7 @@
    "image": null
   },
   {
-   "rank": 1213,
+   "rank": 1216,
    "model": "PTL6100A",
    "placedOnMarketBy": "PROLINE",
    "brandName": "Proline",
@@ -19340,7 +19389,7 @@
    }
   },
   {
-   "rank": 1214,
+   "rank": 1217,
    "model": "TBC611",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -19354,7 +19403,7 @@
    "image": null
   },
   {
-   "rank": 1215,
+   "rank": 1218,
    "model": "VT16024Q",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -19368,7 +19417,7 @@
    "image": null
   },
   {
-   "rank": 1216,
+   "rank": 1219,
    "model": "VT16524Q",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -19382,7 +19431,7 @@
    "image": null
   },
   {
-   "rank": 1217,
+   "rank": 1220,
    "model": "WMTG6524BFRN_859991619540",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -19404,7 +19453,7 @@
    }
   },
   {
-   "rank": 1218,
+   "rank": 1221,
    "model": "WW90T4046EEEF",
    "placedOnMarketBy": "SAMSUNG",
    "brandName": "Samsung",
@@ -19416,7 +19465,7 @@
    "image": null
   },
   {
-   "rank": 1219,
+   "rank": 1222,
    "model": "YW6T5612DB",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.9,
@@ -19429,7 +19478,7 @@
    "image": null
   },
   {
-   "rank": 1220,
+   "rank": 1223,
    "model": "10003314 WF 812 A W180C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -19443,7 +19492,7 @@
    "image": null
   },
   {
-   "rank": 1221,
+   "rank": 1224,
    "model": "10007914 WF 1014 A-10 T180C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -19457,7 +19506,7 @@
    "image": null
   },
   {
-   "rank": 1222,
+   "rank": 1225,
    "model": "10011145 WF 612 A W566C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -19471,7 +19520,7 @@
    "image": null
   },
   {
-   "rank": 1223,
+   "rank": 1226,
    "model": "31011266 - CSTG 27TMVE/1-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.8,
@@ -19484,7 +19533,7 @@
    "image": null
   },
   {
-   "rank": 1224,
+   "rank": 1227,
    "model": "31019736 - CSTSG27TMVE/1-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.8,
@@ -19505,7 +19554,7 @@
    }
   },
   {
-   "rank": 1225,
+   "rank": 1228,
    "model": "31019743 - CSTG27LE/1-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.8,
@@ -19526,7 +19575,7 @@
    }
   },
   {
-   "rank": 1226,
+   "rank": 1229,
    "model": "31019749 - CSTSG27TMVRE/-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.8,
@@ -19547,7 +19596,7 @@
    }
   },
   {
-   "rank": 1227,
+   "rank": 1230,
    "model": "31020095 - HES14124TWMBB5-S",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.8,
@@ -19568,7 +19617,7 @@
    }
   },
   {
-   "rank": 1228,
+   "rank": 1231,
    "model": "7000240045 _ WUE6612W1W",
    "placedOnMarketBy": "Beko",
    "brandName": "Beko",
@@ -19582,7 +19631,7 @@
    "image": null
   },
   {
-   "rank": 1229,
+   "rank": 1232,
    "model": "7000640082 _ WUV72221BW",
    "placedOnMarketBy": "Beko",
    "brandName": "Beko",
@@ -19596,7 +19645,7 @@
    "image": null
   },
   {
-   "rank": 1230,
+   "rank": 1233,
    "model": "7000840077 _ WUV82221BW",
    "placedOnMarketBy": "Beko",
    "brandName": "Beko",
@@ -19610,7 +19659,7 @@
    "image": null
   },
   {
-   "rank": 1231,
+   "rank": 1234,
    "model": "7001440094 _ WUE8726XST",
    "placedOnMarketBy": "Beko",
    "brandName": "Beko",
@@ -19624,7 +19673,7 @@
    "image": null
   },
   {
-   "rank": 1232,
+   "rank": 1235,
    "model": "7003940005 _ WUV84221BW",
    "placedOnMarketBy": "Beko",
    "brandName": "Beko",
@@ -19638,7 +19687,7 @@
    "image": null
   },
   {
-   "rank": 1233,
+   "rank": 1236,
    "model": "7178551600 _ B5WFT58419W",
    "placedOnMarketBy": "Beko",
    "brandName": "Beko",
@@ -19652,7 +19701,7 @@
    "image": null
   },
   {
-   "rank": 1234,
+   "rank": 1237,
    "model": "7178553800 _ B5WFT51041WDOS",
    "placedOnMarketBy": "Beko",
    "brandName": "Beko",
@@ -19666,7 +19715,7 @@
    "image": null
   },
   {
-   "rank": 1235,
+   "rank": 1238,
    "model": "ALF 5104",
    "placedOnMarketBy": "AYA",
    "score": 7.8,
@@ -19679,7 +19728,7 @@
    "image": null
   },
   {
-   "rank": 1236,
+   "rank": 1239,
    "model": "BTW S72200 FRN_859991618720",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -19693,7 +19742,7 @@
    "image": null
   },
   {
-   "rank": 1237,
+   "rank": 1240,
    "model": "BTWB72200FRN_859991614390",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -19707,7 +19756,7 @@
    "image": null
   },
   {
-   "rank": 1238,
+   "rank": 1241,
    "model": "BTWL7220FRN_859991616680",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -19721,7 +19770,7 @@
    "image": null
   },
   {
-   "rank": 1239,
+   "rank": 1242,
    "model": "BWA71496XWVFR_869991693780",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -19733,7 +19782,7 @@
    "image": null
   },
   {
-   "rank": 1240,
+   "rank": 1243,
    "model": "BWA101496XWVFR_869991668170",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -19745,7 +19794,7 @@
    "image": null
   },
   {
-   "rank": 1241,
+   "rank": 1244,
    "model": "EELF814-2b CODE 8011303",
    "placedOnMarketBy": "ESSENTIELB",
    "brandName": "Essentiel b",
@@ -19757,7 +19806,7 @@
    "image": null
   },
   {
-   "rank": 1242,
+   "rank": 1245,
    "model": "YW6T5612DA",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/yw6t5612da/",
@@ -19774,7 +19823,7 @@
    "oD": 1
   },
   {
-   "rank": 1243,
+   "rank": 1246,
    "model": "EW6T5136DB",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.8,
@@ -19787,7 +19836,7 @@
    "image": null
   },
   {
-   "rank": 1244,
+   "rank": 1247,
    "model": "FFBC8469SVFR_859991643450",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -19799,7 +19848,7 @@
    "image": null
   },
   {
-   "rank": 1245,
+   "rank": 1248,
    "model": "31011142 - H3TFSMP48TAMCE-S",
    "salesName": "Hoover H-WASH 300 PRO",
    "salesNameSource": "https://www.hoover-home.com/fr_FR/lave-linge-top/31011142/h3tfsmp48tamce-s/",
@@ -19824,7 +19873,7 @@
    "oD": 1
   },
   {
-   "rank": 1246,
+   "rank": 1249,
    "model": "31010283 - HW4 37XMBB/1-S",
    "salesName": "Hoover H-WASH 500",
    "salesNameSource": "https://www.hoover-home.com/cs_CZ/products/31010283-hw4-37xmbb-1-s",
@@ -19841,7 +19890,7 @@
    "oD": 1
   },
   {
-   "rank": 1247,
+   "rank": 1250,
    "model": "IMA864MYTIMEFR_869991722370",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -19855,7 +19904,7 @@
    "image": null
   },
   {
-   "rank": 1248,
+   "rank": 1251,
    "model": "LF510L23W G",
    "placedOnMarketBy": "FAR",
    "brandName": "FAR",
@@ -19869,7 +19918,7 @@
    "image": null
   },
   {
-   "rank": 1249,
+   "rank": 1252,
    "model": "LTV652B2",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -19883,7 +19932,7 @@
    "image": null
   },
   {
-   "rank": 1250,
+   "rank": 1253,
    "model": "MTWE71484WFR_869991643680",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -19895,7 +19944,7 @@
    "image": null
   },
   {
-   "rank": 1251,
+   "rank": 1254,
    "model": "NS8469WKFR_869991692470",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -19915,7 +19964,7 @@
    }
   },
   {
-   "rank": 1252,
+   "rank": 1255,
    "model": "VT16522Q",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -19929,7 +19978,7 @@
    "image": null
   },
   {
-   "rank": 1253,
+   "rank": 1256,
    "model": "992128 WF 914 A-10 T180C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -19943,7 +19992,7 @@
    "image": null
   },
   {
-   "rank": 1254,
+   "rank": 1257,
    "model": "10003288 WF 612 C W566C2",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -19957,7 +20006,7 @@
    "image": null
   },
   {
-   "rank": 1255,
+   "rank": 1258,
    "model": "31019191 - RP586BWMBCB/1-S",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.7,
@@ -19978,7 +20027,7 @@
    }
   },
   {
-   "rank": 1256,
+   "rank": 1259,
    "model": "31019750 - CSTSG26TMVE/1-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.7,
@@ -19999,7 +20048,7 @@
    }
   },
   {
-   "rank": 1257,
+   "rank": 1260,
    "model": "31020089 - HES14114TWM6/1-S",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.7,
@@ -20012,7 +20061,7 @@
    "image": null
   },
   {
-   "rank": 1258,
+   "rank": 1261,
    "model": "31020092 - HE1584TWMBB6-S",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.7,
@@ -20033,7 +20082,7 @@
    }
   },
   {
-   "rank": 1259,
+   "rank": 1262,
    "model": "600146929",
    "placedOnMarketBy": "QILIVE",
    "brandName": "Qilive",
@@ -20047,7 +20096,7 @@
    "image": null
   },
   {
-   "rank": 1260,
+   "rank": 1263,
    "model": "600146933",
    "placedOnMarketBy": "QILIVE",
    "brandName": "Qilive",
@@ -20061,7 +20110,7 @@
    "image": null
   },
   {
-   "rank": 1261,
+   "rank": 1264,
    "model": "7002340068 _ B5WFU58418W",
    "placedOnMarketBy": "Beko",
    "brandName": "Beko",
@@ -20075,7 +20124,7 @@
    "image": null
   },
   {
-   "rank": 1262,
+   "rank": 1265,
    "model": "BTWHS62400FRN_859991653930",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -20089,7 +20138,7 @@
    "image": null
   },
   {
-   "rank": 1263,
+   "rank": 1266,
    "model": "BTWPS62400FRN_859991653720",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -20103,7 +20152,7 @@
    "image": null
   },
   {
-   "rank": 1264,
+   "rank": 1267,
    "model": "BTWS62400FRN_859991653710",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -20117,7 +20166,7 @@
    "image": null
   },
   {
-   "rank": 1265,
+   "rank": 1268,
    "model": "BWA8127XBVFR_859991734290",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -20129,7 +20178,7 @@
    "image": null
   },
   {
-   "rank": 1266,
+   "rank": 1269,
    "model": "BWA71296XWVFR_859991716500",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -20141,7 +20190,7 @@
    "image": null
   },
   {
-   "rank": 1267,
+   "rank": 1270,
    "model": "BWA81295XWVFR_859991668180",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -20153,7 +20202,7 @@
    "image": null
   },
   {
-   "rank": 1268,
+   "rank": 1271,
    "model": "31018818 - RPD4106BWMBC8-S",
    "salesName": "Candy RapidÓ PRO",
    "salesNameSource": "https://www.candy-home.com/fr_FR/lave-linge-hublot/31018818/rpd4106bwmbc8-s/",
@@ -20178,7 +20227,7 @@
    "oD": 1
   },
   {
-   "rank": 1269,
+   "rank": 1272,
    "model": "31011126 - CSTG27TMVE/1-47",
    "salesName": "Candy Smart Inverter",
    "salesNameSource": "https://www.candy-home.com/fr_FR/lave-linge-top/31011126/cstg27tmve-1-47/",
@@ -20202,7 +20251,7 @@
    "deviceSlug": "candy-smart-inverter"
   },
   {
-   "rank": 1270,
+   "rank": 1273,
    "model": "ES_NFA014DWB_FR",
    "placedOnMarketBy": "SHARP",
    "brandName": "Sharp",
@@ -20214,7 +20263,7 @@
    "image": null
   },
   {
-   "rank": 1271,
+   "rank": 1274,
    "model": "ES_NFA814TWA",
    "placedOnMarketBy": "SHARP",
    "brandName": "Sharp",
@@ -20226,7 +20275,7 @@
    "image": null
   },
   {
-   "rank": 1272,
+   "rank": 1275,
    "model": "ES_NFB914CWDA_FR",
    "placedOnMarketBy": "SHARP",
    "brandName": "Sharp",
@@ -20238,7 +20287,7 @@
    "image": null
   },
   {
-   "rank": 1273,
+   "rank": 1276,
    "model": "ES_NIB714BWNA_FR",
    "placedOnMarketBy": "SHARP",
    "brandName": "Sharp",
@@ -20250,7 +20299,7 @@
    "image": null
   },
   {
-   "rank": 1274,
+   "rank": 1277,
    "model": "31019834 - H5WPB49AMBC8/1-S",
    "salesName": "Hoover H-WASH 550",
    "salesNameSource": "https://www.hoover-home.com/it_IT/products/31019834-h5wpb49ambc8-1-s",
@@ -20275,7 +20324,7 @@
    "oD": 1
   },
   {
-   "rank": 1275,
+   "rank": 1278,
    "model": "IMA762MYTIMEFR_869991722300",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -20289,7 +20338,7 @@
    "image": null
   },
   {
-   "rank": 1276,
+   "rank": 1279,
    "model": "LT610CW G",
    "placedOnMarketBy": "FAR",
    "brandName": "FAR",
@@ -20303,7 +20352,7 @@
    "image": null
   },
   {
-   "rank": 1277,
+   "rank": 1280,
    "model": "NAM11948BMFR_869991680520",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -20315,7 +20364,7 @@
    "image": null
   },
   {
-   "rank": 1278,
+   "rank": 1281,
    "model": "NS9479BKFR_869991697270",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -20327,7 +20376,7 @@
    "image": null
   },
   {
-   "rank": 1279,
+   "rank": 1282,
    "model": "NS9479WWFR_869991697260",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -20339,7 +20388,7 @@
    "image": null
   },
   {
-   "rank": 1280,
+   "rank": 1283,
    "model": "NSWM946GGFR_869991731990",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -20351,7 +20400,7 @@
    "image": null
   },
   {
-   "rank": 1281,
+   "rank": 1284,
    "model": "VT602BQ",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -20365,7 +20414,7 @@
    "image": null
   },
   {
-   "rank": 1282,
+   "rank": 1285,
    "model": "WLL1214WA",
    "placedOnMarketBy": "WALTHAM",
    "brandName": "Waltham",
@@ -20385,7 +20434,7 @@
    }
   },
   {
-   "rank": 1283,
+   "rank": 1286,
    "model": "WW80T4020EHEF",
    "placedOnMarketBy": "SAMSUNG",
    "brandName": "Samsung",
@@ -20397,7 +20446,7 @@
    "image": null
   },
   {
-   "rank": 1284,
+   "rank": 1287,
    "model": "993430 WF 1014 A-10 W180C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -20411,7 +20460,7 @@
    "image": null
   },
   {
-   "rank": 1285,
+   "rank": 1288,
    "model": "993638 WF 914 A-10 W180C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -20425,7 +20474,7 @@
    "image": null
   },
   {
-   "rank": 1286,
+   "rank": 1289,
    "model": "1000345 WT 612 C W566C V2",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -20439,7 +20488,7 @@
    "image": null
   },
   {
-   "rank": 1287,
+   "rank": 1290,
    "model": "31018823 - RO41274DWMCT/1-S",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.6,
@@ -20460,7 +20509,7 @@
    }
   },
   {
-   "rank": 1288,
+   "rank": 1291,
    "model": "31019511 - CS 1292DWB4/1-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.6,
@@ -20473,7 +20522,7 @@
    "image": null
   },
   {
-   "rank": 1289,
+   "rank": 1292,
    "model": "31019532 - CS 1292DWB4-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.6,
@@ -20486,7 +20535,7 @@
    "image": null
   },
   {
-   "rank": 1290,
+   "rank": 1293,
    "model": "31019645 - CS 14102DW4/1-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.6,
@@ -20499,7 +20548,7 @@
    "image": null
   },
   {
-   "rank": 1291,
+   "rank": 1294,
    "model": "31019809 - RO4 274DWMS7/1-S",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.6,
@@ -20512,7 +20561,7 @@
    "image": null
   },
   {
-   "rank": 1292,
+   "rank": 1295,
    "model": "31019861 - RO 496DWMC7/1-S",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.6,
@@ -20525,7 +20574,7 @@
    "image": null
   },
   {
-   "rank": 1293,
+   "rank": 1296,
    "model": "31020097 - HE1594TWMB6/1-S",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.6,
@@ -20546,7 +20595,7 @@
    }
   },
   {
-   "rank": 1294,
+   "rank": 1297,
    "model": "31020714 - CS1292DWB4/1-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.6,
@@ -20567,7 +20616,7 @@
    }
   },
   {
-   "rank": 1295,
+   "rank": 1298,
    "model": "600188421",
    "placedOnMarketBy": "QILIVE",
    "brandName": "Qilive",
@@ -20589,7 +20638,7 @@
    }
   },
   {
-   "rank": 1296,
+   "rank": 1299,
    "model": "7001540052 _ WUE7425W",
    "placedOnMarketBy": "Beko",
    "brandName": "Beko",
@@ -20603,7 +20652,7 @@
    "image": null
   },
   {
-   "rank": 1297,
+   "rank": 1300,
    "model": "BWA71295XWVFR_859991668190",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -20615,7 +20664,7 @@
    "image": null
   },
   {
-   "rank": 1298,
+   "rank": 1301,
    "model": "31020041 - RP 486BWMR9/1-S",
    "salesName": "Candy RapidÓ PRO",
    "salesNameSource": "https://www.candy-home.com/it_IT/products/31020041-rp-486bwmr9-1-s",
@@ -20632,7 +20681,7 @@
    "oD": 1
   },
   {
-   "rank": 1299,
+   "rank": 1302,
    "model": "31020042 - RP 496BWMR9/1-S",
    "salesName": "Candy RapidÓ PRO",
    "salesNameSource": "https://www.candy-home.com/fr_FR/lave-linge-hublot/31020042/rp-496bwmr9-1-s/",
@@ -20649,7 +20698,7 @@
    "oD": 1
   },
   {
-   "rank": 1300,
+   "rank": 1303,
    "model": "31018734 - CS 148TMBBE/1-47",
    "salesName": "Candy Smart",
    "salesNameSource": "https://www.candy-home.com/fr_FR/products/31018734-cs-148tmbbe-1-47",
@@ -20666,7 +20715,7 @@
    "oD": 1
   },
   {
-   "rank": 1301,
+   "rank": 1304,
    "model": "31019545 - CS1282DW4-S",
    "salesName": "Candy Smart",
    "salesNameSource": "https://www.candy-home.com/it_IT/products/31019545-cs1282dw4-s",
@@ -20691,7 +20740,7 @@
    "oD": 1
   },
   {
-   "rank": 1302,
+   "rank": 1305,
    "model": "31020099 - HES12104TWMBB6-S",
    "salesName": "Candy Ultra Hygiène",
    "salesNameSource": "https://www.candy-home.com/fr_FR/lave-linge-hublot/31020099/hes12104twmbb6-s/",
@@ -20716,7 +20765,7 @@
    "oD": 1
   },
   {
-   "rank": 1303,
+   "rank": 1306,
    "model": "CNB9289WKFR_869993354870",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -20730,7 +20779,7 @@
    "image": null
   },
   {
-   "rank": 1304,
+   "rank": 1307,
    "model": "CNB9479WKFR_869991697210",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -20742,7 +20791,7 @@
    "image": null
   },
   {
-   "rank": 1305,
+   "rank": 1308,
    "model": "FP1012AWH",
    "placedOnMarketBy": "PROLINE",
    "brandName": "Proline",
@@ -20764,7 +20813,29 @@
    }
   },
   {
-   "rank": 1306,
+   "rank": 1309,
+   "model": "FP6120DWHEU",
+   "placedOnMarketBy": "PROLINE",
+   "brandName": "Proline",
+   "score": 7.6,
+   "repairability": 7.3,
+   "reliability": 7.9,
+   "calculated": "2026-11-30",
+   "gtins": [
+    "03615993743949"
+   ],
+   "image": null,
+   "eck": {
+    "m": 6,
+    "db": 80,
+    "b": 60,
+    "nr": "1508425",
+    "k": 65,
+    "w": 43
+   }
+  },
+  {
+   "rank": 1310,
    "model": "MTWA71484WFR_869991643690",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -20776,7 +20847,7 @@
    "image": null
   },
   {
-   "rank": 1307,
+   "rank": 1311,
    "model": "NAM11948WMFR_869991680510",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -20788,7 +20859,7 @@
    "image": null
   },
   {
-   "rank": 1308,
+   "rank": 1312,
    "model": "TOP8131A",
    "placedOnMarketBy": "THOMSON",
    "brandName": "Thomson",
@@ -20810,7 +20881,7 @@
    }
   },
   {
-   "rank": 1309,
+   "rank": 1313,
    "model": "WM_FB9594W1A_FR",
    "placedOnMarketBy": "DAEWOO",
    "brandName": "Daewoo",
@@ -20822,7 +20893,7 @@
    "image": null
   },
   {
-   "rank": 1310,
+   "rank": 1314,
    "model": "31011309 - CS 129TMBBE-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.5,
@@ -20835,7 +20906,7 @@
    "image": null
   },
   {
-   "rank": 1311,
+   "rank": 1315,
    "model": "31018827 - RO14126DWMST-S",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.5,
@@ -20856,7 +20927,7 @@
    }
   },
   {
-   "rank": 1312,
+   "rank": 1316,
    "model": "31018845 - RO 1496DWMT/1-S",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.5,
@@ -20869,7 +20940,7 @@
    "image": null
   },
   {
-   "rank": 1313,
+   "rank": 1317,
    "model": "859991732470_ BTL1WFP1062FR",
    "placedOnMarketBy": "Beko",
    "brandName": "Beko",
@@ -20883,7 +20954,7 @@
    "image": null
   },
   {
-   "rank": 1314,
+   "rank": 1318,
    "model": "AQ104D497SDEUBN_869991622980",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -20895,7 +20966,7 @@
    "image": null
   },
   {
-   "rank": 1315,
+   "rank": 1319,
    "model": "31018811 - RP 4146BWMBC/1-S",
    "salesName": "Candy RapidÓ PRO",
    "salesNameSource": "https://www.candy-home.com/it_IT/products/31018811-rp-4146bwmbc-1-s",
@@ -20912,7 +20983,7 @@
    "oD": 1
   },
   {
-   "rank": 1316,
+   "rank": 1320,
    "model": "31018812 - RP 4116BWMBC/1-S",
    "salesName": "Candy RapidÓ PRO",
    "salesNameSource": "https://www.candy-home.com/it_IT/products/31018812-rp-4116bwmbc-1-s",
@@ -20929,7 +21000,7 @@
    "oD": 1
   },
   {
-   "rank": 1317,
+   "rank": 1321,
    "model": "31018756 - CS 128TXME/1-S",
    "salesName": "Candy Smart Inverter",
    "salesNameSource": "https://www.candy-home.com/pl_PL/pralki-ladowane-od-frontu/31018756/cs-128txme-1-s/",
@@ -20945,7 +21016,7 @@
    "deviceSlug": "candy-smart-inverter"
   },
   {
-   "rank": 1318,
+   "rank": 1322,
    "model": "31019971 - CSO6106TWMB6/1-S",
    "salesName": "Candy Smart Pro Inverter",
    "salesNameSource": "https://www.candy-home.com/fr_FR/lave-linge-hublot/31019971/cso6106twmb6-1-s/",
@@ -20970,7 +21041,7 @@
    "oD": 1
   },
   {
-   "rank": 1319,
+   "rank": 1323,
    "model": "CELL12140IBT",
    "placedOnMarketBy": "CONTINENTAL EDISON",
    "brandName": "Continental Edison",
@@ -20992,7 +21063,7 @@
    }
   },
   {
-   "rank": 1320,
+   "rank": 1324,
    "model": "ES_NFA612BWNA_FR",
    "placedOnMarketBy": "SHARP",
    "brandName": "Sharp",
@@ -21004,7 +21075,7 @@
    "image": null
   },
   {
-   "rank": 1321,
+   "rank": 1325,
    "model": "FL914AAA25W",
    "placedOnMarketBy": "SABA",
    "brandName": "Saba",
@@ -21026,7 +21097,7 @@
    }
   },
   {
-   "rank": 1322,
+   "rank": 1326,
    "model": "GLF610S24W",
    "placedOnMarketBy": "FAR",
    "brandName": "FAR",
@@ -21048,7 +21119,7 @@
    }
   },
   {
-   "rank": 1323,
+   "rank": 1327,
    "model": "31010312 - HW 28AM/1-S",
    "salesName": "Hoover H-WASH 500",
    "salesNameSource": "https://www.hoover-home.com/fr_FR/lave-linge-hublot/31010312/hw-28am-1-s/",
@@ -21065,7 +21136,7 @@
    "oD": 1
   },
   {
-   "rank": 1324,
+   "rank": 1328,
    "model": "MTWA71252WEE_869991587480",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -21077,7 +21148,7 @@
    "image": null
   },
   {
-   "rank": 1325,
+   "rank": 1329,
    "model": "NS969CWWFRN_869991680650",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -21097,7 +21168,7 @@
    }
   },
   {
-   "rank": 1326,
+   "rank": 1330,
    "model": "OXA812W",
    "placedOnMarketBy": "OXFORD",
    "score": 7.5,
@@ -21116,7 +21187,7 @@
    }
   },
   {
-   "rank": 1327,
+   "rank": 1331,
    "model": "SLF8406BKANE",
    "placedOnMarketBy": "TCL Home Appliances (Hefei) Co..Ltd",
    "brandName": "TCL",
@@ -21136,7 +21207,7 @@
    }
   },
   {
-   "rank": 1328,
+   "rank": 1332,
    "model": "10006277 - WF 1014 A-20 W701T",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -21150,7 +21221,7 @@
    "image": null
   },
   {
-   "rank": 1329,
+   "rank": 1333,
    "model": "10009856 WF 914 A-10 SD W180C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -21164,7 +21235,7 @@
    "image": null
   },
   {
-   "rank": 1330,
+   "rank": 1334,
    "model": "10011585 WF 914 A-40 F B566C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -21178,7 +21249,7 @@
    "image": null
   },
   {
-   "rank": 1331,
+   "rank": 1335,
    "model": "31018993 - H3TFM47TAMCE-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.4,
@@ -21191,7 +21262,7 @@
    "image": null
   },
   {
-   "rank": 1332,
+   "rank": 1336,
    "model": "31019194 - CSO5106TWMC/1-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.4,
@@ -21204,7 +21275,7 @@
    "image": null
   },
   {
-   "rank": 1333,
+   "rank": 1337,
    "model": "31019208 - CSO 596TWMC/1-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.4,
@@ -21217,7 +21288,7 @@
    "image": null
   },
   {
-   "rank": 1334,
+   "rank": 1338,
    "model": "31020096 - HE 1294TWM6/1-S",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.4,
@@ -21230,7 +21301,7 @@
    "image": null
   },
   {
-   "rank": 1335,
+   "rank": 1339,
    "model": "859991732460_BTL1WFP9652FR",
    "placedOnMarketBy": "Beko",
    "brandName": "Beko",
@@ -21244,7 +21315,7 @@
    "image": null
   },
   {
-   "rank": 1336,
+   "rank": 1340,
    "model": "31021467 - EYTC1 262D3-FR",
    "salesName": "Candy ProWash 100",
    "salesNameSource": "https://www.candy-home.com/fr_FR/lave-linge-top/31021467/eytc1-262d3-fr/",
@@ -21260,7 +21331,7 @@
    "deviceSlug": "candy-prowash-100"
   },
   {
-   "rank": 1337,
+   "rank": 1341,
    "model": "31018821 - RP 496BWMBCB/1-S",
    "salesName": "Candy RapidÓ PRO",
    "salesNameSource": "https://www.candy-home.com/et_EE/eestlaetavad-pesumasinad/31018821/rp-496bwmbcb-1-s/",
@@ -21277,7 +21348,7 @@
    "oD": 1
   },
   {
-   "rank": 1338,
+   "rank": 1342,
    "model": "31018677 - CSO 496TWMB6/1-S",
    "salesName": "Candy Smart Pro Inverter",
    "salesNameSource": "https://www.candy-home.com/it_IT/products/31018677-cso-496twmb6-1-s",
@@ -21294,7 +21365,7 @@
    "oD": 1
   },
   {
-   "rank": 1339,
+   "rank": 1343,
    "model": "CELL9140IB",
    "placedOnMarketBy": "CONTINENTAL EDISON",
    "brandName": "Continental Edison",
@@ -21316,7 +21387,7 @@
    }
   },
   {
-   "rank": 1340,
+   "rank": 1344,
    "model": "CELL10140IBT",
    "placedOnMarketBy": "CONTINENTAL EDISON",
    "brandName": "Continental Edison",
@@ -21338,7 +21409,7 @@
    }
   },
   {
-   "rank": 1341,
+   "rank": 1345,
    "model": "CNB9489WKFR_869991738180",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -21350,7 +21421,7 @@
    "image": null
   },
   {
-   "rank": 1342,
+   "rank": 1346,
    "model": "CNM119469WKFR_869991673360",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -21370,7 +21441,7 @@
    }
   },
   {
-   "rank": 1343,
+   "rank": 1347,
    "model": "CNMWB11468WKFR_869991668630",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -21390,7 +21461,7 @@
    }
   },
   {
-   "rank": 1344,
+   "rank": 1348,
    "model": "LT610-L2b_code 8011220",
    "placedOnMarketBy": "LISTO",
    "brandName": "Listo",
@@ -21402,7 +21473,7 @@
    "image": null
   },
   {
-   "rank": 1345,
+   "rank": 1349,
    "model": "MTWE91295WFR_869991664540",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -21414,7 +21485,7 @@
    "image": null
   },
   {
-   "rank": 1346,
+   "rank": 1350,
    "model": "NS964CWKFRN_869991654190",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -21426,7 +21497,7 @@
    "image": null
   },
   {
-   "rank": 1347,
+   "rank": 1351,
    "model": "OX814SA",
    "placedOnMarketBy": "OXFORD",
    "score": 7.4,
@@ -21445,7 +21516,7 @@
    }
   },
   {
-   "rank": 1348,
+   "rank": 1352,
    "model": "SLF1244WBP-ANE",
    "placedOnMarketBy": "SIGNATURE",
    "brandName": "Signature",
@@ -21467,7 +21538,7 @@
    }
   },
   {
-   "rank": 1349,
+   "rank": 1353,
    "model": "SLF7140ATBV",
    "placedOnMarketBy": "SIGNATURE",
    "brandName": "Signature",
@@ -21489,7 +21560,7 @@
    }
   },
   {
-   "rank": 1350,
+   "rank": 1354,
    "model": "TLL127WA",
    "placedOnMarketBy": "TELEFUNKEN",
    "brandName": "Telefunken",
@@ -21509,7 +21580,7 @@
    }
   },
   {
-   "rank": 1351,
+   "rank": 1355,
    "model": "987530 WF 712 C W180C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -21523,7 +21594,7 @@
    "image": null
   },
   {
-   "rank": 1352,
+   "rank": 1356,
    "model": "10006276 - WF 814 A-20 W701T",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -21537,7 +21608,7 @@
    "image": null
   },
   {
-   "rank": 1353,
+   "rank": 1357,
    "model": "10015523 - WF 1014 A-20 BL701T",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -21551,7 +21622,7 @@
    "image": null
   },
   {
-   "rank": 1354,
+   "rank": 1358,
    "model": "31020934 - EYTC1 472D3-S",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.3,
@@ -21564,7 +21635,7 @@
    "image": null
   },
   {
-   "rank": 1355,
+   "rank": 1359,
    "model": "BWE91295XWVFR_859991668150",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -21576,7 +21647,7 @@
    "image": null
   },
   {
-   "rank": 1356,
+   "rank": 1360,
    "model": "31020933 - EYTC1 272D3-S",
    "salesName": "Candy ProWash 100",
    "salesNameSource": "https://www.candy-home.com/fr_FR/lave-linge-top/31020933/eytc1-272d3-s/",
@@ -21592,7 +21663,7 @@
    "deviceSlug": "candy-prowash-100"
   },
   {
-   "rank": 1357,
+   "rank": 1361,
    "model": "31018680 - CO 4104TWM/1-S",
    "salesName": "Candy Smart Pro Inverter",
    "salesNameSource": "https://www.candy-home.com/it_IT/products/31018680-co-4104twm-1-s",
@@ -21609,7 +21680,7 @@
    "oD": 1
   },
   {
-   "rank": 1358,
+   "rank": 1362,
    "model": "CNM118458BKFR_869991652850",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -21621,7 +21692,7 @@
    "image": null
   },
   {
-   "rank": 1359,
+   "rank": 1363,
    "model": "DWF484QJE",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -21635,7 +21706,7 @@
    "image": null
   },
   {
-   "rank": 1360,
+   "rank": 1364,
    "model": "ETL75120A",
    "placedOnMarketBy": "ELECTROLINE",
    "score": 7.3,
@@ -21656,7 +21727,7 @@
    }
   },
   {
-   "rank": 1361,
+   "rank": 1365,
    "model": "FL71400M26W",
    "placedOnMarketBy": "SABA",
    "brandName": "Saba",
@@ -21679,7 +21750,7 @@
    }
   },
   {
-   "rank": 1362,
+   "rank": 1366,
    "model": "LF7140-4ATBV",
    "placedOnMarketBy": "SIGNATURE",
    "brandName": "Signature",
@@ -21693,7 +21764,7 @@
    "image": null
   },
   {
-   "rank": 1363,
+   "rank": 1367,
    "model": "MTWA71296WFR_869991716470",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -21705,7 +21776,7 @@
    "image": null
   },
   {
-   "rank": 1364,
+   "rank": 1368,
    "model": "SLF1214A20",
    "placedOnMarketBy": "SIGNATURE",
    "brandName": "Signature",
@@ -21727,7 +21798,7 @@
    }
   },
   {
-   "rank": 1365,
+   "rank": 1369,
    "model": "SLF8140S-ENE",
    "placedOnMarketBy": "SIGNATURE",
    "brandName": "Signature",
@@ -21749,7 +21820,7 @@
    }
   },
   {
-   "rank": 1366,
+   "rank": 1370,
    "model": "SLF8403-ANE",
    "placedOnMarketBy": "SIGNATURE",
    "brandName": "Signature",
@@ -21771,7 +21842,7 @@
    }
   },
   {
-   "rank": 1367,
+   "rank": 1371,
    "model": "SLF8404-ANE",
    "placedOnMarketBy": "SIGNATURE",
    "brandName": "Signature",
@@ -21793,7 +21864,7 @@
    }
   },
   {
-   "rank": 1368,
+   "rank": 1372,
    "model": "TTL75120A",
    "placedOnMarketBy": "PROLINE",
    "brandName": "Proline",
@@ -21815,7 +21886,7 @@
    }
   },
   {
-   "rank": 1369,
+   "rank": 1373,
    "model": "10003461 WT 813 A W566C V2",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -21829,7 +21900,7 @@
    "image": null
   },
   {
-   "rank": 1370,
+   "rank": 1374,
    "model": "10011546 WF 714 A-30 F W566C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -21843,7 +21914,7 @@
    "image": null
   },
   {
-   "rank": 1371,
+   "rank": 1375,
    "model": "31019606 - CS12102DWB4/1-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.2,
@@ -21864,7 +21935,7 @@
    }
   },
   {
-   "rank": 1372,
+   "rank": 1376,
    "model": "31019720 - RTXSG285TMCE/-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.2,
@@ -21885,7 +21956,7 @@
    }
   },
   {
-   "rank": 1373,
+   "rank": 1377,
    "model": "31019752 - RTXSG27TMCE/1-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.2,
@@ -21906,7 +21977,7 @@
    }
   },
   {
-   "rank": 1374,
+   "rank": 1378,
    "model": "31020932 - EYTC1 06L2-S",
    "salesName": "Candy ProWash 100",
    "salesNameSource": "https://www.candy-home.com/fr_FR/lave-linge-top/31020932/eytc1-06l2-s/",
@@ -21922,7 +21993,7 @@
    "deviceSlug": "candy-prowash-100"
   },
   {
-   "rank": 1375,
+   "rank": 1379,
    "model": "31018810 - RP 586BWMBC/1-S",
    "salesName": "Candy RapidÓ PRO",
    "salesNameSource": "https://www.candy-home.com/fi_FI/etutaytteinen-pesukone/31018810/rp-586bwmbc-1-s/",
@@ -21939,7 +22010,7 @@
    "oD": 1
   },
   {
-   "rank": 1376,
+   "rank": 1380,
    "model": "CELL7140IB",
    "placedOnMarketBy": "CONTINENTAL EDISON",
    "brandName": "Continental Edison",
@@ -21961,7 +22032,7 @@
    }
   },
   {
-   "rank": 1377,
+   "rank": 1381,
    "model": "EW6F1437AS",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/front-loader-washing-machine/ew6f1437as/",
@@ -21978,7 +22049,7 @@
    "oD": 1
   },
   {
-   "rank": 1378,
+   "rank": 1382,
    "model": "EW6F5120WA",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.2,
@@ -21991,7 +22062,7 @@
    "image": null
   },
   {
-   "rank": 1379,
+   "rank": 1383,
    "model": "LF510S25AW G",
    "placedOnMarketBy": "FAR",
    "brandName": "FAR",
@@ -22005,7 +22076,7 @@
    "image": null
   },
   {
-   "rank": 1380,
+   "rank": 1384,
    "model": "LFV204QW",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -22019,7 +22090,7 @@
    "image": null
   },
   {
-   "rank": 1381,
+   "rank": 1385,
    "model": "LFV284QW",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -22033,7 +22104,7 @@
    "image": null
   },
   {
-   "rank": 1382,
+   "rank": 1386,
    "model": "LFV294QW",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -22047,7 +22118,7 @@
    "image": null
   },
   {
-   "rank": 1383,
+   "rank": 1387,
    "model": "MTWA81295WEU_869991664370",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -22059,7 +22130,7 @@
    "image": null
   },
   {
-   "rank": 1384,
+   "rank": 1388,
    "model": "NM11823BSFR_869991560540",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -22071,7 +22142,7 @@
    "image": null
   },
   {
-   "rank": 1385,
+   "rank": 1389,
    "model": "PNM11925FR_869991664290",
    "placedOnMarketBy": "HOTPOINT",
    "brandName": "Hotpoint",
@@ -22091,7 +22162,7 @@
    }
   },
   {
-   "rank": 1386,
+   "rank": 1390,
    "model": "SLF1243WBP-ANE",
    "placedOnMarketBy": "SIGNATURE",
    "brandName": "Signature",
@@ -22113,7 +22184,7 @@
    }
   },
   {
-   "rank": 1387,
+   "rank": 1391,
    "model": "SLF8141S_ENE",
    "placedOnMarketBy": "SIGNATURE",
    "brandName": "Signature",
@@ -22127,7 +22198,7 @@
    "image": null
   },
   {
-   "rank": 1388,
+   "rank": 1392,
    "model": "SLF8407-ANE",
    "placedOnMarketBy": "SIGNATURE",
    "brandName": "Signature",
@@ -22149,7 +22220,7 @@
    }
   },
   {
-   "rank": 1389,
+   "rank": 1393,
    "model": "TW8AM20FRA",
    "placedOnMarketBy": "THOMSON",
    "brandName": "Thomson",
@@ -22171,7 +22242,7 @@
    }
   },
   {
-   "rank": 1390,
+   "rank": 1394,
    "model": "10015772 WF 714 A-30 S566C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -22185,7 +22256,7 @@
    "image": null
   },
   {
-   "rank": 1391,
+   "rank": 1395,
    "model": "31011257 - RTXSGP47TMSCE-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.1,
@@ -22206,7 +22277,7 @@
    }
   },
   {
-   "rank": 1392,
+   "rank": 1396,
    "model": "31019227 - CS157TWME/1-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.1,
@@ -22219,7 +22290,7 @@
    "image": null
   },
   {
-   "rank": 1393,
+   "rank": 1397,
    "model": "31019719 - RTXSG 26TME/1-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.1,
@@ -22232,7 +22303,7 @@
    "image": null
   },
   {
-   "rank": 1394,
+   "rank": 1398,
    "model": "31020093 - HE 1284TWM6/1-S",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.1,
@@ -22245,7 +22316,7 @@
    "image": null
   },
   {
-   "rank": 1395,
+   "rank": 1399,
    "model": "31020094 - HE4 1274TWM6/1-S",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.1,
@@ -22258,7 +22329,7 @@
    "image": null
   },
   {
-   "rank": 1396,
+   "rank": 1400,
    "model": "31020100 - HES14104TWM6/1-S",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7.1,
@@ -22279,7 +22350,7 @@
    }
   },
   {
-   "rank": 1397,
+   "rank": 1401,
    "model": "BT652AT",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -22293,7 +22364,7 @@
    "image": null
   },
   {
-   "rank": 1398,
+   "rank": 1402,
    "model": "31020411 - CSO286TWM6/1-S",
    "salesName": "Candy Smart Pro Inverter",
    "salesNameSource": "https://www.candy-home.com/cs_CZ/products/31020411-cso286twm6-1-s",
@@ -22318,7 +22389,7 @@
    "oD": 1
   },
   {
-   "rank": 1399,
+   "rank": 1403,
    "model": "EW6F5146BS",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/front-loader-washing-machine/ew6f5146bs/",
@@ -22335,7 +22406,7 @@
    "oD": 1
   },
   {
-   "rank": 1400,
+   "rank": 1404,
    "model": "EW6F1209AS",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.1,
@@ -22348,7 +22419,7 @@
    "image": null
   },
   {
-   "rank": 1401,
+   "rank": 1405,
    "model": "EW6F5814DA",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.1,
@@ -22361,7 +22432,7 @@
    "image": null
   },
   {
-   "rank": 1402,
+   "rank": 1406,
    "model": "LFV284W",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -22375,7 +22446,7 @@
    "image": null
   },
   {
-   "rank": 1403,
+   "rank": 1407,
    "model": "LFV404QW",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -22389,7 +22460,7 @@
    "image": null
   },
   {
-   "rank": 1404,
+   "rank": 1408,
    "model": "LLV95W",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -22403,7 +22474,7 @@
    "image": null
   },
   {
-   "rank": 1405,
+   "rank": 1409,
    "model": "LLV105W",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -22417,7 +22488,7 @@
    "image": null
   },
   {
-   "rank": 1406,
+   "rank": 1410,
    "model": "SLF1043-ANE",
    "placedOnMarketBy": "SIGNATURE",
    "brandName": "Signature",
@@ -22431,7 +22502,7 @@
    "image": null
   },
   {
-   "rank": 1407,
+   "rank": 1411,
    "model": "SLF1214A10B",
    "placedOnMarketBy": "SIGNATURE",
    "brandName": "Signature",
@@ -22453,7 +22524,7 @@
    }
   },
   {
-   "rank": 1408,
+   "rank": 1412,
    "model": "TVATTAD NN 20578811",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7.1,
@@ -22466,7 +22537,7 @@
    "image": null
   },
   {
-   "rank": 1409,
+   "rank": 1413,
    "model": "TW147A20WH",
    "placedOnMarketBy": "THOMSON",
    "brandName": "Thomson",
@@ -22488,7 +22559,7 @@
    }
   },
   {
-   "rank": 1410,
+   "rank": 1414,
    "model": "31020257 - CS 1411TXME/FR",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7,
@@ -22501,7 +22572,7 @@
    "image": null
   },
   {
-   "rank": 1411,
+   "rank": 1415,
    "model": "31020288 - CSS1410TWMCBE/FR",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7,
@@ -22522,7 +22593,7 @@
    }
   },
   {
-   "rank": 1412,
+   "rank": 1416,
    "model": "31020289 - CS1410TXME/FR",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7,
@@ -22543,7 +22614,7 @@
    }
   },
   {
-   "rank": 1413,
+   "rank": 1417,
    "model": "31020291 - CS 1412TME/FR",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7,
@@ -22556,7 +22627,7 @@
    "image": null
   },
   {
-   "rank": 1414,
+   "rank": 1418,
    "model": "31020292 - CS 1411TXMBBE/FR",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7,
@@ -22569,7 +22640,7 @@
    "image": null
   },
   {
-   "rank": 1415,
+   "rank": 1419,
    "model": "31020293 - CS1412TME/FR",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7,
@@ -22590,7 +22661,7 @@
    }
   },
   {
-   "rank": 1416,
+   "rank": 1420,
    "model": "31020404 - CSS1414TWMBE/FR",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7,
@@ -22611,7 +22682,7 @@
    }
   },
   {
-   "rank": 1417,
+   "rank": 1421,
    "model": "31020405 - CSS1413TWME/FR",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7,
@@ -22632,7 +22703,7 @@
    }
   },
   {
-   "rank": 1418,
+   "rank": 1422,
    "model": "31020406 - CSS1510TWMRRE/FR",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7,
@@ -22653,7 +22724,7 @@
    }
   },
   {
-   "rank": 1419,
+   "rank": 1423,
    "model": "31020407 - CSS1410TWMRE/FR",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7,
@@ -22674,7 +22745,7 @@
    }
   },
   {
-   "rank": 1420,
+   "rank": 1424,
    "model": "31020408 - CSS1411TWMBE/FR",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7,
@@ -22687,7 +22758,7 @@
    "image": null
   },
   {
-   "rank": 1421,
+   "rank": 1425,
    "model": "31020409 - CSS1413TWMRE/FR",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 7,
@@ -22708,7 +22779,7 @@
    }
   },
   {
-   "rank": 1422,
+   "rank": 1426,
    "model": "BT18038Q",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -22722,7 +22793,7 @@
    "image": null
   },
   {
-   "rank": 1423,
+   "rank": 1427,
    "model": "EW6F5814BA",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/front-loader-washing-machine/ew6f5814ba/",
@@ -22739,7 +22810,7 @@
    "oD": 1
   },
   {
-   "rank": 1424,
+   "rank": 1428,
    "model": "EW6F5933AB",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/front-loader-washing-machine/ew6f5933ab/",
@@ -22756,7 +22827,7 @@
    "oD": 1
   },
   {
-   "rank": 1425,
+   "rank": 1429,
    "model": "EW6F5941CP",
    "salesName": "Electrolux PerfectCare 600",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/front-loader-washing-machine/ew6f5941cp/",
@@ -22773,7 +22844,7 @@
    "oD": 1
   },
   {
-   "rank": 1426,
+   "rank": 1430,
    "model": "ETL5100E",
    "placedOnMarketBy": "ELECTROLINE",
    "score": 7,
@@ -22794,7 +22865,7 @@
    }
   },
   {
-   "rank": 1427,
+   "rank": 1431,
    "model": "EW6F5712WA",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7,
@@ -22807,7 +22878,7 @@
    "image": null
   },
   {
-   "rank": 1428,
+   "rank": 1432,
    "model": "EW6F5922PA",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 7,
@@ -22820,7 +22891,7 @@
    "image": null
   },
   {
-   "rank": 1429,
+   "rank": 1433,
    "model": "LF1213T25W",
    "placedOnMarketBy": "FAR",
    "brandName": "FAR",
@@ -22842,7 +22913,7 @@
    }
   },
   {
-   "rank": 1430,
+   "rank": 1434,
    "model": "LFV94QW",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -22856,7 +22927,7 @@
    "image": null
   },
   {
-   "rank": 1431,
+   "rank": 1435,
    "model": "LFV274W",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -22870,7 +22941,7 @@
    "image": null
   },
   {
-   "rank": 1432,
+   "rank": 1436,
    "model": "LFV494QD",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -22884,7 +22955,7 @@
    "image": null
   },
   {
-   "rank": 1433,
+   "rank": 1437,
    "model": "LFVQ104S",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -22898,7 +22969,7 @@
    "image": null
   },
   {
-   "rank": 1434,
+   "rank": 1438,
    "model": "LFVQ124W",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -22912,7 +22983,7 @@
    "image": null
   },
   {
-   "rank": 1435,
+   "rank": 1439,
    "model": "LLC124W",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -22926,7 +22997,7 @@
    "image": null
   },
   {
-   "rank": 1436,
+   "rank": 1440,
    "model": "LLF FLS0812AS",
    "placedOnMarketBy": "FAR",
    "brandName": "FAR",
@@ -22940,7 +23011,7 @@
    "image": null
   },
   {
-   "rank": 1437,
+   "rank": 1441,
    "model": "LLF SLF1014A10B",
    "placedOnMarketBy": "SIGNATURE",
    "brandName": "Signature",
@@ -22954,7 +23025,7 @@
    "image": null
   },
   {
-   "rank": 1438,
+   "rank": 1442,
    "model": "PTL75120A",
    "placedOnMarketBy": "PROLINE",
    "brandName": "Proline",
@@ -22976,7 +23047,7 @@
    }
   },
   {
-   "rank": 1439,
+   "rank": 1443,
    "model": "TTL5100E",
    "placedOnMarketBy": "PROLINE",
    "brandName": "Proline",
@@ -22990,7 +23061,7 @@
    "image": null
   },
   {
-   "rank": 1440,
+   "rank": 1444,
    "model": "VLT612E2",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -23004,7 +23075,7 @@
    "image": null
   },
   {
-   "rank": 1441,
+   "rank": 1445,
    "model": "VT17026Q",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -23018,7 +23089,7 @@
    "image": null
   },
   {
-   "rank": 1442,
+   "rank": 1446,
    "model": "WFB103QW",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -23032,7 +23103,7 @@
    "image": null
   },
   {
-   "rank": 1443,
+   "rank": 1447,
    "model": "WFB124QW",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -23046,7 +23117,7 @@
    "image": null
   },
   {
-   "rank": 1444,
+   "rank": 1448,
    "model": "WFB194QW",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -23060,7 +23131,7 @@
    "image": null
   },
   {
-   "rank": 1445,
+   "rank": 1449,
    "model": "WFB283QN",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -23074,7 +23145,7 @@
    "image": null
   },
   {
-   "rank": 1446,
+   "rank": 1450,
    "model": "10011584 WF 1214 A-20 F W566C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -23088,7 +23159,7 @@
    "image": null
   },
   {
-   "rank": 1447,
+   "rank": 1451,
    "model": "10015726 WF 914 A-50 AID F B566C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -23102,7 +23173,7 @@
    "image": null
   },
   {
-   "rank": 1448,
+   "rank": 1452,
    "model": "31020287 - CS1410TXMBE/FR",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 6.9,
@@ -23123,7 +23194,7 @@
    }
   },
   {
-   "rank": 1449,
+   "rank": 1453,
    "model": "31020290 - CS 148TMBBE/FR",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 6.9,
@@ -23136,7 +23207,7 @@
    "image": null
   },
   {
-   "rank": 1450,
+   "rank": 1454,
    "model": "ALT10752- NE",
    "placedOnMarketBy": "SIGNATURE",
    "brandName": "Signature",
@@ -23150,7 +23221,7 @@
    "image": null
   },
   {
-   "rank": 1451,
+   "rank": 1455,
    "model": "31801245 - CBW 27D1EJ-S",
    "salesName": "Candy Smart",
    "salesNameSource": "https://www.candy-home.com/fr_FR/lave-linge-hublot/31801245/cbw-27d1ej-s/",
@@ -23167,7 +23238,7 @@
    "oD": 1
   },
   {
-   "rank": 1452,
+   "rank": 1456,
    "model": "31800951 - CBW 48TWME-S",
    "salesName": "Candy Smart Inverter",
    "salesNameSource": "https://www.candy-home.com/it_IT/products/31800951-cbw-48twme-s",
@@ -23183,7 +23254,7 @@
    "deviceSlug": "candy-smart-inverter"
   },
   {
-   "rank": 1453,
+   "rank": 1457,
    "model": "EW6F5814BR",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 6.9,
@@ -23196,7 +23267,7 @@
    "image": null
   },
   {
-   "rank": 1454,
+   "rank": 1458,
    "model": "FP7WH3",
    "placedOnMarketBy": "PROLINE",
    "brandName": "Proline",
@@ -23218,7 +23289,7 @@
    }
   },
   {
-   "rank": 1455,
+   "rank": 1459,
    "model": "31801013 - HW90B416FWB-FR",
    "salesName": "Haier Series 4",
    "salesNameSource": "https://www.haier-europe.com/fr_FR/lave-linge/31801013/hw90b416fwb-fr/",
@@ -23243,7 +23314,7 @@
    "oD": 1
   },
   {
-   "rank": 1456,
+   "rank": 1460,
    "model": "TDLR6040LFRN_859991653410",
    "placedOnMarketBy": "WHIRLPOOL",
    "brandName": "Whirlpool",
@@ -23265,7 +23336,7 @@
    }
   },
   {
-   "rank": 1457,
+   "rank": 1461,
    "model": "TL713L24W",
    "placedOnMarketBy": "SABA",
    "brandName": "Saba",
@@ -23287,7 +23358,7 @@
    }
   },
   {
-   "rank": 1458,
+   "rank": 1462,
    "model": "TV16526",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -23301,7 +23372,7 @@
    "image": null
   },
   {
-   "rank": 1459,
+   "rank": 1463,
    "model": "VT16526",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -23315,7 +23386,7 @@
    "image": null
   },
   {
-   "rank": 1460,
+   "rank": 1464,
    "model": "TDLR55140SFR_859991694080",
    "salesName": "Whirlpool FreshCare",
    "salesNameSource": "https://www.whirlpool.fr/lavelinge-a-ouverture-par-le-dessus-posable-whirlpool-5-5-kg-tdlr55140sfr-859991694080/p",
@@ -23339,7 +23410,7 @@
    "deviceSlug": "whirlpool-freshcare"
   },
   {
-   "rank": 1461,
+   "rank": 1465,
    "model": "977800 WF 1214 A W566C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -23353,7 +23424,7 @@
    "image": null
   },
   {
-   "rank": 1462,
+   "rank": 1466,
    "model": "977851 WF 1214 S566C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -23367,7 +23438,7 @@
    "image": null
   },
   {
-   "rank": 1463,
+   "rank": 1467,
    "model": "31011254 - RTXSGP46TMSCE-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 6.8,
@@ -23388,7 +23459,7 @@
    }
   },
   {
-   "rank": 1464,
+   "rank": 1468,
    "model": "31020296 - CS159TWME/FR",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 6.8,
@@ -23409,7 +23480,7 @@
    }
   },
   {
-   "rank": 1465,
+   "rank": 1469,
    "model": "BT16028",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -23423,7 +23494,7 @@
    "image": null
   },
   {
-   "rank": 1466,
+   "rank": 1470,
    "model": "FE8WH2",
    "placedOnMarketBy": "ELECTROLINE",
    "score": 6.8,
@@ -23444,7 +23515,7 @@
    }
   },
   {
-   "rank": 1467,
+   "rank": 1471,
    "model": "FL1214L23W",
    "placedOnMarketBy": "FAR",
    "brandName": "FAR",
@@ -23464,7 +23535,7 @@
    }
   },
   {
-   "rank": 1468,
+   "rank": 1472,
    "model": "L53260AG",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 6.8,
@@ -23477,7 +23548,7 @@
    "image": null
   },
   {
-   "rank": 1469,
+   "rank": 1473,
    "model": "L53260BG",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 6.8,
@@ -23490,7 +23561,7 @@
    "image": null
   },
   {
-   "rank": 1470,
+   "rank": 1474,
    "model": "L53260DG",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 6.8,
@@ -23503,7 +23574,7 @@
    "image": null
   },
   {
-   "rank": 1471,
+   "rank": 1475,
    "model": "L53266AL",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 6.8,
@@ -23516,7 +23587,7 @@
    "image": null
   },
   {
-   "rank": 1472,
+   "rank": 1476,
    "model": "L53266BL",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 6.8,
@@ -23529,7 +23600,7 @@
    "image": null
   },
   {
-   "rank": 1473,
+   "rank": 1477,
    "model": "L53266DL",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 6.8,
@@ -23542,7 +23613,7 @@
    "image": null
   },
   {
-   "rank": 1474,
+   "rank": 1478,
    "model": "LT510L23W_G",
    "placedOnMarketBy": "FAR",
    "brandName": "FAR",
@@ -23554,7 +23625,7 @@
    "image": null
   },
   {
-   "rank": 1475,
+   "rank": 1479,
    "model": "LTV6011",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -23568,7 +23639,7 @@
    "image": null
   },
   {
-   "rank": 1476,
+   "rank": 1480,
    "model": "PTL6100C",
    "placedOnMarketBy": "PROLINE",
    "brandName": "Proline",
@@ -23590,7 +23661,7 @@
    }
   },
   {
-   "rank": 1477,
+   "rank": 1481,
    "model": "VLT6112AT",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -23604,7 +23675,7 @@
    "image": null
   },
   {
-   "rank": 1478,
+   "rank": 1482,
    "model": "VT16026",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -23618,7 +23689,7 @@
    "image": null
   },
   {
-   "rank": 1479,
+   "rank": 1483,
    "model": "VT16520AT",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -23632,7 +23703,7 @@
    "image": null
   },
   {
-   "rank": 1480,
+   "rank": 1484,
    "model": "992319 WF 814 A-10 S566C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -23646,7 +23717,7 @@
    "image": null
   },
   {
-   "rank": 1481,
+   "rank": 1485,
    "model": "31019751 - RTXG 26TME/1-47",
    "placedOnMarketBy": "HAIER FRANCE",
    "score": 6.7,
@@ -23659,7 +23730,7 @@
    "image": null
   },
   {
-   "rank": 1482,
+   "rank": 1486,
    "model": "EWY51223CB",
    "salesName": "Electrolux TimeSave 500",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ewy51223cb/",
@@ -23676,7 +23747,7 @@
    "oD": 1
   },
   {
-   "rank": 1483,
+   "rank": 1487,
    "model": "ELT813-1b code article 8010328",
    "placedOnMarketBy": "ESSENTIELB",
    "brandName": "Essentiel b",
@@ -23688,7 +23759,7 @@
    "image": null
   },
   {
-   "rank": 1484,
+   "rank": 1488,
    "model": "FL613K24S",
    "placedOnMarketBy": "SABA",
    "brandName": "Saba",
@@ -23710,7 +23781,7 @@
    }
   },
   {
-   "rank": 1485,
+   "rank": 1489,
    "model": "FL613K24W",
    "placedOnMarketBy": "SABA",
    "brandName": "Saba",
@@ -23732,7 +23803,7 @@
    }
   },
   {
-   "rank": 1486,
+   "rank": 1490,
    "model": "FP6120DWH",
    "placedOnMarketBy": "PROLINE",
    "brandName": "Proline",
@@ -23754,7 +23825,7 @@
    }
   },
   {
-   "rank": 1487,
+   "rank": 1491,
    "model": "LF610L23W",
    "placedOnMarketBy": "FAR",
    "brandName": "FAR",
@@ -23776,7 +23847,7 @@
    }
   },
   {
-   "rank": 1488,
+   "rank": 1492,
    "model": "LF1014T24W",
    "placedOnMarketBy": "FAR",
    "brandName": "FAR",
@@ -23790,7 +23861,7 @@
    "image": null
   },
   {
-   "rank": 1489,
+   "rank": 1493,
    "model": "LF61126AW G",
    "placedOnMarketBy": "FAR",
    "brandName": "FAR",
@@ -23804,7 +23875,7 @@
    "image": null
   },
   {
-   "rank": 1490,
+   "rank": 1494,
    "model": "SLF8405-ANE",
    "placedOnMarketBy": "TCL Home Appliances (Hefei) Co..Ltd",
    "brandName": "TCL",
@@ -23826,7 +23897,7 @@
    }
   },
   {
-   "rank": 1491,
+   "rank": 1495,
    "model": "TL813L24W",
    "placedOnMarketBy": "SABA",
    "brandName": "Saba",
@@ -23848,7 +23919,7 @@
    }
   },
   {
-   "rank": 1492,
+   "rank": 1496,
    "model": "992248 WF 714 A-10 W566C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -23862,7 +23933,7 @@
    "image": null
   },
   {
-   "rank": 1493,
+   "rank": 1497,
    "model": "7116241400 _ WM1015CHS",
    "placedOnMarketBy": "Beko",
    "brandName": "Beko",
@@ -23876,7 +23947,7 @@
    "image": null
   },
   {
-   "rank": 1494,
+   "rank": 1498,
    "model": "7145646600 _ WTV9712BS1W",
    "placedOnMarketBy": "Beko",
    "brandName": "Beko",
@@ -23890,7 +23961,7 @@
    "image": null
   },
   {
-   "rank": 1495,
+   "rank": 1499,
    "model": "7148249000 _ WTE10222XW",
    "placedOnMarketBy": "Beko",
    "brandName": "Beko",
@@ -23904,7 +23975,7 @@
    "image": null
   },
   {
-   "rank": 1496,
+   "rank": 1500,
    "model": "7158145500 _ WTE10422XBW",
    "placedOnMarketBy": "Beko",
    "brandName": "Beko",
@@ -23918,7 +23989,7 @@
    "image": null
   },
   {
-   "rank": 1497,
+   "rank": 1501,
    "model": "7158146100 _ WTV94221BW",
    "placedOnMarketBy": "Beko",
    "brandName": "Beko",
@@ -23932,7 +24003,7 @@
    "image": null
   },
   {
-   "rank": 1498,
+   "rank": 1502,
    "model": "7158146700 _ WTV95220W",
    "placedOnMarketBy": "Beko",
    "brandName": "Beko",
@@ -23946,7 +24017,7 @@
    "image": null
   },
   {
-   "rank": 1499,
+   "rank": 1503,
    "model": "7176647400 _ WTV74221BW",
    "placedOnMarketBy": "Beko",
    "brandName": "Beko",
@@ -23960,7 +24031,7 @@
    "image": null
   },
   {
-   "rank": 1500,
+   "rank": 1504,
    "model": "BTWCL50300FRN_859991599190",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -23974,7 +24045,7 @@
    "image": null
   },
   {
-   "rank": 1501,
+   "rank": 1505,
    "model": "BTWCS50400FR_859991694010",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -23988,7 +24059,7 @@
    "image": null
   },
   {
-   "rank": 1502,
+   "rank": 1506,
    "model": "BTWL50300FRN_859991599210",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -24002,7 +24073,7 @@
    "image": null
   },
   {
-   "rank": 1503,
+   "rank": 1507,
    "model": "BTWL60400EUN_859991653600",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -24016,7 +24087,7 @@
    "image": null
   },
   {
-   "rank": 1504,
+   "rank": 1508,
    "model": "BTWNL60400FRN_859991653580",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -24030,7 +24101,7 @@
    "image": null
   },
   {
-   "rank": 1505,
+   "rank": 1509,
    "model": "BTWS50400FR_859991694020",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -24044,7 +24115,7 @@
    "image": null
   },
   {
-   "rank": 1506,
+   "rank": 1510,
    "model": "31020387 - EY294DWM5/1-S",
    "salesName": "Candy Easy",
    "salesNameSource": "https://www.candy-home.com/fr_FR/lave-linge-hublot/31020387/ey294dwm5-1-s/",
@@ -24069,7 +24140,7 @@
    "oD": 1
   },
   {
-   "rank": 1507,
+   "rank": 1511,
    "model": "EBTWS50400FR_859991694100",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -24091,7 +24162,7 @@
    }
   },
   {
-   "rank": 1508,
+   "rank": 1512,
    "model": "EWQ6412B",
    "salesName": "Electrolux TimeSave 500",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ewq6412b/",
@@ -24108,7 +24179,7 @@
    "oD": 1
   },
   {
-   "rank": 1509,
+   "rank": 1513,
    "model": "EWQ6512A",
    "salesName": "Electrolux TimeSave 500",
    "salesNameSource": "https://www.electrolux.fr/laundry/laundry/washing-machines/top-loader-washing-machine/ewq6512a/",
@@ -24125,7 +24196,7 @@
    "oD": 1
   },
   {
-   "rank": 1510,
+   "rank": 1514,
    "model": "EWY5612BA",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 6.6,
@@ -24138,7 +24209,7 @@
    "image": null
   },
   {
-   "rank": 1511,
+   "rank": 1515,
    "model": "FL814M25BG",
    "placedOnMarketBy": "SABA",
    "brandName": "Saba",
@@ -24160,7 +24231,7 @@
    }
   },
   {
-   "rank": 1512,
+   "rank": 1516,
    "model": "FP580DWH",
    "placedOnMarketBy": "PROLINE",
    "brandName": "Proline",
@@ -24182,7 +24253,7 @@
    }
   },
   {
-   "rank": 1513,
+   "rank": 1517,
    "model": "FT580CWH",
    "placedOnMarketBy": "TECNOLEC",
    "score": 6.6,
@@ -24203,7 +24274,7 @@
    }
   },
   {
-   "rank": 1514,
+   "rank": 1518,
    "model": "LF510S25BW G",
    "placedOnMarketBy": "FAR",
    "brandName": "FAR",
@@ -24217,7 +24288,7 @@
    "image": null
   },
   {
-   "rank": 1515,
+   "rank": 1519,
    "model": "LF612-L4b - 8010326",
    "placedOnMarketBy": "LISTO",
    "brandName": "Listo",
@@ -24237,7 +24308,7 @@
    }
   },
   {
-   "rank": 1516,
+   "rank": 1520,
    "model": "LF714-L1b - 8010325",
    "placedOnMarketBy": "LISTO",
    "brandName": "Listo",
@@ -24257,7 +24328,7 @@
    }
   },
   {
-   "rank": 1517,
+   "rank": 1521,
    "model": "7148247500 _ LLF10EDW1",
    "placedOnMarketBy": "Beko",
    "brandName": "Beko",
@@ -24271,7 +24342,7 @@
    "image": null
   },
   {
-   "rank": 1518,
+   "rank": 1522,
    "model": "BTWS60400FRN_859991653390",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -24285,7 +24356,7 @@
    "image": null
   },
   {
-   "rank": 1519,
+   "rank": 1523,
    "model": "31020236 - EY284DWM5/1-S",
    "salesName": "Candy Easy",
    "salesNameSource": "https://www.candy-home.com/fr_FR/lave-linge-hublot/31020236/ey284dwm5-1-s/",
@@ -24310,7 +24381,7 @@
    "oD": 1
   },
   {
-   "rank": 1520,
+   "rank": 1524,
    "model": "EBTWL50300FR_859991665540",
    "placedOnMarketBy": "INDESIT",
    "brandName": "Indesit",
@@ -24332,7 +24403,7 @@
    }
   },
   {
-   "rank": 1521,
+   "rank": 1525,
    "model": "EW6S1043NDU",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 6.5,
@@ -24345,7 +24416,7 @@
    "image": null
   },
   {
-   "rank": 1522,
+   "rank": 1526,
    "model": "EWQ5102D",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 6.5,
@@ -24358,7 +24429,7 @@
    "image": null
   },
   {
-   "rank": 1523,
+   "rank": 1527,
    "model": "EWQ6412D",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 6.5,
@@ -24371,7 +24442,7 @@
    "image": null
   },
   {
-   "rank": 1524,
+   "rank": 1528,
    "model": "FL814M25W",
    "placedOnMarketBy": "SABA",
    "brandName": "Saba",
@@ -24393,7 +24464,7 @@
    }
   },
   {
-   "rank": 1525,
+   "rank": 1529,
    "model": "FWQ6412D",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 6.5,
@@ -24406,7 +24477,7 @@
    "image": null
   },
   {
-   "rank": 1526,
+   "rank": 1530,
    "model": "TLL128WA",
    "placedOnMarketBy": "TELEFUNKEN",
    "brandName": "Telefunken",
@@ -24442,7 +24513,7 @@
    }
   },
   {
-   "rank": 1527,
+   "rank": 1531,
    "model": "987501 WF 612 C W566C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -24457,7 +24528,7 @@
    "image": null
   },
   {
-   "rank": 1528,
+   "rank": 1532,
    "model": "7178484200 _ WITC8410B0W",
    "placedOnMarketBy": "Beko",
    "brandName": "Beko",
@@ -24471,7 +24542,7 @@
    "image": null
   },
   {
-   "rank": 1529,
+   "rank": 1533,
    "model": "7179242800 _ WITC8210B0W",
    "placedOnMarketBy": "Beko",
    "brandName": "Beko",
@@ -24485,7 +24556,7 @@
    "image": null
   },
   {
-   "rank": 1530,
+   "rank": 1534,
    "model": "ALT1053C-NE",
    "placedOnMarketBy": "AYA",
    "score": 6.4,
@@ -24498,7 +24569,7 @@
    "image": null
   },
   {
-   "rank": 1531,
+   "rank": 1535,
    "model": "FWQ6628D",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 6.4,
@@ -24511,7 +24582,7 @@
    "image": null
   },
   {
-   "rank": 1532,
+   "rank": 1536,
    "model": "FWY51223CD",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 6.4,
@@ -24524,7 +24595,7 @@
    "image": null
   },
   {
-   "rank": 1533,
+   "rank": 1537,
    "model": "981437 WF 812 B W180C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -24538,7 +24609,7 @@
    "image": null
   },
   {
-   "rank": 1534,
+   "rank": 1538,
    "model": "989809 WT 612 C W566C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -24552,7 +24623,7 @@
    "image": null
   },
   {
-   "rank": 1535,
+   "rank": 1539,
    "model": "FT8WH2",
    "placedOnMarketBy": "TECNOLEC",
    "score": 6.3,
@@ -24573,7 +24644,7 @@
    }
   },
   {
-   "rank": 1536,
+   "rank": 1540,
    "model": "FWQ5102D",
    "placedOnMarketBy": "ELECTROLUX",
    "score": 6.3,
@@ -24586,7 +24657,7 @@
    "image": null
   },
   {
-   "rank": 1537,
+   "rank": 1541,
    "model": "LT510L24W_G",
    "placedOnMarketBy": "FAR",
    "brandName": "FAR",
@@ -24606,7 +24677,7 @@
    }
   },
   {
-   "rank": 1538,
+   "rank": 1542,
    "model": "LFV484QWT",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -24620,7 +24691,7 @@
    "image": null
   },
   {
-   "rank": 1539,
+   "rank": 1543,
    "model": "TW147AWH",
    "placedOnMarketBy": "THOMSON",
    "brandName": "Thomson",
@@ -24642,7 +24713,7 @@
    }
   },
   {
-   "rank": 1540,
+   "rank": 1544,
    "model": "WMZ_612A25",
    "placedOnMarketBy": "WESTPOINT",
    "brandName": "Westpoint",
@@ -24654,7 +24725,7 @@
    "image": null
   },
   {
-   "rank": 1541,
+   "rank": 1545,
    "model": "WMZ_612A25.S",
    "placedOnMarketBy": "WESTPOINT",
    "brandName": "Westpoint",
@@ -24666,7 +24737,7 @@
    "image": null
   },
   {
-   "rank": 1542,
+   "rank": 1546,
    "model": "980181 WT 813 A W566C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -24680,7 +24751,7 @@
    "image": null
   },
   {
-   "rank": 1543,
+   "rank": 1547,
    "model": "FL714M24W",
    "placedOnMarketBy": "SABA",
    "brandName": "Saba",
@@ -24702,7 +24773,7 @@
    }
   },
   {
-   "rank": 1544,
+   "rank": 1548,
    "model": "980316 WF 814 A W180C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -24716,7 +24787,7 @@
    "image": null
   },
   {
-   "rank": 1545,
+   "rank": 1549,
    "model": "FL714M25BG",
    "placedOnMarketBy": "SABA",
    "brandName": "Saba",
@@ -24738,7 +24809,7 @@
    }
   },
   {
-   "rank": 1546,
+   "rank": 1550,
    "model": "FL714M25W",
    "placedOnMarketBy": "SABA",
    "brandName": "Saba",
@@ -24760,7 +24831,7 @@
    }
   },
   {
-   "rank": 1547,
+   "rank": 1551,
    "model": "10003312 WF 1810 W566C2",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -24774,7 +24845,7 @@
    "image": null
   },
   {
-   "rank": 1548,
+   "rank": 1552,
    "model": "FL814M25DK",
    "placedOnMarketBy": "SABA",
    "brandName": "Saba",
@@ -24796,7 +24867,7 @@
    }
   },
   {
-   "rank": 1549,
+   "rank": 1553,
    "model": "FL1213AA25W",
    "placedOnMarketBy": "SABA",
    "brandName": "Saba",
@@ -24818,7 +24889,7 @@
    }
   },
   {
-   "rank": 1550,
+   "rank": 1554,
    "model": "FT580DWH",
    "placedOnMarketBy": "TECNOLEC",
    "score": 5.6,
@@ -24839,7 +24910,7 @@
    }
   },
   {
-   "rank": 1551,
+   "rank": 1555,
    "model": "10003311 WF 1114 A W566C2",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -24853,7 +24924,7 @@
    "image": null
   },
   {
-   "rank": 1552,
+   "rank": 1556,
    "model": "BWF1814I",
    "placedOnMarketBy": "Brandt",
    "brandName": "Brandt",
@@ -24867,7 +24938,7 @@
    "image": null
   },
   {
-   "rank": 1553,
+   "rank": 1557,
    "model": "10016505 WF 612 A W180C",
    "placedOnMarketBy": "VALBERG",
    "brandName": "Valberg",
@@ -24881,7 +24952,7 @@
    "image": null
   },
   {
-   "rank": 1554,
+   "rank": 1558,
    "model": "FT580AWH",
    "placedOnMarketBy": "TECNOLEC",
    "score": 4.8,
