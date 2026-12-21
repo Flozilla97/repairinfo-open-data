@@ -3,20 +3,20 @@
  "licenseUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence",
  "publisher": "MMR Labs GmbH",
  "source": "data.gouv.fr",
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "note": "Extract of the French durability index (indice de durabilité). National French score, not an EU score.",
  "sourceUrl": "https://www.data.gouv.fr/datasets/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-televiseur",
  "title": "TVs ranked by the French durability index",
- "datasetDate": "2026-12-14",
+ "datasetDate": "2026-12-21",
  "sourceDataset": "https://www.data.gouv.fr/datasets/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-televiseur",
- "sourceFile": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-televiseur/3df7e799-cba8-4f74-b33c-6d9db9b6361e/20261214-094439/consolidation-etalab-indice-durabilite-televiseur-v-0.1.1-20261214.csv",
+ "sourceFile": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-televiseur/3df7e799-cba8-4f74-b33c-6d9db9b6361e/20261220-092649/consolidation-etalab-indice-durabilite-televiseur-v-0.1.1-20261220.csv",
  "scale": "0 to 10 (indice de durabilité, Code de l'environnement, Art. L. 541-9-2); sub-scores repairability and reliability 0 to 10",
  "method": "Sorted by the score as published by the company that placed the model on the French market, rounded to one decimal. No own rating. Ranks are consecutive (1, 2, 3); with equal scores, the longer spare parts supply (upper bound of years) comes first, then the name. One row per model (entries with the same model name or barcode merged, newest entry kept).",
- "models": 1192,
+ "models": 1196,
  "highestScore": 9.1,
- "averageScore": 7.03,
+ "averageScore": 7.02,
  "averageRepairability": 6.88,
- "averageReliability": 7.18,
+ "averageReliability": 7.17,
  "rows": [
   {
    "rank": 1,
@@ -7880,8 +7880,7 @@
    "gtins": [
     "04548736167902"
    ],
-   "image": null,
-   "deviceSlug": "sony-k-55s35"
+   "image": null
   },
   {
    "rank": 479,
@@ -10331,7 +10330,8 @@
      "placedOnMarketBy": "Xiaomi Technology Netherlands B.V"
     }
    ],
-   "image": null
+   "image": null,
+   "deviceSlug": "xiaomi-tv-fx-mini-led-43"
   },
   {
    "rank": 640,
@@ -11988,7 +11988,8 @@
    "gtins": [
     "06941948707689"
    ],
-   "image": null
+   "image": null,
+   "deviceSlug": "xiaomi-tv-s-mini-led-65-2026"
   },
   {
    "rank": 755,
@@ -12042,8 +12043,8 @@
    "reliability": 6.9,
    "calculated": "2025-09-02",
    "gtins": [
-    "04548736138414",
-    "04548736141490"
+    "04548736141490",
+    "04548736138414"
    ],
    "image": null
   },
@@ -12526,8 +12527,7 @@
    "eck": {
     "z": 65,
     "nr": "1392906"
-   },
-   "deviceSlug": "sony-kd-65x85l"
+   }
   },
   {
    "rank": 792,
@@ -12830,8 +12830,7 @@
    "eck": {
     "z": 65,
     "nr": "1883697"
-   },
-   "deviceSlug": "panasonic-tv-65z80aez"
+   }
   },
   {
    "rank": 811,
@@ -13384,8 +13383,7 @@
    "gtins": [
     "06941948706699"
    ],
-   "image": null,
-   "deviceSlug": "xiaomi-tv-f-55-2026"
+   "image": null
   },
   {
    "rank": 849,
@@ -13487,7 +13485,8 @@
    "gtins": [
     "06941948706392"
    ],
-   "image": null
+   "image": null,
+   "deviceSlug": "xiaomi-tv-f-pro-75-2026"
   },
   {
    "rank": 856,
@@ -13844,6 +13843,24 @@
   },
   {
    "rank": 876,
+   "model": "CELED75STUHD27B7",
+   "placedOnMarketBy": "Continental Edison",
+   "brandName": "Continental Edison",
+   "score": 6.5,
+   "repairability": 6,
+   "reliability": 6.9,
+   "calculated": "2026-12-16",
+   "gtins": [
+    "03701542106751"
+   ],
+   "image": null,
+   "eck": {
+    "z": 75,
+    "nr": "2863635"
+   }
+  },
+  {
+   "rank": 877,
    "model": "TV-55W80AEZ",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -13855,14 +13872,10 @@
     "05025232965618"
    ],
    "image": null,
-   "eck": {
-    "z": 55,
-    "nr": "1883753"
-   },
    "deviceSlug": "panasonic-tv-55w80aez"
   },
   {
-   "rank": 877,
+   "rank": 878,
    "model": "TV-55W83AE6",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -13880,7 +13893,7 @@
    }
   },
   {
-   "rank": 878,
+   "rank": 879,
    "model": "TV-55W93AE6",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -13898,7 +13911,7 @@
    }
   },
   {
-   "rank": 879,
+   "rank": 880,
    "model": "32A5KQ",
    "placedOnMarketBy": "Hisense",
    "brandName": "Hisense",
@@ -13910,7 +13923,7 @@
    "image": null
   },
   {
-   "rank": 880,
+   "rank": 881,
    "model": "40A5KQ",
    "placedOnMarketBy": "Hisense",
    "brandName": "Hisense",
@@ -13922,7 +13935,7 @@
    "image": null
   },
   {
-   "rank": 881,
+   "rank": 882,
    "model": "50E63KT",
    "placedOnMarketBy": "Hisense",
    "brandName": "Hisense",
@@ -13934,7 +13947,7 @@
    "image": null
   },
   {
-   "rank": 882,
+   "rank": 883,
    "model": "55E7KQ",
    "placedOnMarketBy": "Hisense",
    "brandName": "Hisense",
@@ -13946,7 +13959,7 @@
    "image": null
   },
   {
-   "rank": 883,
+   "rank": 884,
    "model": "55E78KQ",
    "placedOnMarketBy": "Hisense",
    "brandName": "Hisense",
@@ -13958,7 +13971,7 @@
    "image": null
   },
   {
-   "rank": 884,
+   "rank": 885,
    "model": "58A6K",
    "placedOnMarketBy": "Hisense",
    "brandName": "Hisense",
@@ -13970,7 +13983,7 @@
    "image": null
   },
   {
-   "rank": 885,
+   "rank": 886,
    "model": "58A69K",
    "placedOnMarketBy": "Hisense",
    "brandName": "Hisense",
@@ -13982,7 +13995,7 @@
    "image": null
   },
   {
-   "rank": 886,
+   "rank": 887,
    "model": "58E61KT",
    "placedOnMarketBy": "Hisense",
    "brandName": "Hisense",
@@ -13994,7 +14007,7 @@
    "image": null
   },
   {
-   "rank": 887,
+   "rank": 888,
    "model": "10002967_HI3227HD-GM",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 6.4,
@@ -14011,7 +14024,7 @@
    }
   },
   {
-   "rank": 888,
+   "rank": 889,
    "model": "10002968_ED32A11HD-GM",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 6.4,
@@ -14028,7 +14041,7 @@
    }
   },
   {
-   "rank": 889,
+   "rank": 890,
    "model": "TU65CU6905KXXC",
    "salesName": "Samsung Crystal UHD CU6905",
    "salesNameSource": "https://www.samsung.com/fr/support/model/TU43CU6905KXXC/",
@@ -14042,7 +14055,7 @@
    "deviceSlug": "samsung-crystal-uhd-cu6905"
   },
   {
-   "rank": 890,
+   "rank": 891,
    "model": "SRT32HG4723C",
    "placedOnMarketBy": "Strong",
    "brandName": "Strong",
@@ -14061,7 +14074,7 @@
    "deviceSlug": "strong-srt32hg4723c"
   },
   {
-   "rank": 891,
+   "rank": 892,
    "model": "TB-40S45AEZ",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14079,7 +14092,7 @@
    }
   },
   {
-   "rank": 892,
+   "rank": 893,
    "model": "TB-50W61AEZ",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14097,7 +14110,7 @@
    }
   },
   {
-   "rank": 893,
+   "rank": 894,
    "model": "TS-32N30AEZ",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14115,7 +14128,7 @@
    }
   },
   {
-   "rank": 894,
+   "rank": 895,
    "model": "TV-65W80AEZ",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14133,7 +14146,7 @@
    }
   },
   {
-   "rank": 895,
+   "rank": 896,
    "model": "TV-65W83AE6",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14151,7 +14164,7 @@
    }
   },
   {
-   "rank": 896,
+   "rank": 897,
    "model": "TV-65W93AE6",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14169,7 +14182,7 @@
    }
   },
   {
-   "rank": 897,
+   "rank": 898,
    "model": "TV-65Z85AEG",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14187,7 +14200,7 @@
    }
   },
   {
-   "rank": 898,
+   "rank": 899,
    "model": "TV-75W95AEG",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14205,7 +14218,7 @@
    }
   },
   {
-   "rank": 899,
+   "rank": 900,
    "model": "TX-32MST606",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14223,7 +14236,7 @@
    }
   },
   {
-   "rank": 900,
+   "rank": 901,
    "model": "32A4K",
    "placedOnMarketBy": "Hisense",
    "brandName": "Hisense",
@@ -14235,7 +14248,7 @@
    "image": null
   },
   {
-   "rank": 901,
+   "rank": 902,
    "model": "32A49K",
    "placedOnMarketBy": "Hisense",
    "brandName": "Hisense",
@@ -14247,7 +14260,7 @@
    "image": null
   },
   {
-   "rank": 902,
+   "rank": 903,
    "model": "40A4K",
    "placedOnMarketBy": "Hisense",
    "brandName": "Hisense",
@@ -14259,7 +14272,7 @@
    "image": null
   },
   {
-   "rank": 903,
+   "rank": 904,
    "model": "40A49K",
    "placedOnMarketBy": "Hisense",
    "brandName": "Hisense",
@@ -14271,7 +14284,7 @@
    "image": null
   },
   {
-   "rank": 904,
+   "rank": 905,
    "model": "43A6K",
    "placedOnMarketBy": "Hisense",
    "brandName": "Hisense",
@@ -14283,7 +14296,7 @@
    "image": null
   },
   {
-   "rank": 905,
+   "rank": 906,
    "model": "43A63H",
    "placedOnMarketBy": "Hisense",
    "brandName": "Hisense",
@@ -14295,7 +14308,7 @@
    "image": null
   },
   {
-   "rank": 906,
+   "rank": 907,
    "model": "50A6K",
    "placedOnMarketBy": "Hisense",
    "brandName": "Hisense",
@@ -14307,7 +14320,7 @@
    "image": null
   },
   {
-   "rank": 907,
+   "rank": 908,
    "model": "55A6K",
    "placedOnMarketBy": "Hisense",
    "brandName": "Hisense",
@@ -14319,7 +14332,7 @@
    "image": null
   },
   {
-   "rank": 908,
+   "rank": 909,
    "model": "55E63KT",
    "placedOnMarketBy": "Hisense",
    "brandName": "Hisense",
@@ -14331,7 +14344,7 @@
    "image": null
   },
   {
-   "rank": 909,
+   "rank": 910,
    "model": "472722",
    "placedOnMarketBy": "SUNROAD EQUIPMENT",
    "score": 6.3,
@@ -14342,7 +14355,7 @@
    "image": null
   },
   {
-   "rank": 910,
+   "rank": 911,
    "model": "10005402_ED32A12HD-EL",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 6.3,
@@ -14359,7 +14372,7 @@
    }
   },
   {
-   "rank": 911,
+   "rank": 912,
    "model": "10005403_ED50A07UHD-EL",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 6.3,
@@ -14376,7 +14389,7 @@
    }
   },
   {
-   "rank": 912,
+   "rank": 913,
    "model": "10005404_ED55EA02UHD-EL",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 6.3,
@@ -14393,7 +14406,7 @@
    }
   },
   {
-   "rank": 913,
+   "rank": 914,
    "model": "10007578_ED40A05FHD-MM",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 6.3,
@@ -14406,7 +14419,7 @@
    "image": null
   },
   {
-   "rank": 914,
+   "rank": 915,
    "model": "TU50CU6905KXXC",
    "salesName": "Samsung Crystal UHD CU6905",
    "salesNameSource": "https://www.samsung.com/fr/support/model/TU43CU6905KXXC/",
@@ -14420,7 +14433,7 @@
    "deviceSlug": "samsung-crystal-uhd-cu6905"
   },
   {
-   "rank": 915,
+   "rank": 916,
    "model": "TU55CU6905KXXC",
    "salesName": "Samsung Crystal UHD CU6905",
    "salesNameSource": "https://www.samsung.com/fr/support/model/TU43CU6905KXXC/",
@@ -14434,7 +14447,7 @@
    "deviceSlug": "samsung-crystal-uhd-cu6905"
   },
   {
-   "rank": 916,
+   "rank": 917,
    "model": "TU55CU7025KXXC",
    "salesName": "Samsung Crystal UHD CU7025",
    "salesNameSource": "https://www.samsung.com/fr/support/model/TU43CU7025KXXC/",
@@ -14448,7 +14461,7 @@
    "deviceSlug": "samsung-crystal-uhd-cu7025"
   },
   {
-   "rank": 917,
+   "rank": 918,
    "model": "TB-55W61AEZ",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14467,7 +14480,7 @@
    "deviceSlug": "panasonic-tb-55w61aez"
   },
   {
-   "rank": 918,
+   "rank": 919,
    "model": "TB-65W61AEZ",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14485,7 +14498,7 @@
    }
   },
   {
-   "rank": 919,
+   "rank": 920,
    "model": "TB-65W63AE6",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14503,7 +14516,7 @@
    }
   },
   {
-   "rank": 920,
+   "rank": 921,
    "model": "TV-42Z90BE6",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14521,7 +14534,7 @@
    }
   },
   {
-   "rank": 921,
+   "rank": 922,
    "model": "TV-43W90AEG",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14539,7 +14552,7 @@
    }
   },
   {
-   "rank": 922,
+   "rank": 923,
    "model": "TV-48Z80AEZ",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14557,7 +14570,7 @@
    }
   },
   {
-   "rank": 923,
+   "rank": 924,
    "model": "TV-48Z80BEZ",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14575,7 +14588,7 @@
    }
   },
   {
-   "rank": 924,
+   "rank": 925,
    "model": "TV-48Z90BE6",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14593,7 +14606,7 @@
    }
   },
   {
-   "rank": 925,
+   "rank": 926,
    "model": "TV-55Z80AEZ",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14611,7 +14624,7 @@
    }
   },
   {
-   "rank": 926,
+   "rank": 927,
    "model": "TV-55Z80BEZ",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14629,7 +14642,7 @@
    }
   },
   {
-   "rank": 927,
+   "rank": 928,
    "model": "TV-55Z90BE6",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14647,7 +14660,7 @@
    }
   },
   {
-   "rank": 928,
+   "rank": 929,
    "model": "TV-55Z95BEG",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14666,7 +14679,7 @@
    "deviceSlug": "panasonic-tv-55z95beg"
   },
   {
-   "rank": 929,
+   "rank": 930,
    "model": "TV-65W90AEG",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14684,7 +14697,7 @@
    }
   },
   {
-   "rank": 930,
+   "rank": 931,
    "model": "TV-65Z80BEZ",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14702,7 +14715,7 @@
    }
   },
   {
-   "rank": 931,
+   "rank": 932,
    "model": "TV-65Z90BE6",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14720,7 +14733,7 @@
    }
   },
   {
-   "rank": 932,
+   "rank": 933,
    "model": "TV-65Z95BEG",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14739,7 +14752,7 @@
    "deviceSlug": "panasonic-tv-65z95beg"
   },
   {
-   "rank": 933,
+   "rank": 934,
    "model": "TV-77Z90BE6",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14757,7 +14770,7 @@
    }
   },
   {
-   "rank": 934,
+   "rank": 935,
    "model": "TV-77Z95BEG",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -14776,7 +14789,7 @@
    "deviceSlug": "panasonic-tv-77z95beg"
   },
   {
-   "rank": 935,
+   "rank": 936,
    "model": "10019426_HI32T01HD-EL",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 6.2,
@@ -14793,7 +14806,7 @@
    }
   },
   {
-   "rank": 936,
+   "rank": 937,
    "model": "10019427_ED43QT01FHD-EL",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 6.2,
@@ -14810,7 +14823,7 @@
    }
   },
   {
-   "rank": 937,
+   "rank": 938,
    "model": "10019428_ED50T02UHD-EL",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 6.2,
@@ -14827,7 +14840,7 @@
    }
   },
   {
-   "rank": 938,
+   "rank": 939,
    "model": "10019430_ED75QT02UHD-EL",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 6.2,
@@ -14844,7 +14857,7 @@
    }
   },
   {
-   "rank": 939,
+   "rank": 940,
    "model": "10019464_ED43QT02UHD-EL",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 6.2,
@@ -14861,7 +14874,7 @@
    }
   },
   {
-   "rank": 940,
+   "rank": 941,
    "model": "CELED40SVFH26B7",
    "placedOnMarketBy": "Continental Edison",
    "brandName": "Continental Edison",
@@ -14879,7 +14892,7 @@
    }
   },
   {
-   "rank": 941,
+   "rank": 942,
    "model": "K-85XR70HDMI",
    "placedOnMarketBy": "Sony France. succursale de Sony. Europe B.V.",
    "brandName": "Sony",
@@ -14893,7 +14906,7 @@
    "image": null
   },
   {
-   "rank": 942,
+   "rank": 943,
    "model": "K-65XR70",
    "salesName": "Sony BRAVIA 7",
    "salesNameSource": "https://www.sony.fr/electronics/support/televisions-projectors-lcd-tvs-android-/k-65xr70",
@@ -14914,7 +14927,7 @@
    "deviceSlug": "sony-bravia-7"
   },
   {
-   "rank": 943,
+   "rank": 944,
    "model": "K-65XR70/P",
    "salesName": "Sony BRAVIA 7",
    "salesNameSource": "https://www.sony.fr/electronics/support/televisions-projectors-lcd-tvs-android-/k-65xr70",
@@ -14935,7 +14948,7 @@
    "deviceSlug": "sony-bravia-7"
   },
   {
-   "rank": 944,
+   "rank": 945,
    "model": "K-75XR70/P",
    "salesName": "Sony BRAVIA 7",
    "salesNameSource": "https://www.sony.fr/electronics/support/televisions-projectors-lcd-tvs-android-/k-65xr70",
@@ -14956,7 +14969,7 @@
    "deviceSlug": "sony-bravia-7"
   },
   {
-   "rank": 945,
+   "rank": 946,
    "model": "K-85XR70/P",
    "salesName": "Sony BRAVIA 7",
    "salesNameSource": "https://www.sony.fr/electronics/support/televisions-projectors-lcd-tvs-android-/k-65xr70",
@@ -14977,7 +14990,7 @@
    "deviceSlug": "sony-bravia-7"
   },
   {
-   "rank": 946,
+   "rank": 947,
    "model": "K-65XR90/P",
    "salesName": "Sony BRAVIA 9",
    "salesNameSource": "https://www.sony.fr/electronics/support/televisions-projectors-lcd-tvs-android-/k-65xr90",
@@ -14998,7 +15011,7 @@
    "deviceSlug": "sony-bravia-9"
   },
   {
-   "rank": 947,
+   "rank": 948,
    "model": "K-75XR90/P",
    "salesName": "Sony BRAVIA 9",
    "salesNameSource": "https://www.sony.fr/electronics/support/televisions-projectors-lcd-tvs-android-/k-65xr90",
@@ -15019,7 +15032,7 @@
    "deviceSlug": "sony-bravia-9"
   },
   {
-   "rank": 948,
+   "rank": 949,
    "model": "K-85XR90/P",
    "salesName": "Sony BRAVIA 9",
    "salesNameSource": "https://www.sony.fr/electronics/support/televisions-projectors-lcd-tvs-android-/k-65xr90",
@@ -15040,7 +15053,7 @@
    "deviceSlug": "sony-bravia-9"
   },
   {
-   "rank": 949,
+   "rank": 950,
    "model": "TB-55W63AE6",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -15058,7 +15071,7 @@
    }
   },
   {
-   "rank": 950,
+   "rank": 951,
    "model": "XR-85X95L/P",
    "placedOnMarketBy": "Sony France. succursale de Sony. Europe B.V.",
    "brandName": "Sony",
@@ -15072,7 +15085,7 @@
    "image": null
   },
   {
-   "rank": 951,
+   "rank": 952,
    "model": "32EH25 G",
    "placedOnMarketBy": "FAR",
    "brandName": "FAR",
@@ -15086,7 +15099,7 @@
    "image": null
   },
   {
-   "rank": 952,
+   "rank": 953,
    "model": "10005254_HI3228HD-VE",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 6.1,
@@ -15103,7 +15116,7 @@
    }
   },
   {
-   "rank": 953,
+   "rank": 954,
    "model": "10009255_ED50EA02UHD-VE",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 6.1,
@@ -15120,7 +15133,7 @@
    }
   },
   {
-   "rank": 954,
+   "rank": 955,
    "model": "TV-43W93BE6",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -15138,7 +15151,7 @@
    }
   },
   {
-   "rank": 955,
+   "rank": 956,
    "model": "TV-50W93BE6",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -15156,7 +15169,7 @@
    }
   },
   {
-   "rank": 956,
+   "rank": 957,
    "model": "TV-55W93BE6",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -15174,7 +15187,7 @@
    }
   },
   {
-   "rank": 957,
+   "rank": 958,
    "model": "TV-55W95BEG",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -15192,7 +15205,7 @@
    }
   },
   {
-   "rank": 958,
+   "rank": 959,
    "model": "TV-65W93BE6",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -15210,7 +15223,7 @@
    }
   },
   {
-   "rank": 959,
+   "rank": 960,
    "model": "TV-65W95BEG",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -15228,7 +15241,7 @@
    }
   },
   {
-   "rank": 960,
+   "rank": 961,
    "model": "TV-75W95BEG",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -15246,7 +15259,7 @@
    }
   },
   {
-   "rank": 961,
+   "rank": 962,
    "model": "TV-85W95BEG",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -15264,7 +15277,7 @@
    }
   },
   {
-   "rank": 962,
+   "rank": 963,
    "model": "982166_ED40A02FHD-EL",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 5.9,
@@ -15281,7 +15294,7 @@
    }
   },
   {
-   "rank": 963,
+   "rank": 964,
    "model": "CELED40FHD25B7",
    "placedOnMarketBy": "Continental Edison",
    "brandName": "Continental Edison",
@@ -15299,7 +15312,25 @@
    }
   },
   {
-   "rank": 964,
+   "rank": 965,
+   "model": "PRO32M10VDA",
+   "placedOnMarketBy": "Proline",
+   "brandName": "Proline",
+   "score": 5.9,
+   "repairability": 6.4,
+   "reliability": 5.3,
+   "calculated": "2026-08-06",
+   "gtins": [
+    "08055776238203"
+   ],
+   "image": null,
+   "eck": {
+    "z": 32,
+    "nr": "2687397"
+   }
+  },
+  {
+   "rank": 966,
    "model": "PRO32M10VDAFR",
    "placedOnMarketBy": "Proline",
    "brandName": "Proline",
@@ -15317,7 +15348,25 @@
    }
   },
   {
-   "rank": 965,
+   "rank": 967,
+   "model": "PRO43QM10VDA",
+   "placedOnMarketBy": "Proline",
+   "brandName": "Proline",
+   "score": 5.9,
+   "repairability": 6.4,
+   "reliability": 5.3,
+   "calculated": "2026-08-06",
+   "gtins": [
+    "08055776238265"
+   ],
+   "image": null,
+   "eck": {
+    "z": 43,
+    "nr": "2687409"
+   }
+  },
+  {
+   "rank": 968,
    "model": "PRO43QM10VDAFR",
    "placedOnMarketBy": "Proline",
    "brandName": "Proline",
@@ -15335,7 +15384,7 @@
    }
   },
   {
-   "rank": 966,
+   "rank": 969,
    "model": "TB-43W60AEZ",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -15353,7 +15402,7 @@
    }
   },
   {
-   "rank": 967,
+   "rank": 970,
    "model": "TB-50W63AE6",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -15371,7 +15420,7 @@
    }
   },
   {
-   "rank": 968,
+   "rank": 971,
    "model": "TB-65W60AEZ",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -15386,11 +15435,10 @@
    "eck": {
     "z": 65,
     "nr": "1883685"
-   },
-   "deviceSlug": "panasonic-tb-65w60aez"
+   }
   },
   {
-   "rank": 969,
+   "rank": 972,
    "model": "TN-50W70AEZ",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -15408,7 +15456,7 @@
    }
   },
   {
-   "rank": 970,
+   "rank": 973,
    "model": "TN-55W70AEZ",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -15426,7 +15474,7 @@
    }
   },
   {
-   "rank": 971,
+   "rank": 974,
    "model": "TN-65W70AEZ",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -15444,7 +15492,7 @@
    }
   },
   {
-   "rank": 972,
+   "rank": 975,
    "model": "TV-43W85BEZ",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -15463,7 +15511,7 @@
    "deviceSlug": "panasonic-tv-43w85bez"
   },
   {
-   "rank": 973,
+   "rank": 976,
    "model": "TV-50W85BEZ",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -15481,7 +15529,7 @@
    }
   },
   {
-   "rank": 974,
+   "rank": 977,
    "model": "TV-55W95AEG",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -15499,7 +15547,7 @@
    }
   },
   {
-   "rank": 975,
+   "rank": 978,
    "model": "TV-65W85BEZ",
    "placedOnMarketBy": "Panasonic Marketing Europe GmbH",
    "brandName": "Panasonic",
@@ -15514,10 +15562,11 @@
    "eck": {
     "z": 65,
     "nr": "2203409"
-   }
+   },
+   "deviceSlug": "panasonic-tv-65w85bez"
   },
   {
-   "rank": 976,
+   "rank": 979,
    "model": "A32HD0924BSMART",
    "placedOnMarketBy": "AYA",
    "score": 5.8,
@@ -15534,7 +15583,7 @@
    }
   },
   {
-   "rank": 977,
+   "rank": 980,
    "model": "CELED32HD26B7",
    "placedOnMarketBy": "Continental Edison",
    "brandName": "Continental Edison",
@@ -15552,7 +15601,7 @@
    }
   },
   {
-   "rank": 978,
+   "rank": 981,
    "model": "L2420HD",
    "placedOnMarketBy": "Proline",
    "brandName": "Proline",
@@ -15570,7 +15619,7 @@
    }
   },
   {
-   "rank": 979,
+   "rank": 982,
    "model": "SRT40FH5553",
    "placedOnMarketBy": "Strong",
    "brandName": "Strong",
@@ -15588,7 +15637,7 @@
    }
   },
   {
-   "rank": 980,
+   "rank": 983,
    "model": "SRT50UH7773",
    "placedOnMarketBy": "Strong",
    "brandName": "Strong",
@@ -15606,7 +15655,7 @@
    }
   },
   {
-   "rank": 981,
+   "rank": 984,
    "model": "988345_ED50EA01UHD-VE",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 5.7,
@@ -15619,7 +15668,7 @@
    "image": null
   },
   {
-   "rank": 982,
+   "rank": 985,
    "model": "989702_HI2422HD-MM",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 5.7,
@@ -15636,7 +15685,7 @@
    }
   },
   {
-   "rank": 983,
+   "rank": 986,
    "model": "989706_ED55A08UHD-VE",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 5.7,
@@ -15653,7 +15702,7 @@
    }
   },
   {
-   "rank": 984,
+   "rank": 987,
    "model": "989707_ED65A09UHD-VE",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 5.7,
@@ -15670,7 +15719,7 @@
    }
   },
   {
-   "rank": 985,
+   "rank": 988,
    "model": "989708_ED65EA08UHD-VE",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 5.7,
@@ -15687,7 +15736,7 @@
    }
   },
   {
-   "rank": 986,
+   "rank": 989,
    "model": "10000972_HI3226HD-VE",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 5.7,
@@ -15704,7 +15753,7 @@
    }
   },
   {
-   "rank": 987,
+   "rank": 990,
    "model": "10002962_ED40A03FHD-VE",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 5.7,
@@ -15721,7 +15770,7 @@
    }
   },
   {
-   "rank": 988,
+   "rank": 991,
    "model": "10002963_ED50A06UHD-VE",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 5.7,
@@ -15738,7 +15787,7 @@
    }
   },
   {
-   "rank": 989,
+   "rank": 992,
    "model": "L3220HD",
    "placedOnMarketBy": "Proline",
    "brandName": "Proline",
@@ -15756,7 +15805,7 @@
    }
   },
   {
-   "rank": 990,
+   "rank": 993,
    "model": "LD32VH252 G",
    "placedOnMarketBy": "FAR",
    "brandName": "FAR",
@@ -15770,7 +15819,7 @@
    "image": null
   },
   {
-   "rank": 991,
+   "rank": 994,
    "model": "UD50CH253S",
    "placedOnMarketBy": "FAR",
    "brandName": "FAR",
@@ -15788,7 +15837,7 @@
    }
   },
   {
-   "rank": 992,
+   "rank": 995,
    "model": "SB24HD242W",
    "placedOnMarketBy": "SABA",
    "brandName": "Saba",
@@ -15806,7 +15855,7 @@
    }
   },
   {
-   "rank": 993,
+   "rank": 996,
    "model": "Xiaomi TV A 2025 50\"",
    "placedOnMarketBy": "Xiaomi Technology Netherlands B.V",
    "brandName": "Xiaomi",
@@ -15820,7 +15869,7 @@
    "image": null
   },
   {
-   "rank": 994,
+   "rank": 997,
    "model": "Xiaomi TV A 2025 55\"",
    "placedOnMarketBy": "Xiaomi Technology Netherlands B.V",
    "brandName": "Xiaomi",
@@ -15834,7 +15883,7 @@
    "image": null
   },
   {
-   "rank": 995,
+   "rank": 998,
    "model": "Xiaomi TV A 2025 65\"",
    "placedOnMarketBy": "Xiaomi Technology Netherlands B.V",
    "brandName": "Xiaomi",
@@ -15848,7 +15897,7 @@
    "image": null
   },
   {
-   "rank": 996,
+   "rank": 999,
    "model": "Xiaomi TV A PRO 2025 55\"",
    "placedOnMarketBy": "Xiaomi Technology Netherlands B.V",
    "brandName": "Xiaomi",
@@ -15862,7 +15911,7 @@
    "image": null
   },
   {
-   "rank": 997,
+   "rank": 1000,
    "model": "Xiaomi TV A PRO 2025 65\"",
    "placedOnMarketBy": "Xiaomi Technology Netherlands B.V",
    "brandName": "Xiaomi",
@@ -15876,7 +15925,7 @@
    "image": null
   },
   {
-   "rank": 998,
+   "rank": 1001,
    "model": "Xiaomi TV A PRO 2025 75\"",
    "placedOnMarketBy": "Xiaomi Technology Netherlands B.V",
    "brandName": "Xiaomi",
@@ -15890,7 +15939,7 @@
    "image": null
   },
   {
-   "rank": 999,
+   "rank": 1002,
    "model": "Xiaomi TV Max 2025 85\"",
    "placedOnMarketBy": "Xiaomi Technology Netherlands B.V",
    "brandName": "Xiaomi",
@@ -15904,7 +15953,7 @@
    "image": null
   },
   {
-   "rank": 1000,
+   "rank": 1003,
    "model": "Xiaomi TV Max 2025 100\"",
    "placedOnMarketBy": "Xiaomi Technology Netherlands B.V",
    "brandName": "Xiaomi",
@@ -15918,7 +15967,7 @@
    "image": null
   },
   {
-   "rank": 1001,
+   "rank": 1004,
    "model": "Xiaomi TV S Mini 2025 55\"",
    "placedOnMarketBy": "Xiaomi Technology Netherlands B.V",
    "brandName": "Xiaomi",
@@ -15933,7 +15982,7 @@
    "deviceSlug": "xiaomi-tv-s-mini-2025-55"
   },
   {
-   "rank": 1002,
+   "rank": 1005,
    "model": "Xiaomi TV S Mini 2025 65\"",
    "placedOnMarketBy": "Xiaomi Technology Netherlands B.V",
    "brandName": "Xiaomi",
@@ -15948,7 +15997,7 @@
    "deviceSlug": "xiaomi-tv-s-mini-2025-65"
   },
   {
-   "rank": 1003,
+   "rank": 1006,
    "model": "Xiaomi TV S Mini 2025 75\"",
    "placedOnMarketBy": "Xiaomi Technology Netherlands B.V",
    "brandName": "Xiaomi",
@@ -15959,11 +16008,10 @@
    "gtins": [
     "06941948703742"
    ],
-   "image": null,
-   "deviceSlug": "xiaomi-tv-s-mini-2025-75"
+   "image": null
   },
   {
-   "rank": 1004,
+   "rank": 1007,
    "model": "24DMJ50BT3",
    "placedOnMarketBy": "DAEWOO",
    "brandName": "Daewoo",
@@ -15979,7 +16027,7 @@
    }
   },
   {
-   "rank": 1005,
+   "rank": 1008,
    "model": "24WV3563DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -15991,7 +16039,7 @@
    "image": null
   },
   {
-   "rank": 1006,
+   "rank": 1009,
    "model": "32LA2E63DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16007,7 +16055,7 @@
    }
   },
   {
-   "rank": 1007,
+   "rank": 1010,
    "model": "32LV3F63DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16019,7 +16067,7 @@
    "image": null
   },
   {
-   "rank": 1008,
+   "rank": 1011,
    "model": "32LV2463DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16035,7 +16083,7 @@
    }
   },
   {
-   "rank": 1009,
+   "rank": 1012,
    "model": "32LV2563DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16051,7 +16099,7 @@
    }
   },
   {
-   "rank": 1010,
+   "rank": 1013,
    "model": "32LV3463DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16067,7 +16115,7 @@
    }
   },
   {
-   "rank": 1011,
+   "rank": 1014,
    "model": "32LV3563DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16083,7 +16131,7 @@
    }
   },
   {
-   "rank": 1012,
+   "rank": 1015,
    "model": "32QV2F63DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16099,7 +16147,7 @@
    }
   },
   {
-   "rank": 1013,
+   "rank": 1016,
    "model": "32WA3E63DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16115,7 +16163,7 @@
    }
   },
   {
-   "rank": 1014,
+   "rank": 1017,
    "model": "32WA2363DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16131,7 +16179,7 @@
    }
   },
   {
-   "rank": 1015,
+   "rank": 1018,
    "model": "32WV2E63DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16147,7 +16195,7 @@
    }
   },
   {
-   "rank": 1016,
+   "rank": 1019,
    "model": "32WV2463DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16163,7 +16211,7 @@
    }
   },
   {
-   "rank": 1017,
+   "rank": 1020,
    "model": "32WV2563DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16179,7 +16227,7 @@
    }
   },
   {
-   "rank": 1018,
+   "rank": 1021,
    "model": "32WV3463DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16195,7 +16243,7 @@
    }
   },
   {
-   "rank": 1019,
+   "rank": 1022,
    "model": "40LA3E63DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16211,7 +16259,7 @@
    }
   },
   {
-   "rank": 1020,
+   "rank": 1023,
    "model": "40LV2463DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16227,7 +16275,7 @@
    }
   },
   {
-   "rank": 1021,
+   "rank": 1024,
    "model": "40LV2563DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16243,7 +16291,7 @@
    }
   },
   {
-   "rank": 1022,
+   "rank": 1025,
    "model": "40LV3563DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16259,7 +16307,7 @@
    }
   },
   {
-   "rank": 1023,
+   "rank": 1026,
    "model": "40QV2F63DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16275,7 +16323,7 @@
    }
   },
   {
-   "rank": 1024,
+   "rank": 1027,
    "model": "43DMA656UB",
    "placedOnMarketBy": "DAEWOO",
    "brandName": "Daewoo",
@@ -16291,7 +16339,7 @@
    }
   },
   {
-   "rank": 1025,
+   "rank": 1028,
    "model": "43LA2E63DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16307,7 +16355,7 @@
    }
   },
   {
-   "rank": 1026,
+   "rank": 1029,
    "model": "43LV2E63DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16323,7 +16371,7 @@
    }
   },
   {
-   "rank": 1027,
+   "rank": 1030,
    "model": "43LV3F63DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16335,7 +16383,7 @@
    "image": null
   },
   {
-   "rank": 1028,
+   "rank": 1031,
    "model": "43LV2463DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16351,7 +16399,7 @@
    }
   },
   {
-   "rank": 1029,
+   "rank": 1032,
    "model": "43LV2563DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16367,7 +16415,7 @@
    }
   },
   {
-   "rank": 1030,
+   "rank": 1033,
    "model": "43QA7D63DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16383,7 +16431,7 @@
    }
   },
   {
-   "rank": 1031,
+   "rank": 1034,
    "model": "43QA2363DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16399,7 +16447,7 @@
    }
   },
   {
-   "rank": 1032,
+   "rank": 1035,
    "model": "43QG5E63DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16415,7 +16463,7 @@
    }
   },
   {
-   "rank": 1033,
+   "rank": 1036,
    "model": "43QV2463DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16431,7 +16479,7 @@
    }
   },
   {
-   "rank": 1034,
+   "rank": 1037,
    "model": "43QV3363DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16447,7 +16495,7 @@
    }
   },
   {
-   "rank": 1035,
+   "rank": 1038,
    "model": "43UV3F63DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16463,7 +16511,7 @@
    }
   },
   {
-   "rank": 1036,
+   "rank": 1039,
    "model": "43UV2363DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16479,7 +16527,7 @@
    }
   },
   {
-   "rank": 1037,
+   "rank": 1040,
    "model": "43UV3463DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16495,7 +16543,7 @@
    }
   },
   {
-   "rank": 1038,
+   "rank": 1041,
    "model": "50DMA656UB",
    "placedOnMarketBy": "DAEWOO",
    "brandName": "Daewoo",
@@ -16511,7 +16559,7 @@
    }
   },
   {
-   "rank": 1039,
+   "rank": 1042,
    "model": "50DMV58B",
    "placedOnMarketBy": "DAEWOO",
    "brandName": "Daewoo",
@@ -16527,7 +16575,7 @@
    }
   },
   {
-   "rank": 1040,
+   "rank": 1043,
    "model": "50QA7D63DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16543,7 +16591,7 @@
    }
   },
   {
-   "rank": 1041,
+   "rank": 1044,
    "model": "50QA2363DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16559,7 +16607,7 @@
    }
   },
   {
-   "rank": 1042,
+   "rank": 1045,
    "model": "50QV2363DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16575,7 +16623,7 @@
    }
   },
   {
-   "rank": 1043,
+   "rank": 1046,
    "model": "50QV2463DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16591,7 +16639,7 @@
    }
   },
   {
-   "rank": 1044,
+   "rank": 1047,
    "model": "50QV3463DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16607,7 +16655,7 @@
    }
   },
   {
-   "rank": 1045,
+   "rank": 1048,
    "model": "50UV3F63DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16623,7 +16671,7 @@
    }
   },
   {
-   "rank": 1046,
+   "rank": 1049,
    "model": "50UV1563DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16639,7 +16687,7 @@
    }
   },
   {
-   "rank": 1047,
+   "rank": 1050,
    "model": "55DMV58B",
    "placedOnMarketBy": "DAEWOO",
    "brandName": "Daewoo",
@@ -16651,7 +16699,7 @@
    "image": null
   },
   {
-   "rank": 1048,
+   "rank": 1051,
    "model": "55QA2F63DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16667,7 +16715,7 @@
    }
   },
   {
-   "rank": 1049,
+   "rank": 1052,
    "model": "55QA7D63DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16683,7 +16731,7 @@
    }
   },
   {
-   "rank": 1050,
+   "rank": 1053,
    "model": "55QA2363DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16699,7 +16747,7 @@
    }
   },
   {
-   "rank": 1051,
+   "rank": 1054,
    "model": "55QG5E63DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16715,7 +16763,7 @@
    }
   },
   {
-   "rank": 1052,
+   "rank": 1055,
    "model": "55QV7G63DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16731,7 +16779,7 @@
    }
   },
   {
-   "rank": 1053,
+   "rank": 1056,
    "model": "55QV2363DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16747,7 +16795,7 @@
    }
   },
   {
-   "rank": 1054,
+   "rank": 1057,
    "model": "55QV2463DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16763,7 +16811,7 @@
    }
   },
   {
-   "rank": 1055,
+   "rank": 1058,
    "model": "55QV3363DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16779,7 +16827,7 @@
    }
   },
   {
-   "rank": 1056,
+   "rank": 1059,
    "model": "55QV3463DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16795,7 +16843,7 @@
    }
   },
   {
-   "rank": 1057,
+   "rank": 1060,
    "model": "55UF3F53DB",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16811,7 +16859,7 @@
    }
   },
   {
-   "rank": 1058,
+   "rank": 1061,
    "model": "55UV1563DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16827,7 +16875,7 @@
    }
   },
   {
-   "rank": 1059,
+   "rank": 1062,
    "model": "55UV2363DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16843,7 +16891,7 @@
    }
   },
   {
-   "rank": 1060,
+   "rank": 1063,
    "model": "55UV3363DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16859,7 +16907,7 @@
    }
   },
   {
-   "rank": 1061,
+   "rank": 1064,
    "model": "55UV3463DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16875,7 +16923,7 @@
    }
   },
   {
-   "rank": 1062,
+   "rank": 1065,
    "model": "65QA7D63DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16891,7 +16939,7 @@
    }
   },
   {
-   "rank": 1063,
+   "rank": 1066,
    "model": "65QA2363DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16907,7 +16955,7 @@
    }
   },
   {
-   "rank": 1064,
+   "rank": 1067,
    "model": "65QV1563DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16919,7 +16967,7 @@
    "image": null
   },
   {
-   "rank": 1065,
+   "rank": 1068,
    "model": "65QV2363DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16935,7 +16983,7 @@
    }
   },
   {
-   "rank": 1066,
+   "rank": 1069,
    "model": "65QV2463DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16951,7 +16999,7 @@
    }
   },
   {
-   "rank": 1067,
+   "rank": 1070,
    "model": "65QV3363DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16967,7 +17015,7 @@
    }
   },
   {
-   "rank": 1068,
+   "rank": 1071,
    "model": "65UV3F63DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16983,7 +17031,7 @@
    }
   },
   {
-   "rank": 1069,
+   "rank": 1072,
    "model": "70QA7D63DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -16999,7 +17047,7 @@
    }
   },
   {
-   "rank": 1070,
+   "rank": 1073,
    "model": "70QG5E63DG",
    "placedOnMarketBy": "TOSHIBA",
    "brandName": "Toshiba",
@@ -17015,7 +17063,7 @@
    }
   },
   {
-   "rank": 1071,
+   "rank": 1074,
    "model": "10019431_ED65QV01UHD-HK",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 5.5,
@@ -17032,7 +17080,7 @@
    }
   },
   {
-   "rank": 1072,
+   "rank": 1075,
    "model": "CELED32HD25B3",
    "placedOnMarketBy": "Continental Edison",
    "brandName": "Continental Edison",
@@ -17050,7 +17098,7 @@
    }
   },
   {
-   "rank": 1073,
+   "rank": 1076,
    "model": "CELED50SVQLD25B3",
    "placedOnMarketBy": "Continental Edison",
    "brandName": "Continental Edison",
@@ -17068,7 +17116,7 @@
    }
   },
   {
-   "rank": 1074,
+   "rank": 1077,
    "model": "CL32LED25B",
    "placedOnMarketBy": "CLAYTON",
    "score": 5.5,
@@ -17083,7 +17131,7 @@
    }
   },
   {
-   "rank": 1075,
+   "rank": 1078,
    "model": "CL65QUHDSW25B",
    "placedOnMarketBy": "CLAYTON",
    "score": 5.5,
@@ -17098,7 +17146,7 @@
    }
   },
   {
-   "rank": 1076,
+   "rank": 1079,
    "model": "DHA55LED24B",
    "placedOnMarketBy": "DIGIHOME",
    "score": 5.5,
@@ -17109,7 +17157,7 @@
    "image": null
   },
   {
-   "rank": 1077,
+   "rank": 1080,
    "model": "DHA70LED24B",
    "placedOnMarketBy": "DIGIHOME",
    "score": 5.5,
@@ -17120,7 +17168,7 @@
    "image": null
   },
   {
-   "rank": 1078,
+   "rank": 1081,
    "model": "LED32THD24B",
    "placedOnMarketBy": "TECHNICAL",
    "score": 5.5,
@@ -17135,7 +17183,7 @@
    }
   },
   {
-   "rank": 1079,
+   "rank": 1082,
    "model": "LED55QLED90026B",
    "placedOnMarketBy": "TECHNICAL",
    "score": 5.5,
@@ -17150,7 +17198,7 @@
    }
   },
   {
-   "rank": 1080,
+   "rank": 1083,
    "model": "LED55UHD23B2",
    "placedOnMarketBy": "TECHNICAL",
    "score": 5.5,
@@ -17165,7 +17213,7 @@
    }
   },
   {
-   "rank": 1081,
+   "rank": 1084,
    "model": "LED55UHD23B3",
    "placedOnMarketBy": "TECHNICAL",
    "score": 5.5,
@@ -17180,7 +17228,7 @@
    }
   },
   {
-   "rank": 1082,
+   "rank": 1085,
    "model": "LEDS24HD24B",
    "placedOnMarketBy": "TECHNICAL",
    "score": 5.5,
@@ -17195,7 +17243,7 @@
    }
   },
   {
-   "rank": 1083,
+   "rank": 1086,
    "model": "LEDS55900UHD25B",
    "placedOnMarketBy": "TECHNICAL",
    "score": 5.5,
@@ -17206,7 +17254,7 @@
    "image": null
   },
   {
-   "rank": 1084,
+   "rank": 1087,
    "model": "PR43UHD90026",
    "placedOnMarketBy": "PRINCETON",
    "score": 5.5,
@@ -17217,7 +17265,7 @@
    "image": null
   },
   {
-   "rank": 1085,
+   "rank": 1088,
    "model": "QL32DMA638FB",
    "placedOnMarketBy": "DAEWOO",
    "brandName": "Daewoo",
@@ -17233,7 +17281,7 @@
    }
   },
   {
-   "rank": 1086,
+   "rank": 1089,
    "model": "QL50DMA68UB",
    "placedOnMarketBy": "DAEWOO",
    "brandName": "Daewoo",
@@ -17249,7 +17297,7 @@
    }
   },
   {
-   "rank": 1087,
+   "rank": 1090,
    "model": "QL50DMA355UBX",
    "placedOnMarketBy": "DAEWOO",
    "brandName": "Daewoo",
@@ -17261,7 +17309,7 @@
    "image": null
   },
   {
-   "rank": 1088,
+   "rank": 1091,
    "model": "QL55DMA68UB",
    "placedOnMarketBy": "DAEWOO",
    "brandName": "Daewoo",
@@ -17277,7 +17325,7 @@
    }
   },
   {
-   "rank": 1089,
+   "rank": 1092,
    "model": "QL55DMA600UB",
    "placedOnMarketBy": "DAEWOO",
    "brandName": "Daewoo",
@@ -17293,7 +17341,7 @@
    }
   },
   {
-   "rank": 1090,
+   "rank": 1093,
    "model": "QL65DMA600UB",
    "placedOnMarketBy": "DAEWOO",
    "brandName": "Daewoo",
@@ -17309,7 +17357,7 @@
    }
   },
   {
-   "rank": 1091,
+   "rank": 1094,
    "model": "SF32TS25B",
    "placedOnMarketBy": "SURFTV",
    "score": 5.5,
@@ -17324,7 +17372,7 @@
    }
   },
   {
-   "rank": 1092,
+   "rank": 1095,
    "model": "SF43VV24B",
    "placedOnMarketBy": "SURFLINE",
    "score": 5.5,
@@ -17339,7 +17387,7 @@
    }
   },
   {
-   "rank": 1093,
+   "rank": 1096,
    "model": "SF50QVV240B",
    "placedOnMarketBy": "SURFTV",
    "score": 5.5,
@@ -17354,7 +17402,7 @@
    }
   },
   {
-   "rank": 1094,
+   "rank": 1097,
    "model": "SF55QVV240B",
    "placedOnMarketBy": "SURFTV",
    "score": 5.5,
@@ -17369,7 +17417,7 @@
    }
   },
   {
-   "rank": 1095,
+   "rank": 1098,
    "model": "SFC3224B",
    "placedOnMarketBy": "SURFTV",
    "score": 5.5,
@@ -17384,7 +17432,7 @@
    }
   },
   {
-   "rank": 1096,
+   "rank": 1099,
    "model": "TFK24FHDA40B",
    "placedOnMarketBy": "TELEFUNKEN",
    "brandName": "Telefunken",
@@ -17400,7 +17448,7 @@
    }
   },
   {
-   "rank": 1097,
+   "rank": 1100,
    "model": "TFK24GPD25SB",
    "placedOnMarketBy": "TELEFUNKEN",
    "brandName": "Telefunken",
@@ -17416,7 +17464,7 @@
    }
   },
   {
-   "rank": 1098,
+   "rank": 1101,
    "model": "TFK24HDA32B",
    "placedOnMarketBy": "TELEFUNKEN",
    "brandName": "Telefunken",
@@ -17432,7 +17480,7 @@
    }
   },
   {
-   "rank": 1099,
+   "rank": 1102,
    "model": "TFK24QAUHD43B",
    "placedOnMarketBy": "TELEFUNKEN",
    "brandName": "Telefunken",
@@ -17444,7 +17492,7 @@
    "image": null
   },
   {
-   "rank": 1100,
+   "rank": 1103,
    "model": "TFK24QAUHD50B",
    "placedOnMarketBy": "TELEFUNKEN",
    "brandName": "Telefunken",
@@ -17456,7 +17504,7 @@
    "image": null
   },
   {
-   "rank": 1101,
+   "rank": 1104,
    "model": "TFK24QAUHD55B",
    "placedOnMarketBy": "TELEFUNKEN",
    "brandName": "Telefunken",
@@ -17468,7 +17516,7 @@
    "image": null
   },
   {
-   "rank": 1102,
+   "rank": 1105,
    "model": "TFK24QAUHD65B",
    "placedOnMarketBy": "TELEFUNKEN",
    "brandName": "Telefunken",
@@ -17480,7 +17528,7 @@
    "image": null
   },
   {
-   "rank": 1103,
+   "rank": 1106,
    "model": "TFK24QAUHD70B",
    "placedOnMarketBy": "TELEFUNKEN",
    "brandName": "Telefunken",
@@ -17492,7 +17540,7 @@
    "image": null
   },
   {
-   "rank": 1104,
+   "rank": 1107,
    "model": "TFK32GPD25SB",
    "placedOnMarketBy": "TELEFUNKEN",
    "brandName": "Telefunken",
@@ -17508,7 +17556,7 @@
    }
   },
   {
-   "rank": 1105,
+   "rank": 1108,
    "model": "TFL32FHDAND25W",
    "placedOnMarketBy": "TELEFUNKEN",
    "brandName": "Telefunken",
@@ -17524,7 +17572,7 @@
    }
   },
   {
-   "rank": 1106,
+   "rank": 1109,
    "model": "TFL55AUHD23BC",
    "placedOnMarketBy": "TELEFUNKEN",
    "brandName": "Telefunken",
@@ -17540,7 +17588,7 @@
    }
   },
   {
-   "rank": 1107,
+   "rank": 1110,
    "model": "TFL65AUHD24BC",
    "placedOnMarketBy": "TELEFUNKEN",
    "brandName": "Telefunken",
@@ -17556,7 +17604,7 @@
    }
   },
   {
-   "rank": 1108,
+   "rank": 1111,
    "model": "TK32BC06B",
    "placedOnMarketBy": "TECHWOOD",
    "brandName": "Techwood",
@@ -17572,7 +17620,7 @@
    }
   },
   {
-   "rank": 1109,
+   "rank": 1112,
    "model": "TK32BC07B",
    "placedOnMarketBy": "TECHWOOD",
    "brandName": "Techwood",
@@ -17588,7 +17636,7 @@
    }
   },
   {
-   "rank": 1110,
+   "rank": 1113,
    "model": "TK32THD25B",
    "placedOnMarketBy": "TECHWOOD",
    "brandName": "Techwood",
@@ -17604,7 +17652,7 @@
    }
   },
   {
-   "rank": 1111,
+   "rank": 1114,
    "model": "TK32UDTW25B",
    "placedOnMarketBy": "TECHWOOD",
    "brandName": "Techwood",
@@ -17620,7 +17668,7 @@
    }
   },
   {
-   "rank": 1112,
+   "rank": 1115,
    "model": "TK40FHD24BT",
    "placedOnMarketBy": "TECHWOOD",
    "brandName": "Techwood",
@@ -17636,7 +17684,7 @@
    }
   },
   {
-   "rank": 1113,
+   "rank": 1116,
    "model": "TK40FHDTW25B",
    "placedOnMarketBy": "TECHWOOD",
    "brandName": "Techwood",
@@ -17652,7 +17700,7 @@
    }
   },
   {
-   "rank": 1114,
+   "rank": 1117,
    "model": "TK43FHD24BT",
    "placedOnMarketBy": "TECHWOOD",
    "brandName": "Techwood",
@@ -17668,7 +17716,7 @@
    }
   },
   {
-   "rank": 1115,
+   "rank": 1118,
    "model": "TK43QUHD240BT",
    "placedOnMarketBy": "TECHWOOD",
    "brandName": "Techwood",
@@ -17684,7 +17732,7 @@
    }
   },
   {
-   "rank": 1116,
+   "rank": 1119,
    "model": "TK50UHD25V",
    "placedOnMarketBy": "TECHWOOD",
    "brandName": "Techwood",
@@ -17700,7 +17748,7 @@
    }
   },
   {
-   "rank": 1117,
+   "rank": 1120,
    "model": "TK50UHDT500B",
    "placedOnMarketBy": "TECHWOOD",
    "brandName": "Techwood",
@@ -17712,7 +17760,7 @@
    "image": null
   },
   {
-   "rank": 1118,
+   "rank": 1121,
    "model": "TK65QUHD240BT",
    "placedOnMarketBy": "TECHWOOD",
    "brandName": "Techwood",
@@ -17728,7 +17776,7 @@
    }
   },
   {
-   "rank": 1119,
+   "rank": 1122,
    "model": "TK65UHD24BT",
    "placedOnMarketBy": "TECHWOOD",
    "brandName": "Techwood",
@@ -17744,7 +17792,7 @@
    }
   },
   {
-   "rank": 1120,
+   "rank": 1123,
    "model": "TK70UHD25T",
    "placedOnMarketBy": "TECHWOOD",
    "brandName": "Techwood",
@@ -17760,7 +17808,7 @@
    }
   },
   {
-   "rank": 1121,
+   "rank": 1124,
    "model": "TK500QUHDT25B",
    "placedOnMarketBy": "TECHWOOD",
    "brandName": "Techwood",
@@ -17772,7 +17820,7 @@
    "image": null
   },
   {
-   "rank": 1122,
+   "rank": 1125,
    "model": "TK32900B",
    "placedOnMarketBy": "TECHWOOD",
    "brandName": "Techwood",
@@ -17788,7 +17836,7 @@
    }
   },
   {
-   "rank": 1123,
+   "rank": 1126,
    "model": "TK40900B",
    "placedOnMarketBy": "TECHWOOD",
    "brandName": "Techwood",
@@ -17804,7 +17852,7 @@
    }
   },
   {
-   "rank": 1124,
+   "rank": 1127,
    "model": "TKA50QLED24B",
    "placedOnMarketBy": "TECHWOOD",
    "brandName": "Techwood",
@@ -17816,7 +17864,7 @@
    "image": null
   },
   {
-   "rank": 1125,
+   "rank": 1128,
    "model": "TKA55QLED24B",
    "placedOnMarketBy": "TECHWOOD",
    "brandName": "Techwood",
@@ -17832,7 +17880,7 @@
    }
   },
   {
-   "rank": 1126,
+   "rank": 1129,
    "model": "TKA65QLED24B",
    "placedOnMarketBy": "TECHWOOD",
    "brandName": "Techwood",
@@ -17848,7 +17896,7 @@
    }
   },
   {
-   "rank": 1127,
+   "rank": 1130,
    "model": "TKR700UHDA",
    "placedOnMarketBy": "TECHWOOD",
    "brandName": "Techwood",
@@ -17860,7 +17908,7 @@
    "image": null
   },
   {
-   "rank": 1128,
+   "rank": 1131,
    "model": "TKV55QUHD25",
    "placedOnMarketBy": "TECHWOOD",
    "brandName": "Techwood",
@@ -17872,7 +17920,7 @@
    "image": null
   },
   {
-   "rank": 1129,
+   "rank": 1132,
    "model": "TL24HD26B",
    "placedOnMarketBy": "TUCSON",
    "brandName": "Tucson",
@@ -17888,7 +17936,7 @@
    }
   },
   {
-   "rank": 1130,
+   "rank": 1133,
    "model": "TL32HD24B2",
    "placedOnMarketBy": "TUCSON",
    "brandName": "Tucson",
@@ -17904,7 +17952,7 @@
    }
   },
   {
-   "rank": 1131,
+   "rank": 1134,
    "model": "TL32HD25B",
    "placedOnMarketBy": "TUCSON",
    "brandName": "Tucson",
@@ -17920,7 +17968,7 @@
    }
   },
   {
-   "rank": 1132,
+   "rank": 1135,
    "model": "TL32HD26B",
    "placedOnMarketBy": "TUCSON",
    "brandName": "Tucson",
@@ -17936,7 +17984,7 @@
    }
   },
   {
-   "rank": 1133,
+   "rank": 1136,
    "model": "TL32HDSW25B",
    "placedOnMarketBy": "TUCSON",
    "brandName": "Tucson",
@@ -17952,7 +18000,7 @@
    }
   },
   {
-   "rank": 1134,
+   "rank": 1137,
    "model": "TL32HDSW26B",
    "placedOnMarketBy": "TUCSON",
    "brandName": "Tucson",
@@ -17964,7 +18012,7 @@
    "image": null
   },
   {
-   "rank": 1135,
+   "rank": 1138,
    "model": "TL43FHDSW24B",
    "placedOnMarketBy": "TUCSON",
    "brandName": "Tucson",
@@ -17980,7 +18028,7 @@
    }
   },
   {
-   "rank": 1136,
+   "rank": 1139,
    "model": "TL43QUHDSW25B",
    "placedOnMarketBy": "TUCSON",
    "brandName": "Tucson",
@@ -17996,7 +18044,7 @@
    }
   },
   {
-   "rank": 1137,
+   "rank": 1140,
    "model": "TL43UHDSW25B",
    "placedOnMarketBy": "TUCSON",
    "brandName": "Tucson",
@@ -18012,7 +18060,7 @@
    }
   },
   {
-   "rank": 1138,
+   "rank": 1141,
    "model": "TL55UHDSW25B",
    "placedOnMarketBy": "TUCSON",
    "brandName": "Tucson",
@@ -18028,7 +18076,7 @@
    }
   },
   {
-   "rank": 1139,
+   "rank": 1142,
    "model": "TL65UHDSW26B",
    "placedOnMarketBy": "TUCSON",
    "brandName": "Tucson",
@@ -18044,7 +18092,7 @@
    }
   },
   {
-   "rank": 1140,
+   "rank": 1143,
    "model": "UD43CHS244S",
    "placedOnMarketBy": "SABA",
    "brandName": "Saba",
@@ -18062,7 +18110,7 @@
    }
   },
   {
-   "rank": 1141,
+   "rank": 1144,
    "model": "UD43VH252S",
    "placedOnMarketBy": "FAR",
    "brandName": "FAR",
@@ -18080,7 +18128,7 @@
    }
   },
   {
-   "rank": 1142,
+   "rank": 1145,
    "model": "UD50CHS244S",
    "placedOnMarketBy": "SABA",
    "brandName": "Saba",
@@ -18098,7 +18146,7 @@
    }
   },
   {
-   "rank": 1143,
+   "rank": 1146,
    "model": "UD50PCV252S",
    "placedOnMarketBy": "SABA",
    "brandName": "Saba",
@@ -18116,7 +18164,7 @@
    }
   },
   {
-   "rank": 1144,
+   "rank": 1147,
    "model": "UD50VH252S",
    "placedOnMarketBy": "FAR",
    "brandName": "FAR",
@@ -18134,7 +18182,7 @@
    }
   },
   {
-   "rank": 1145,
+   "rank": 1148,
    "model": "W32B01",
    "placedOnMarketBy": "WALTHAM",
    "brandName": "Waltham",
@@ -18150,7 +18198,7 @@
    }
   },
   {
-   "rank": 1146,
+   "rank": 1149,
    "model": "W40B02",
    "placedOnMarketBy": "WALTHAM",
    "brandName": "Waltham",
@@ -18162,7 +18210,7 @@
    "image": null
   },
   {
-   "rank": 1147,
+   "rank": 1150,
    "model": "W43UHD01V",
    "placedOnMarketBy": "WALTHAM",
    "brandName": "Waltham",
@@ -18178,7 +18226,7 @@
    }
   },
   {
-   "rank": 1148,
+   "rank": 1151,
    "model": "W50UHD01V",
    "placedOnMarketBy": "WALTHAM",
    "brandName": "Waltham",
@@ -18194,7 +18242,7 @@
    }
   },
   {
-   "rank": 1149,
+   "rank": 1152,
    "model": "W55UHD01V",
    "placedOnMarketBy": "WALTHAM",
    "brandName": "Waltham",
@@ -18210,7 +18258,7 @@
    }
   },
   {
-   "rank": 1150,
+   "rank": 1153,
    "model": "W65UHD01V",
    "placedOnMarketBy": "WALTHAM",
    "brandName": "Waltham",
@@ -18226,7 +18274,7 @@
    }
   },
   {
-   "rank": 1151,
+   "rank": 1154,
    "model": "W70UHD01A",
    "placedOnMarketBy": "WALTHAM",
    "brandName": "Waltham",
@@ -18242,7 +18290,7 @@
    }
   },
   {
-   "rank": 1152,
+   "rank": 1155,
    "model": "W3202T",
    "placedOnMarketBy": "WALTHAM",
    "brandName": "Waltham",
@@ -18254,7 +18302,7 @@
    "image": null
   },
   {
-   "rank": 1153,
+   "rank": 1156,
    "model": "10007577_HI3229HD-MM",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 5.4,
@@ -18271,7 +18319,7 @@
    }
   },
   {
-   "rank": 1154,
+   "rank": 1157,
    "model": "10017052_HI3232HD-MM",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 5.4,
@@ -18288,7 +18336,25 @@
    }
   },
   {
-   "rank": 1155,
+   "rank": 1158,
+   "model": "CELED40FHD26B7",
+   "placedOnMarketBy": "Continental Edison",
+   "brandName": "Continental Edison",
+   "score": 5.4,
+   "repairability": 6.1,
+   "reliability": 4.6,
+   "calculated": "2026-12-16",
+   "gtins": [
+    "03701542106737"
+   ],
+   "image": null,
+   "eck": {
+    "z": 40,
+    "nr": "2865277"
+   }
+  },
+  {
+   "rank": 1159,
    "model": "SRT55UH7773",
    "placedOnMarketBy": "Strong",
    "brandName": "Strong",
@@ -18307,7 +18373,7 @@
    "deviceSlug": "strong-srt55uh7773"
   },
   {
-   "rank": 1156,
+   "rank": 1160,
    "model": "UD55GGH244S",
    "placedOnMarketBy": "FAR",
    "brandName": "FAR",
@@ -18325,7 +18391,7 @@
    }
   },
   {
-   "rank": 1157,
+   "rank": 1161,
    "model": "UH43CHS253S",
    "placedOnMarketBy": "SABA",
    "brandName": "Saba",
@@ -18343,7 +18409,7 @@
    }
   },
   {
-   "rank": 1158,
+   "rank": 1162,
    "model": "472710",
    "placedOnMarketBy": "EquinOxe",
    "score": 5.3,
@@ -18356,7 +18422,7 @@
    "image": null
   },
   {
-   "rank": 1159,
+   "rank": 1163,
    "model": "472711",
    "placedOnMarketBy": "EquinOxe",
    "score": 5.3,
@@ -18369,7 +18435,7 @@
    "image": null
   },
   {
-   "rank": 1160,
+   "rank": 1164,
    "model": "472712",
    "placedOnMarketBy": "EquinOxe",
    "score": 5.3,
@@ -18382,7 +18448,7 @@
    "image": null
   },
   {
-   "rank": 1161,
+   "rank": 1165,
    "model": "10003206_ED43EA10UHD-EL",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 5.2,
@@ -18399,7 +18465,7 @@
    }
   },
   {
-   "rank": 1162,
+   "rank": 1166,
    "model": "10003207_ED55A09UHD-EL",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 5.2,
@@ -18416,7 +18482,7 @@
    }
   },
   {
-   "rank": 1163,
+   "rank": 1167,
    "model": "10003210_ED65A10UHD-EL",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 5.2,
@@ -18433,7 +18499,7 @@
    }
   },
   {
-   "rank": 1164,
+   "rank": 1168,
    "model": "10003222_ED65EA10UHD-EL",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 5.2,
@@ -18450,7 +18516,7 @@
    }
   },
   {
-   "rank": 1165,
+   "rank": 1169,
    "model": "10005405_ED75EA02UHD-EL",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 5.2,
@@ -18467,7 +18533,7 @@
    }
   },
   {
-   "rank": 1166,
+   "rank": 1170,
    "model": "10005673_ED40A04FHD-MM",
    "placedOnMarketBy": "ELECTRO DEPOT",
    "score": 5.2,
@@ -18484,8 +18550,8 @@
    }
   },
   {
-   "rank": 1167,
-   "model": "PRO32M10FR",
+   "rank": 1171,
+   "model": "PRO32M10",
    "placedOnMarketBy": "Proline",
    "brandName": "Proline",
    "score": 5.1,
@@ -18498,11 +18564,11 @@
    "image": null,
    "eck": {
     "z": 32,
-    "nr": "2735075"
+    "nr": "2687396"
    }
   },
   {
-   "rank": 1168,
+   "rank": 1172,
    "model": "UD43CH254S",
    "placedOnMarketBy": "FAR",
    "brandName": "FAR",
@@ -18520,7 +18586,7 @@
    }
   },
   {
-   "rank": 1169,
+   "rank": 1173,
    "model": "SRT32HH5553",
    "placedOnMarketBy": "Strong",
    "brandName": "Strong",
@@ -18538,7 +18604,7 @@
    }
   },
   {
-   "rank": 1170,
+   "rank": 1174,
    "model": "SRT24HG4723C",
    "placedOnMarketBy": "Strong",
    "brandName": "Strong",
@@ -18552,7 +18618,7 @@
    "image": null
   },
   {
-   "rank": 1171,
+   "rank": 1175,
    "model": "SRT32HD5553",
    "placedOnMarketBy": "Strong",
    "brandName": "Strong",
@@ -18566,7 +18632,7 @@
    "image": null
   },
   {
-   "rank": 1172,
+   "rank": 1176,
    "model": "SRT32HF2003",
    "placedOnMarketBy": "Strong",
    "brandName": "Strong",
@@ -18580,7 +18646,7 @@
    "image": null
   },
   {
-   "rank": 1173,
+   "rank": 1177,
    "model": "SRT32HF2003C",
    "placedOnMarketBy": "Strong",
    "brandName": "Strong",
@@ -18594,7 +18660,7 @@
    "image": null
   },
   {
-   "rank": 1174,
+   "rank": 1178,
    "model": "SRT40FD5553",
    "placedOnMarketBy": "Strong",
    "brandName": "Strong",
@@ -18608,7 +18674,7 @@
    "image": null
   },
   {
-   "rank": 1175,
+   "rank": 1179,
    "model": "SRT55UG7773C",
    "placedOnMarketBy": "Strong",
    "brandName": "Strong",
@@ -18626,7 +18692,7 @@
    }
   },
   {
-   "rank": 1176,
+   "rank": 1180,
    "model": "SRT24HE4023",
    "placedOnMarketBy": "Strong",
    "brandName": "Strong",
@@ -18640,7 +18706,7 @@
    "image": null
   },
   {
-   "rank": 1177,
+   "rank": 1181,
    "model": "SRT24HE4023C",
    "placedOnMarketBy": "Strong",
    "brandName": "Strong",
@@ -18654,7 +18720,7 @@
    "image": null
   },
   {
-   "rank": 1178,
+   "rank": 1182,
    "model": "SRT32HG6733C",
    "placedOnMarketBy": "Strong",
    "brandName": "Strong",
@@ -18668,7 +18734,7 @@
    "image": null
   },
   {
-   "rank": 1179,
+   "rank": 1183,
    "model": "SRT40FF2003C",
    "placedOnMarketBy": "Strong",
    "brandName": "Strong",
@@ -18682,7 +18748,7 @@
    "image": null
   },
   {
-   "rank": 1180,
+   "rank": 1184,
    "model": "SRT43UD6593",
    "placedOnMarketBy": "Strong",
    "brandName": "Strong",
@@ -18696,7 +18762,7 @@
    "image": null
   },
   {
-   "rank": 1181,
+   "rank": 1185,
    "model": "SRT50UD7553",
    "placedOnMarketBy": "Strong",
    "brandName": "Strong",
@@ -18710,7 +18776,7 @@
    "image": null
   },
   {
-   "rank": 1182,
+   "rank": 1186,
    "model": "SRT55UD7553",
    "placedOnMarketBy": "Strong",
    "brandName": "Strong",
@@ -18724,7 +18790,7 @@
    "image": null
   },
   {
-   "rank": 1183,
+   "rank": 1187,
    "model": "SRT50UG7773C",
    "placedOnMarketBy": "Strong",
    "brandName": "Strong",
@@ -18742,7 +18808,7 @@
    }
   },
   {
-   "rank": 1184,
+   "rank": 1188,
    "model": "SRT50UG8773C",
    "placedOnMarketBy": "Strong",
    "brandName": "Strong",
@@ -18756,7 +18822,7 @@
    "image": null
   },
   {
-   "rank": 1185,
+   "rank": 1189,
    "model": "SRT55UG8773C",
    "placedOnMarketBy": "Strong",
    "brandName": "Strong",
@@ -18770,7 +18836,7 @@
    "image": null
   },
   {
-   "rank": 1186,
+   "rank": 1190,
    "model": "SRT65UG8773C",
    "placedOnMarketBy": "Strong",
    "brandName": "Strong",
@@ -18784,7 +18850,7 @@
    "image": null
   },
   {
-   "rank": 1187,
+   "rank": 1191,
    "model": "SRT40FG6733C",
    "placedOnMarketBy": "Strong",
    "brandName": "Strong",
@@ -18798,7 +18864,7 @@
    "image": null
   },
   {
-   "rank": 1188,
+   "rank": 1192,
    "model": "600181160",
    "placedOnMarketBy": "Qilive",
    "brandName": "Qilive",
@@ -18812,7 +18878,7 @@
    "image": null
   },
   {
-   "rank": 1189,
+   "rank": 1193,
    "model": "600176109",
    "placedOnMarketBy": "Qilive",
    "brandName": "Qilive",
@@ -18826,7 +18892,7 @@
    "image": null
   },
   {
-   "rank": 1190,
+   "rank": 1194,
    "model": "xyrbiiiygd",
    "placedOnMarketBy": "bzdqnlmzik",
    "score": 3.8,
@@ -18839,7 +18905,7 @@
    "image": null
   },
   {
-   "rank": 1191,
+   "rank": 1195,
    "model": "mdqbqtfbrx",
    "placedOnMarketBy": "nzpwkabcbk",
    "score": 2.5,
@@ -18850,7 +18916,7 @@
    "image": null
   },
   {
-   "rank": 1192,
+   "rank": 1196,
    "model": "hzircbtatf",
    "placedOnMarketBy": "upblnmmdbd",
    "score": 2.3,

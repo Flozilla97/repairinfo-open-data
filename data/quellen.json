@@ -803,15 +803,15 @@
    "art": "gesetz"
   },
   {
-   "id": "envkv",
+   "id": "envkbgv",
    "titel": {
-    "de": "Energieverbrauchskennzeichnungsverordnung (EnVKV)",
-    "en": "German Energy Consumption Labelling Ordinance (EnVKV)",
-    "fr": "Ordonnance allemande sur l’étiquetage énergétique (EnVKV)"
+    "de": "Energieverbrauchskennzeichnungs-Bußgeldverordnung (EnVKBgV)",
+    "en": "German Energy Labelling Fines Ordinance (EnVKBgV)",
+    "fr": "Ordonnance allemande sur les sanctions en matière d’étiquetage énergétique (EnVKBgV)"
    },
    "von": "Bundesministerium der Justiz",
-   "url": "https://www.gesetze-im-internet.de/envkv/BJNR261600997.html",
-   "datum": "2021-02-19",
+   "url": "https://www.gesetze-im-internet.de/envkbgv/index.html",
+   "datum": "2026-10-08",
    "art": "gesetz"
   },
   {
@@ -1146,7 +1146,7 @@
     "fr": "Autriche : prime de sauvetage des appareils"
    },
    "von": "Bundesministerium (Österreich)",
-   "url": "https://www.xn--gerte-retter-prmie-yqbg.at/",
+   "url": "https://www.xn--gerte-retter-prmie-ntbm.at/",
    "datum": "2026-11-13",
    "art": "behoerde"
   },
