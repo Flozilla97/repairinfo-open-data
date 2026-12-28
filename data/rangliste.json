@@ -3,21 +3,21 @@
  "licenseUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence",
  "publisher": "MMR Labs GmbH",
  "source": "data.gouv.fr",
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "note": "Extract of the French repairability index (indice de réparabilité). National French score, not an EU repairability score.",
  "sourceUrl": "https://www.data.gouv.fr/datasets/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-reparabilite",
  "title": "Repairability rankings from the French repairability index",
- "datasetDate": "2026-12-21",
+ "datasetDate": "2026-12-28",
  "sourceDataset": "https://www.data.gouv.fr/datasets/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-reparabilite",
  "sourceFile": "https://www.data.gouv.fr/api/1/datasets/r/b0fddb1d-7032-4e30-a055-9d923e94ce59",
  "method": "Models sorted by the score of the French repairability index (indice de réparabilité, Code de l'environnement, Art. L. 541-9-2) as published by the company that placed them on the French market. No own rating. Same score, same rank; ranks consecutive; within a score, longer spare parts supply first, then name. Entries with the same model name or the same barcode count as one model (latest entry). Rows without a valid GTIN, with a wrong check digit and older calculations of the same model are removed.",
  "cleaning": {
-  "rows": 4831,
+  "rows": 4841,
   "removed": {
    "noGtin": 16,
    "invalidGtin": 167,
-   "wrongCheckDigit": 18,
-   "olderCalculation": 1788
+   "wrongCheckDigit": 17,
+   "olderCalculation": 1799
   },
   "barcodesAfterCleaning": 2836
  },
@@ -3597,6 +3597,13 @@
    ],
    "placedOnMarketBy": [
     {
+     "name": "FNAC DARTY PATICIPATIONS ET SERVICES",
+     "models": 1,
+     "averageScore": 9.9,
+     "highestScore": 9.9,
+     "modelsWithSparePartsYears": 0
+    },
+    {
      "name": "Cdiscount",
      "models": 16,
      "averageScore": 9.71,
@@ -3605,16 +3612,16 @@
     },
     {
      "name": "ASUS",
-     "models": 680,
+     "models": 669,
      "averageScore": 9.67,
      "highestScore": 10,
      "modelsWithSparePartsYears": 0
     },
     {
      "name": "FNAC DARTY PARTICIPATIONS ET SERVICES",
-     "models": 4,
-     "averageScore": 9.5,
-     "highestScore": 9.7,
+     "models": 14,
+     "averageScore": 9.66,
+     "highestScore": 9.9,
      "modelsWithSparePartsYears": 0
     },
     {

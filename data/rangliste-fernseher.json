@@ -3,13 +3,13 @@
  "licenseUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence",
  "publisher": "MMR Labs GmbH",
  "source": "data.gouv.fr",
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "note": "Extract of the French durability index (indice de durabilité). National French score, not an EU score.",
  "sourceUrl": "https://www.data.gouv.fr/datasets/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-televiseur",
  "title": "TVs ranked by the French durability index",
- "datasetDate": "2026-12-21",
+ "datasetDate": "2026-12-28",
  "sourceDataset": "https://www.data.gouv.fr/datasets/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-televiseur",
- "sourceFile": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-televiseur/3df7e799-cba8-4f74-b33c-6d9db9b6361e/20261220-092649/consolidation-etalab-indice-durabilite-televiseur-v-0.1.1-20261220.csv",
+ "sourceFile": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-televiseur/3df7e799-cba8-4f74-b33c-6d9db9b6361e/20261227-092029/consolidation-etalab-indice-durabilite-televiseur-v-0.1.1-20261227.csv",
  "scale": "0 to 10 (indice de durabilité, Code de l'environnement, Art. L. 541-9-2); sub-scores repairability and reliability 0 to 10",
  "method": "Sorted by the score as published by the company that placed the model on the French market, rounded to one decimal. No own rating. Ranks are consecutive (1, 2, 3); with equal scores, the longer spare parts supply (upper bound of years) comes first, then the name. One row per model (entries with the same model name or barcode merged, newest entry kept).",
  "models": 1196,
@@ -7880,7 +7880,8 @@
    "gtins": [
     "04548736167902"
    ],
-   "image": null
+   "image": null,
+   "deviceSlug": "sony-k-55s35"
   },
   {
    "rank": 479,
@@ -13383,7 +13384,8 @@
    "gtins": [
     "06941948706699"
    ],
-   "image": null
+   "image": null,
+   "deviceSlug": "xiaomi-tv-f-55-2026"
   },
   {
    "rank": 849,
@@ -13397,7 +13399,8 @@
    "gtins": [
     "06941948706705"
    ],
-   "image": null
+   "image": null,
+   "deviceSlug": "xiaomi-tv-f-65-2026"
   },
   {
    "rank": 850,
@@ -13791,7 +13794,8 @@
    "eck": {
     "z": 55,
     "nr": "1883607"
-   }
+   },
+   "deviceSlug": "panasonic-tv-55w90aeg"
   },
   {
    "rank": 873,
@@ -13872,6 +13876,10 @@
     "05025232965618"
    ],
    "image": null,
+   "eck": {
+    "z": 55,
+    "nr": "1883753"
+   },
    "deviceSlug": "panasonic-tv-55w80aez"
   },
   {
@@ -14531,7 +14539,8 @@
    "eck": {
     "z": 42,
     "nr": "2203366"
-   }
+   },
+   "deviceSlug": "panasonic-tv-42z90be6"
   },
   {
    "rank": 922,
@@ -15435,7 +15444,8 @@
    "eck": {
     "z": 65,
     "nr": "1883685"
-   }
+   },
+   "deviceSlug": "panasonic-tb-65w60aez"
   },
   {
    "rank": 972,
@@ -15978,8 +15988,7 @@
    "gtins": [
     "06941948703667"
    ],
-   "image": null,
-   "deviceSlug": "xiaomi-tv-s-mini-2025-55"
+   "image": null
   },
   {
    "rank": 1005,
@@ -18369,8 +18378,7 @@
    "eck": {
     "z": 55,
     "nr": "2442418"
-   },
-   "deviceSlug": "strong-srt55uh7773"
+   }
   },
   {
    "rank": 1160,

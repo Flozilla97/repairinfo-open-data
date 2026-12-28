@@ -3,13 +3,13 @@
  "licenseUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence",
  "publisher": "MMR Labs GmbH",
  "source": "data.gouv.fr",
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "note": "Extract of the French durability index (indice de durabilité). National French score, not an EU score.",
  "sourceUrl": "https://www.data.gouv.fr/datasets/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-lave-linge",
  "title": "Washing machines ranked by the French durability index",
- "datasetDate": "2026-12-21",
+ "datasetDate": "2026-12-28",
  "sourceDataset": "https://www.data.gouv.fr/datasets/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-lave-linge",
- "sourceFile": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-lave-linge/53b4d56e-5e23-4e52-9527-9921ef1934d0/20261220-092641/consolidation-etalab-indice-durabilite-lave-linge-v-0.1.1-20261220.csv",
+ "sourceFile": "https://static.data.gouv.fr/resources/fichiers-consolides-des-donnees-respectant-le-schema-indice-de-durabilite-lave-linge/53b4d56e-5e23-4e52-9527-9921ef1934d0/20261227-092023/consolidation-etalab-indice-durabilite-lave-linge-v-0.1.1-20261227.csv",
  "scale": "0 to 10 (indice de durabilité, Code de l'environnement, Art. L. 541-9-2); sub-scores repairability and reliability 0 to 10",
  "method": "Sorted by the score as published by the company that placed the model on the French market, rounded to one decimal. No own rating. Ranks are consecutive (1, 2, 3); with equal scores, the longer spare parts supply (upper bound of years) comes first, then the name. One row per model (entries with the same model name or barcode merged, newest entry kept).",
  "models": 1579,
@@ -8589,6 +8589,14 @@
    "gtins": [
     "08059019093758"
    ],
+   "eck": {
+    "m": 7,
+    "db": 81,
+    "b": 41,
+    "nr": "2024824",
+    "k": 59,
+    "w": 42
+   },
    "deviceSlug": "candy-prowash-300"
   },
   {
@@ -15298,16 +15306,7 @@
    "reliability": 7.5,
    "calculated": "2025-03-06",
    "gtins": [],
-   "eck": {
-    "m": 8,
-    "db": 72,
-    "b": 60,
-    "nr": "1884956",
-    "k": 33,
-    "w": 36
-   },
-   "deviceSlug": "hisense-wf3s8043bb3",
-   "oD": 1
+   "image": null
   },
   {
    "rank": 977,
@@ -15348,7 +15347,8 @@
     "nr": "1858749",
     "k": 34,
     "w": 39
-   }
+   },
+   "deviceSlug": "hisense-wf3s9043bb3"
   },
   {
    "rank": 979,
@@ -15360,7 +15360,6 @@
    "reliability": 7.5,
    "calculated": "2025-03-06",
    "gtins": [],
-   "image": null,
    "eck": {
     "m": 9,
     "db": 72,
@@ -15368,7 +15367,8 @@
     "nr": "1858739",
     "k": 34,
     "w": 39
-   }
+   },
+   "deviceSlug": "hisense-wf3s9043bw3"
   },
   {
    "rank": 980,

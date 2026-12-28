@@ -1175,18 +1175,6 @@
    "art": "behoerde"
   },
   {
-   "id": "test-reparatur-lohnt",
-   "titel": {
-    "de": "Stiftung Warentest: Defekte Haushaltsgeräte: Wann sich eine Reparatur lohnt",
-    "en": "Stiftung Warentest: when repairing a household appliance pays off",
-    "fr": "Stiftung Warentest : quand la réparation d’un appareil vaut le coup"
-   },
-   "von": "Stiftung Warentest",
-   "url": "https://www.test.de/Defekte-Haushaltsgeraete-Wann-sich-eine-Reparatur-lohnt-5157064-5157089/",
-   "datum": "2018-11-01",
-   "art": "leitfaden"
-  },
-  {
    "id": "bdew-strompreis-2026",
    "titel": {
     "de": "BDEW-Strompreisanalyse Oktober 2026",
